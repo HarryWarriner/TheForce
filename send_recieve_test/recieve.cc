@@ -3,7 +3,8 @@
 #include <esp_now.h>
 #include <esp_wifi.h>
 
-typedef struct {
+typedef struct
+{
   char command;
 } Message;
 
@@ -13,8 +14,10 @@ volatile unsigned long lastReceived = 0;
 const unsigned long TIMEOUT = 300;
 
 void onReceive(const esp_now_recv_info_t *info,
-               const uint8_t *data, int len) {
-  if (len != sizeof(Message)) return;
+               const uint8_t *data, int len)
+{
+  if (len != sizeof(Message))
+    return;
 
   Message incoming;
   memcpy(&incoming, data, sizeof(incoming));
@@ -23,7 +26,8 @@ void onReceive(const esp_now_recv_info_t *info,
   lastReceived = millis();
 }
 
-void setup() {
+void setup()
+{
   Serial.begin(115200);
 
   WiFi.mode(WIFI_STA);
@@ -31,7 +35,8 @@ void setup() {
 
   esp_wifi_set_channel(1, WIFI_SECOND_CHAN_NONE);
 
-  if (esp_now_init() != ESP_OK) {
+  if (esp_now_init() != ESP_OK)
+  {
     Serial.println("ESP-NOW failed");
     return;
   }
@@ -41,28 +46,50 @@ void setup() {
   Serial.println("Robot ready!");
 }
 
-void loop() {
+void loop()
+{
   char command = currentCommand;
 
-  if (millis() - lastReceived > TIMEOUT) {
+  if (millis() - lastReceived > TIMEOUT)
+  {
     command = 'x';
   }
 
   static char previousCommand = '\0';
 
-  if (command != previousCommand) {
+  if (command != previousCommand)
+  {
     previousCommand = command;
 
-    switch (command) {
-      case 'w': Serial.println("FORWARD"); break;
-      case 's': Serial.println("BACKWARD"); break;
-      case 'a': Serial.println("LEFT"); break;
-      case 'd': Serial.println("RIGHT"); break;
-      case 'q': Serial.println("FORWARD LEFT"); break;
-      case 'e': Serial.println("FORWARD RIGHT"); break;
-      case 'z': Serial.println("BACKWARD LEFT"); break;
-      case 'c': Serial.println("BACKWARD RIGHT"); break;
-      case 'x': Serial.println("STOP"); break;
+    switch (command)
+    {
+    case 'w':
+      Serial.println("FORWARD");
+      break;
+    case 's':
+      Serial.println("BACKWARD");
+      break;
+    case 'a':
+      Serial.println("LEFT");
+      break;
+    case 'd':
+      Serial.println("RIGHT");
+      break;
+    case 'q':
+      Serial.println("FORWARD LEFT");
+      break;
+    case 'e':
+      Serial.println("FORWARD RIGHT");
+      break;
+    case 'z':
+      Serial.println("BACKWARD LEFT");
+      break;
+    case 'c':
+      Serial.println("BACKWARD RIGHT");
+      break;
+    case 'x':
+      Serial.println("STOP");
+      break;
     }
   }
 

@@ -4,7 +4,7 @@ import serial
 import time
 
 # ESP32-S3 connection
-PORT = "COM10"
+PORT = "COM6"
 BAUD = 115200
 
 ser = serial.Serial(PORT, BAUD, timeout=0.1)
