@@ -2,3 +2,5 @@ pyserial
 vpython
 numpy
 pygame
+matplotlib
+scipy
