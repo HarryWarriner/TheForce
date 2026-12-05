@@ -1,0 +1,22 @@
+session,test,step,action,expected,samples,correct,accuracy,majority
+11_daily_recording\20261204T225422_804748Z,11_daily_recording,1,Open hand,HAND_OPEN,1548,1548,1.0,HAND_OPEN
+11_daily_recording\20261204T225422_804748Z,11_daily_recording,2,Closed neutral,HAND_CLOSED,1585,1585,1.0,HAND_CLOSED
+11_daily_recording\20261204T225422_804748Z,11_daily_recording,3,Right,HAND_CLOSED,1522,1522,1.0,HAND_CLOSED
+11_daily_recording\20261204T225422_804748Z,11_daily_recording,4,Open hand tilt,HAND_OPEN,1676,1676,1.0,HAND_OPEN
+11_daily_recording\20261204T225422_804748Z,11_daily_recording,5,Backward,HAND_CLOSED,1235,1235,1.0,HAND_CLOSED
+11_daily_recording\20261204T230339_992561Z,11_daily_recording,2,Open hand,HAND_OPEN,515,515,1.0,HAND_OPEN
+11_daily_recording\20261204T230339_992561Z,11_daily_recording,3,Closed neutral,HAND_CLOSED,794,794,1.0,HAND_CLOSED
+11_daily_recording\20261204T230339_992561Z,11_daily_recording,4,Open hand tilt,HAND_OPEN,762,762,1.0,HAND_OPEN
+11_daily_recording\20261204T230339_992561Z,11_daily_recording,7,Closed neutral,HAND_CLOSED,1094,1052,0.9616087751371115,HAND_CLOSED
+11_daily_recording\20261204T231020_158241Z,11_daily_recording,3,Closed neutral,HAND_CLOSED,398,398,1.0,HAND_CLOSED
+11_daily_recording\20261204T231020_158241Z,11_daily_recording,4,Open hand,HAND_OPEN,1052,81,0.07699619771863118,HAND_UNKNOWN
+11_daily_recording\20261204T231020_158241Z,11_daily_recording,6,Closed neutral,HAND_CLOSED,612,612,1.0,HAND_CLOSED
+11_daily_recording\20261204T231020_158241Z,11_daily_recording,7,Open hand,HAND_OPEN,351,351,1.0,HAND_OPEN
+11_daily_recording\20261204T231020_158241Z,11_daily_recording,8,Left,HAND_CLOSED,267,267,1.0,HAND_CLOSED
+11_daily_recording\20261204T231020_158241Z,11_daily_recording,9,Right,HAND_CLOSED,246,246,1.0,HAND_CLOSED
+11_daily_recording\20261204T231020_158241Z,11_daily_recording,10,Forward left,HAND_CLOSED,243,243,1.0,HAND_CLOSED
+11_daily_recording\20261204T231020_158241Z,11_daily_recording,11,Forward right,HAND_CLOSED,178,178,1.0,HAND_CLOSED
+11_daily_recording\20261204T231020_158241Z,11_daily_recording,12,Backward left,HAND_CLOSED,288,168,0.5833333333333334,HAND_CLOSED
+11_daily_recording\20261204T231020_158241Z,11_daily_recording,13,Backward right,HAND_CLOSED,202,202,1.0,HAND_CLOSED
+11_daily_recording\20261204T231020_158241Z,11_daily_recording,14,Open hand tilt,HAND_OPEN,612,0,0.0,HAND_UNKNOWN
+11_daily_recording\20261204T231020_158241Z,11_daily_recording,15,Open hand,HAND_OPEN,361,0,0.0,HAND_UNKNOWN

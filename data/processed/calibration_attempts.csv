@@ -1,0 +1,20 @@
+session,test,calibration,stage,accepted,reason
+11_daily_recording\20261204T225422_804748Z,11_daily_recording,1,static,False,Movement detected — keep open hand still; retrying
+11_daily_recording\20261204T225422_804748Z,11_daily_recording,1,static,False,Movement detected — keep open hand still; retrying
+11_daily_recording\20261204T225422_804748Z,11_daily_recording,1,static,False,Movement detected — keep open hand still; retrying
+11_daily_recording\20261204T225422_804748Z,11_daily_recording,1,static,True,
+11_daily_recording\20261204T225422_804748Z,11_daily_recording,1,dynamic,True,
+11_daily_recording\20261204T225422_804748Z,11_daily_recording,1,zero,False,Movement detected — keep open hand still; retrying
+11_daily_recording\20261204T225422_804748Z,11_daily_recording,1,zero,True,
+11_daily_recording\20261204T230339_992561Z,11_daily_recording,1,static,False,Movement detected — keep open hand still; retrying
+11_daily_recording\20261204T230339_992561Z,11_daily_recording,1,static,False,Movement detected — keep open hand still; retrying
+11_daily_recording\20261204T230339_992561Z,11_daily_recording,1,static,True,
+11_daily_recording\20261204T230339_992561Z,11_daily_recording,1,dynamic,True,
+11_daily_recording\20261204T230339_992561Z,11_daily_recording,1,zero,False,Movement detected — keep open hand still; retrying
+11_daily_recording\20261204T230339_992561Z,11_daily_recording,1,zero,True,
+11_daily_recording\20261204T231020_158241Z,11_daily_recording,1,static,False,Movement detected — keep open hand still; retrying
+11_daily_recording\20261204T231020_158241Z,11_daily_recording,1,static,False,Movement detected — keep open hand still; retrying
+11_daily_recording\20261204T231020_158241Z,11_daily_recording,1,static,True,
+11_daily_recording\20261204T231020_158241Z,11_daily_recording,1,dynamic,True,
+11_daily_recording\20261204T231020_158241Z,11_daily_recording,1,zero,False,Movement detected — keep open hand still; retrying
+11_daily_recording\20261204T231020_158241Z,11_daily_recording,1,zero,True,

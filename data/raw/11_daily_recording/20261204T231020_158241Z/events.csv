@@ -1,0 +1,69 @@
+elapsed_s,event,detail
+0.0027904,calibration_start,1
+3.1088494,calibration_attempt,"{'stage': 'static', 'accepted': False, 'reason': 'Movement detected — keep open hand still; retrying'}"
+6.0275154,calibration_attempt,"{'stage': 'static', 'accepted': False, 'reason': 'Movement detected — keep open hand still; retrying'}"
+9.1361008,calibration_attempt,"{'stage': 'static', 'accepted': True, 'bias': [[-1.810786666666667, 1.5741399999999997, -2.460220000000001], [-4.263193333333332, -0.8423399999999993, -1.7687466666666671], [-2.4793666666666656, 1.1141933333333327, -2.6026533333333335], [3.281993333333334, 2.8906333333333323, 0.22246666666666665]]}"
+19.0758277,calibration_attempt,"{'stage': 'dynamic', 'accepted': True, 'errors': [0.1839970137112763, 0.21572210105625533, 0.15670913231261746], 'matrices': [[[0.39766389142170366, 0.9036231063130489, 0.15914996448791124], [-0.75874193213611, 0.42139112009144775, -0.49672950820988815], [-0.5159206430040475, 0.07677763766378218, 0.8531887742329121]], [[0.40595290934224926, 0.890027963324822, -0.20749086701933012], [-0.9115165723465397, 0.377957173228046, -0.16212931117808627], [-0.065876959053826, 0.2549482294610704, 0.964708052501111]], [[0.012748022852678398, 0.9868493167843181, -0.16113942371645867], [-0.9397418774527392, -0.04323752410615045, -0.3391396766389496], [-0.34164702790299356, 0.15575282492300058, 0.9268324367724494]]], 'valid_samples': 365, 'singular_values': [2733.955529106452, 1770.9303299272633, 1007.4696701820651]}"
+22.0739237,calibration_attempt,"{'stage': 'zero', 'accepted': False, 'reason': 'Movement detected — keep open hand still; retrying'}"
+25.0577077,calibration_attempt,"{'stage': 'zero', 'accepted': True, 'bias': [[-1.521366666666667, 1.4827600000000007, -2.501653333333332], [-4.316040000000002, -1.0108399999999995, -1.8405999999999998], [-2.7419733333333336, 0.8469666666666668, -2.8287333333333335], [3.277860000000001, 2.883086666666667, 0.43422000000000016]]}"
+25.0577587,calibration_complete,1
+29.8865785,action_countdown,Stationary
+31.920766,action_start,1: Stationary
+38.3117691,action_end,1: Stationary (space_disarm)
+38.3120907,disarm,
+40.7320303,action_countdown,Free movement
+42.788241,action_start,2: Free movement
+55.0406066,action_end,2: Free movement (space_disarm)
+55.04095,disarm,
+57.8463807,action_countdown,Closed neutral
+59.8680193,action_start,3: Closed neutral
+67.9706682,action_end,3: Closed neutral (space_disarm)
+67.970941,disarm,
+71.0376173,action_countdown,Open hand
+73.0815605,action_start,4: Open hand
+94.2552665,action_end,4: Open hand (space_disarm)
+94.2554769,disarm,
+96.2041939,action_countdown,Stationary
+98.2506703,action_start,5: Stationary
+104.8009077,action_end,5: Stationary (space_disarm)
+104.8011419,disarm,
+107.5237588,action_countdown,Closed neutral
+109.5523223,action_start,6: Closed neutral
+121.9376222,action_end,6: Closed neutral (space_disarm)
+121.938027,disarm,
+123.8676205,action_countdown,Open hand
+125.9317747,action_start,7: Open hand
+133.0901828,action_end,7: Open hand (space_disarm)
+133.0905338,disarm,
+138.1089178,action_countdown,Left
+140.1762357,action_start,8: Left
+145.6701815,action_end,8: Left (space_disarm)
+145.6704681,disarm,
+147.1575994,action_countdown,Right
+149.2266775,action_start,9: Right
+154.2826227,action_end,9: Right (space_disarm)
+154.2828535,disarm,
+156.2464424,action_countdown,Forward left
+158.2707441,action_start,10: Forward left
+163.2705122,action_end,10: Forward left (space_disarm)
+163.2707585,disarm,
+165.3796318,action_countdown,Forward right
+167.4103178,action_start,11: Forward right
+171.0964058,action_end,11: Forward right (space_disarm)
+171.0966141,disarm,
+172.4320249,action_countdown,Backward left
+174.4525988,action_start,12: Backward left
+180.3592028,action_end,12: Backward left (space_disarm)
+180.3594712,disarm,
+182.0563136,action_countdown,Backward right
+184.0602727,action_start,13: Backward right
+188.2378802,action_end,13: Backward right (space_disarm)
+188.2382666,disarm,
+189.447697,action_countdown,Open hand tilt
+191.5113579,action_start,14: Open hand tilt
+203.9131868,action_end,14: Open hand tilt (space_disarm)
+203.9134531,disarm,
+206.3138528,action_countdown,Open hand
+208.3966148,action_start,15: Open hand
+215.7610224,action_end,15: Open hand (space_disarm)
+215.7612579,disarm,

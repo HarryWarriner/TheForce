@@ -1,0 +1,36 @@
+elapsed_s,event,detail
+0.0031184,calibration_start,1
+3.1470136,calibration_attempt,"{'stage': 'static', 'accepted': False, 'reason': 'Movement detected — keep open hand still; retrying'}"
+6.112361,calibration_attempt,"{'stage': 'static', 'accepted': False, 'reason': 'Movement detected — keep open hand still; retrying'}"
+9.0969832,calibration_attempt,"{'stage': 'static', 'accepted': True, 'bias': [[-1.526053333333333, 0.9329933333333335, -2.374973333333335], [-4.264439999999999, -1.00308, -1.63304], [-2.7281066666666653, 0.8386133333333327, -2.6496399999999984], [3.2141600000000015, 2.8759066666666677, 0.2451933333333332]]}"
+19.0959131,calibration_attempt,"{'stage': 'dynamic', 'accepted': True, 'errors': [0.16224033534612645, 0.21587913425782584, 0.21478583166503304], 'matrices': [[[0.35824274682389085, 0.9324836343378669, 0.046221272593010176], [-0.881086763547867, 0.35404121278832174, -0.31359358212201943], [-0.30878511856761987, 0.07161767476969655, 0.9484316839982536]], [[0.42359879589880484, 0.873036789158349, -0.24160054819715027], [-0.8993600602423513, 0.3734607775760677, -0.22732912187652835], [-0.10823835805275932, 0.3135822258808042, 0.9433719549878952]], [[0.13143525317486549, 0.982337976241121, -0.1331798583020629], [-0.9103755418978988, 0.0664362204969221, -0.4084147418007717], [-0.39235334449570536, 0.17492378066055764, 0.9030285289083901]]], 'valid_samples': 416, 'singular_values': [2430.1739325251624, 1769.5447774863112, 1335.4299275367973]}"
+22.063789,calibration_attempt,"{'stage': 'zero', 'accepted': False, 'reason': 'Movement detected — keep open hand still; retrying'}"
+25.1425344,calibration_attempt,"{'stage': 'zero', 'accepted': True, 'bias': [[-1.4444466666666673, 1.029226666666666, -2.365533333333333], [-4.1524399999999995, -0.8680933333333335, -1.6773733333333325], [-2.7056533333333337, 0.79758, -2.6467266666666647], [3.2160200000000017, 2.900046666666668, 0.18403999999999995]]}"
+25.1425847,calibration_complete,1
+30.1854497,action_countdown,Stationary
+32.2625381,action_start,1: Stationary
+42.852934,action_end,1: Stationary (space_disarm)
+42.8531451,disarm,
+46.1152985,action_countdown,Open hand
+48.1622371,action_start,2: Open hand
+58.6120512,action_end,2: Open hand (space_disarm)
+58.6122767,disarm,
+60.6229667,action_countdown,Closed neutral
+62.7665482,action_start,3: Closed neutral
+78.7828809,action_end,3: Closed neutral (space_disarm)
+78.7830843,disarm,
+84.2091829,action_countdown,Open hand tilt
+86.2887084,action_start,4: Open hand tilt
+101.6639601,action_end,4: Open hand tilt (space_disarm)
+101.664252,disarm,
+107.8071796,action_countdown,Wrist rotation
+109.867819,action_start,5: Wrist rotation
+120.6780348,action_end,5: Wrist rotation (space_disarm)
+120.6782678,disarm,
+128.7197004,action_countdown,Stationary
+130.8148517,action_start,6: Stationary
+142.1453855,action_end,6: Stationary (space_disarm)
+142.14569,disarm,
+144.7376245,action_countdown,Closed neutral
+146.8331755,action_start,7: Closed neutral
+168.8726051,action_end,7: Closed neutral (stop_button)

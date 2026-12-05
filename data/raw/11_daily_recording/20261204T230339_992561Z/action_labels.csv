@@ -1,0 +1,8 @@
+label_id,start_s,end_s,duration_s,action,expected_hand,intended_command,end_reason
+1,32.2625366,42.8528632,10.590326600000004,Stationary,,,space_disarm
+2,48.1622356,58.6119941,10.449758499999994,Open hand,HAND_OPEN,x,space_disarm
+3,62.7665467,78.7828141,16.016267399999997,Closed neutral,HAND_CLOSED,x,space_disarm
+4,86.2887068,101.6638911,15.3751843,Open hand tilt,HAND_OPEN,x,space_disarm
+5,109.8678179,120.6779667,10.810148799999993,Wrist rotation,,,space_disarm
+6,130.8148504,142.1453186,11.330468199999984,Stationary,,,space_disarm
+7,146.8331744,168.8721441,22.038969700000024,Closed neutral,HAND_CLOSED,x,stop_button
