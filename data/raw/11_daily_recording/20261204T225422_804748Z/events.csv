@@ -1,0 +1,35 @@
+elapsed_s,event,detail
+0.0033094,calibration_start,1
+3.0586107,calibration_attempt,"{'stage': 'static', 'accepted': False, 'reason': 'Movement detected — keep open hand still; retrying'}"
+6.1041148,calibration_attempt,"{'stage': 'static', 'accepted': False, 'reason': 'Movement detected — keep open hand still; retrying'}"
+9.1202947,calibration_attempt,"{'stage': 'static', 'accepted': False, 'reason': 'Movement detected — keep open hand still; retrying'}"
+12.0241509,calibration_attempt,"{'stage': 'static', 'accepted': True, 'bias': [[-1.5755999999999997, 1.0485133333333334, -2.44092], [-4.0468133333333345, -0.6243799999999999, -1.6366466666666672], [-2.5504200000000012, 0.9301466666666668, -2.5109466666666664], [3.317319999999999, 2.9621866666666667, 0.18263999999999994]]}"
+22.0304532,calibration_attempt,"{'stage': 'dynamic', 'accepted': True, 'errors': [0.2212166710514982, 0.22835065248899516, 0.1917001677380264], 'matrices': [[[0.41589724959422386, 0.9060848316507205, 0.07771586474102625], [-0.8613403704535959, 0.4198884265149608, -0.2859833483013527], [-0.2917571661618995, 0.05199987626212245, 0.9550778862804341]], [[0.4423102508619059, 0.8839275054556075, -0.1517689266006205], [-0.8893600490317568, 0.41044289828850045, -0.2014331909859109], [-0.11575985992004587, 0.22407318523991743, 0.9676729108989921]], [[0.13238853360221858, 0.991102316512139, -0.01376496912188499], [-0.9141559303670234, 0.11671879246264938, -0.3881953869649447], [-0.3831347167060908, 0.06397594618552493, 0.9214742900180182]]], 'valid_samples': 447, 'singular_values': [3510.638840392644, 2461.4482282148265, 1705.338296373561]}"
+25.0998313,calibration_attempt,"{'stage': 'zero', 'accepted': False, 'reason': 'Movement detected — keep open hand still; retrying'}"
+28.1192008,calibration_attempt,"{'stage': 'zero', 'accepted': True, 'bias': [[-1.5378533333333335, 0.9668133333333334, -2.37066], [-4.196153333333332, -1.0325533333333332, -1.6244133333333328], [-2.8226933333333335, 0.728706666666667, -2.6542733333333324], [3.1951066666666676, 2.900560000000001, 0.2583666666666667]]}"
+28.1192506,calibration_complete,1
+34.0565866,action_countdown,Open hand
+36.1194401,action_start,1: Open hand
+67.0753931,action_end,1: Open hand (stop_button)
+70.1285084,action_countdown,Closed neutral
+72.2110129,action_start,2: Closed neutral
+104.0746946,action_end,2: Closed neutral (space_disarm)
+104.0749821,disarm,
+111.4567167,action_countdown,Right
+113.4704018,action_start,3: Right
+144.0416752,action_end,3: Right (space_disarm)
+144.0418885,disarm,
+147.5644986,action_countdown,Open hand tilt
+149.6642313,action_start,4: Open hand tilt
+183.3338919,action_end,4: Open hand tilt (space_disarm)
+183.334113,disarm,
+190.2083312,action_countdown,Backward
+192.227817,action_start,5: Backward
+217.0688414,action_end,5: Backward (space_disarm)
+217.0691043,disarm,
+224.8268193,action_countdown,Wrist rotation
+226.9504335,action_start,6: Wrist rotation
+244.5919883,action_end,6: Wrist rotation (stop_button)
+247.064725,action_countdown,Free movement
+249.0981162,action_start,7: Free movement
+290.86856,action_end,7: Free movement (stop_button)

@@ -1,0 +1,23 @@
+from pathlib import Path
+PORT = 'COM10'
+BAUD = 115200
+DT = .02  # nominal, not measured
+STATIC_SAMPLES = 150
+DYNAMIC_SAMPLES = 500
+WINDOW = 250
+ACC_GAIN = 1.5
+OPEN_THRESHOLD = 35
+CLOSED_THRESHOLD = 75
+CONFIRM_SAMPLES = 5
+HAND = 3
+NAMES = ['Thumb', 'Index', 'Middle', 'Back of hand']
+TILT_THRESHOLD = 20
+TILT_RELEASE = 12
+FORWARD_AXIS = 1
+RIGHT_AXIS = 0
+FORWARD_SIGN = 1
+RIGHT_SIGN = -1
+MAX_ROLL = 150
+MAX_PITCH = 75
+DATA_TIMEOUT = .25
+DATA_ROOT = Path(__file__).resolve().parents[1] / 'data' / 'raw'
