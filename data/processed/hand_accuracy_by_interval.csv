@@ -1,4 +1,73 @@
 session,test,step,action,expected,samples,correct,accuracy,majority
+04_relative_orientation\20261205T140746_961349Z,04_relative_orientation,1,Trial 1: Open horizontal,HAND_OPEN,257,257,1.0,HAND_OPEN
+04_relative_orientation\20261205T140746_961349Z,04_relative_orientation,2,Trial 1: Open tilted upwards,HAND_OPEN,260,260,1.0,HAND_OPEN
+04_relative_orientation\20261205T140746_961349Z,04_relative_orientation,3,Trial 1: Open vertical,HAND_OPEN,259,259,1.0,HAND_OPEN
+04_relative_orientation\20261205T140746_961349Z,04_relative_orientation,4,Trial 1: Open tilted sideways,HAND_OPEN,258,258,1.0,HAND_OPEN
+04_relative_orientation\20261205T140746_961349Z,04_relative_orientation,5,Trial 1: Open horizontal again,HAND_OPEN,263,263,1.0,HAND_OPEN
+04_relative_orientation\20261205T140746_961349Z,04_relative_orientation,6,Trial 1: Close hand,HAND_CLOSED,260,260,1.0,HAND_CLOSED
+04_relative_orientation\20261205T140746_961349Z,04_relative_orientation,7,Trial 1: Tilt closed hand,HAND_CLOSED,261,261,1.0,HAND_CLOSED
+04_relative_orientation\20261205T140746_961349Z,04_relative_orientation,8,Trial 1: Open hand,HAND_OPEN,262,262,1.0,HAND_OPEN
+04_relative_orientation\20261205T140746_961349Z,04_relative_orientation,9,Trial 2: Open horizontal,HAND_OPEN,259,259,1.0,HAND_OPEN
+04_relative_orientation\20261205T140746_961349Z,04_relative_orientation,10,Trial 2: Open tilted upwards,HAND_OPEN,261,261,1.0,HAND_OPEN
+04_relative_orientation\20261205T140746_961349Z,04_relative_orientation,11,Trial 2: Open vertical,HAND_OPEN,262,262,1.0,HAND_OPEN
+04_relative_orientation\20261205T140746_961349Z,04_relative_orientation,12,Trial 2: Open tilted sideways,HAND_OPEN,261,261,1.0,HAND_OPEN
+04_relative_orientation\20261205T140746_961349Z,04_relative_orientation,13,Trial 2: Open horizontal again,HAND_OPEN,259,259,1.0,HAND_OPEN
+04_relative_orientation\20261205T140746_961349Z,04_relative_orientation,14,Trial 2: Close hand,HAND_CLOSED,258,258,1.0,HAND_CLOSED
+04_relative_orientation\20261205T140746_961349Z,04_relative_orientation,15,Trial 2: Tilt closed hand,HAND_CLOSED,261,261,1.0,HAND_CLOSED
+04_relative_orientation\20261205T140746_961349Z,04_relative_orientation,16,Trial 2: Open hand,HAND_OPEN,261,261,1.0,HAND_OPEN
+04_relative_orientation\20261205T140746_961349Z,04_relative_orientation,17,Trial 3: Open horizontal,HAND_OPEN,259,259,1.0,HAND_OPEN
+04_relative_orientation\20261205T140746_961349Z,04_relative_orientation,18,Trial 3: Open tilted upwards,HAND_OPEN,261,261,1.0,HAND_OPEN
+04_relative_orientation\20261205T140746_961349Z,04_relative_orientation,19,Trial 3: Open vertical,HAND_OPEN,264,264,1.0,HAND_OPEN
+04_relative_orientation\20261205T140746_961349Z,04_relative_orientation,20,Trial 3: Open tilted sideways,HAND_OPEN,260,260,1.0,HAND_OPEN
+04_relative_orientation\20261205T140746_961349Z,04_relative_orientation,21,Trial 3: Open horizontal again,HAND_OPEN,256,256,1.0,HAND_OPEN
+04_relative_orientation\20261205T140746_961349Z,04_relative_orientation,22,Trial 3: Close hand,HAND_CLOSED,259,259,1.0,HAND_CLOSED
+04_relative_orientation\20261205T140746_961349Z,04_relative_orientation,23,Trial 3: Tilt closed hand,HAND_CLOSED,259,259,1.0,HAND_CLOSED
+04_relative_orientation\20261205T140746_961349Z,04_relative_orientation,24,Trial 3: Open hand,HAND_OPEN,262,262,1.0,HAND_OPEN
+04_relative_orientation\20261205T140746_961349Z,04_relative_orientation,25,Trial 4: Open horizontal,HAND_OPEN,260,260,1.0,HAND_OPEN
+04_relative_orientation\20261205T140746_961349Z,04_relative_orientation,26,Trial 4: Open tilted upwards,HAND_OPEN,258,258,1.0,HAND_OPEN
+04_relative_orientation\20261205T140746_961349Z,04_relative_orientation,27,Trial 4: Open vertical,HAND_OPEN,261,261,1.0,HAND_OPEN
+04_relative_orientation\20261205T140746_961349Z,04_relative_orientation,28,Trial 4: Open tilted sideways,HAND_OPEN,259,259,1.0,HAND_OPEN
+04_relative_orientation\20261205T140746_961349Z,04_relative_orientation,29,Trial 4: Open horizontal again,HAND_OPEN,264,264,1.0,HAND_OPEN
+04_relative_orientation\20261205T140746_961349Z,04_relative_orientation,30,Trial 4: Close hand,HAND_CLOSED,263,263,1.0,HAND_CLOSED
+04_relative_orientation\20261205T140746_961349Z,04_relative_orientation,31,Trial 4: Tilt closed hand,HAND_CLOSED,251,251,1.0,HAND_CLOSED
+04_relative_orientation\20261205T140746_961349Z,04_relative_orientation,32,Trial 4: Open hand,HAND_OPEN,263,263,1.0,HAND_OPEN
+04_relative_orientation\20261205T140746_961349Z,04_relative_orientation,33,Trial 5: Open horizontal,HAND_OPEN,261,261,1.0,HAND_OPEN
+04_relative_orientation\20261205T140746_961349Z,04_relative_orientation,34,Trial 5: Open tilted upwards,HAND_OPEN,261,261,1.0,HAND_OPEN
+04_relative_orientation\20261205T140746_961349Z,04_relative_orientation,35,Trial 5: Open vertical,HAND_OPEN,257,257,1.0,HAND_OPEN
+04_relative_orientation\20261205T140746_961349Z,04_relative_orientation,36,Trial 5: Open tilted sideways,HAND_OPEN,262,262,1.0,HAND_OPEN
+04_relative_orientation\20261205T140746_961349Z,04_relative_orientation,37,Trial 5: Open horizontal again,HAND_OPEN,259,259,1.0,HAND_OPEN
+04_relative_orientation\20261205T140746_961349Z,04_relative_orientation,38,Trial 5: Close hand,HAND_CLOSED,260,260,1.0,HAND_CLOSED
+04_relative_orientation\20261205T140746_961349Z,04_relative_orientation,39,Trial 5: Tilt closed hand,HAND_CLOSED,263,263,1.0,HAND_CLOSED
+04_relative_orientation\20261205T140746_961349Z,04_relative_orientation,40,Trial 5: Open hand,HAND_OPEN,260,260,1.0,HAND_OPEN
+06_threshold_validation\20261205T142318_980217Z,06_threshold_validation,1,Trial 1: Open hand at varied orientation,HAND_OPEN,162,162,1.0,HAND_OPEN
+06_threshold_validation\20261205T142318_980217Z,06_threshold_validation,2,Trial 1: Partially flex fingers,HAND_UNKNOWN,162,162,1.0,HAND_UNKNOWN
+06_threshold_validation\20261205T142318_980217Z,06_threshold_validation,3,Trial 1: Close hand at varied orientation,HAND_CLOSED,161,161,1.0,HAND_CLOSED
+06_threshold_validation\20261205T142318_980217Z,06_threshold_validation,4,Trial 2: Open hand at varied orientation,HAND_OPEN,160,160,1.0,HAND_OPEN
+06_threshold_validation\20261205T142318_980217Z,06_threshold_validation,5,Trial 2: Partially flex fingers,HAND_UNKNOWN,158,158,1.0,HAND_UNKNOWN
+06_threshold_validation\20261205T142318_980217Z,06_threshold_validation,6,Trial 2: Close hand at varied orientation,HAND_CLOSED,158,158,1.0,HAND_CLOSED
+06_threshold_validation\20261205T142318_980217Z,06_threshold_validation,7,Trial 3: Open hand at varied orientation,HAND_OPEN,159,159,1.0,HAND_OPEN
+06_threshold_validation\20261205T142318_980217Z,06_threshold_validation,8,Trial 3: Partially flex fingers,HAND_UNKNOWN,156,156,1.0,HAND_UNKNOWN
+06_threshold_validation\20261205T142318_980217Z,06_threshold_validation,9,Trial 3: Close hand at varied orientation,HAND_CLOSED,159,159,1.0,HAND_CLOSED
+06_threshold_validation\20261205T142318_980217Z,06_threshold_validation,10,Trial 4: Open hand at varied orientation,HAND_OPEN,162,162,1.0,HAND_OPEN
+06_threshold_validation\20261205T142318_980217Z,06_threshold_validation,11,Trial 4: Partially flex fingers,HAND_UNKNOWN,163,163,1.0,HAND_UNKNOWN
+06_threshold_validation\20261205T142318_980217Z,06_threshold_validation,12,Trial 4: Close hand at varied orientation,HAND_CLOSED,157,157,1.0,HAND_CLOSED
+06_threshold_validation\20261205T142318_980217Z,06_threshold_validation,13,Trial 5: Open hand at varied orientation,HAND_OPEN,157,157,1.0,HAND_OPEN
+06_threshold_validation\20261205T142318_980217Z,06_threshold_validation,14,Trial 5: Partially flex fingers,HAND_UNKNOWN,158,0,0.0,HAND_CLOSED
+06_threshold_validation\20261205T142318_980217Z,06_threshold_validation,15,Trial 5: Close hand at varied orientation,HAND_CLOSED,162,162,1.0,HAND_CLOSED
+06_threshold_validation\20261205T142318_980217Z,06_threshold_validation,16,Trial 6: Open hand at varied orientation,HAND_OPEN,157,157,1.0,HAND_OPEN
+06_threshold_validation\20261205T142318_980217Z,06_threshold_validation,17,Trial 6: Partially flex fingers,HAND_UNKNOWN,161,161,1.0,HAND_UNKNOWN
+06_threshold_validation\20261205T142318_980217Z,06_threshold_validation,18,Trial 6: Close hand at varied orientation,HAND_CLOSED,161,161,1.0,HAND_CLOSED
+06_threshold_validation\20261205T142318_980217Z,06_threshold_validation,19,Trial 7: Open hand at varied orientation,HAND_OPEN,157,157,1.0,HAND_OPEN
+06_threshold_validation\20261205T142318_980217Z,06_threshold_validation,20,Trial 7: Partially flex fingers,HAND_UNKNOWN,158,158,1.0,HAND_UNKNOWN
+06_threshold_validation\20261205T142318_980217Z,06_threshold_validation,21,Trial 7: Close hand at varied orientation,HAND_CLOSED,160,160,1.0,HAND_CLOSED
+06_threshold_validation\20261205T142318_980217Z,06_threshold_validation,22,Trial 8: Open hand at varied orientation,HAND_OPEN,156,156,1.0,HAND_OPEN
+06_threshold_validation\20261205T142318_980217Z,06_threshold_validation,23,Trial 8: Partially flex fingers,HAND_UNKNOWN,160,160,1.0,HAND_UNKNOWN
+06_threshold_validation\20261205T142318_980217Z,06_threshold_validation,24,Trial 8: Close hand at varied orientation,HAND_CLOSED,157,157,1.0,HAND_CLOSED
+06_threshold_validation\20261205T142318_980217Z,06_threshold_validation,25,Trial 9: Open hand at varied orientation,HAND_OPEN,160,160,1.0,HAND_OPEN
+06_threshold_validation\20261205T142318_980217Z,06_threshold_validation,26,Trial 9: Partially flex fingers,HAND_UNKNOWN,163,163,1.0,HAND_UNKNOWN
+06_threshold_validation\20261205T142318_980217Z,06_threshold_validation,27,Trial 9: Close hand at varied orientation,HAND_CLOSED,158,158,1.0,HAND_CLOSED
+06_threshold_validation\20261205T142318_980217Z,06_threshold_validation,28,Trial 10: Open hand at varied orientation,HAND_OPEN,158,158,1.0,HAND_OPEN
+06_threshold_validation\20261205T142318_980217Z,06_threshold_validation,29,Trial 10: Partially flex fingers,HAND_UNKNOWN,159,159,1.0,HAND_UNKNOWN
 11_daily_recording\20261204T225422_804748Z,11_daily_recording,1,Open hand,HAND_OPEN,1548,1548,1.0,HAND_OPEN
 11_daily_recording\20261204T225422_804748Z,11_daily_recording,2,Closed neutral,HAND_CLOSED,1585,1585,1.0,HAND_CLOSED
 11_daily_recording\20261204T225422_804748Z,11_daily_recording,3,Right,HAND_CLOSED,1522,1522,1.0,HAND_CLOSED

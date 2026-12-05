@@ -1,7 +1,4 @@
-Calibration: independent stationary holds needed for before/after validation.
-Alignment: fit errors available, independent rigid-hand validation not yet available.
 Command accuracy: no armed labelled intervals with serial writes; disarmed STOP excluded.
-Fusion: labelled pitch-jig test 05 needed; no absolute accuracy inferred from daily recordings.
 Communication: matching transmitter/receiver packet counts required for PDR. Serial writes are not wireless delivery.
 Fail-safe: no test 09 observations or independent stop measurements.
 Trajectory: independent video-derived displacement measurements required.
