@@ -1,7 +1,7 @@
 {
-  "start_utc": "2026-12-05T20:31:20.668992+00:00",
-  "duration_s": 578.7569447997957,
-  "valid_packets": 13921,
+  "start_utc": "2026-12-06T16:00:49.486988+00:00",
+  "duration_s": 202.60427360003814,
+  "valid_packets": 5050,
   "invalid_records": 0,
   "source": "embedded telemetry",
   "port": "COM10",

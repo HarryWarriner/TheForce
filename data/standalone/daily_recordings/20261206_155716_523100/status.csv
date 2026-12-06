@@ -1,0 +1,12 @@
+elapsed_s,message
+0.41423740005120635,# STATUS: READY - DISARMED | Hand: UNKNOWN (current UNKNOWN) | Cmd: x STOP | Index: 57.6 deg | Middle: 75.6 deg | Roll: -6.6 | Pitch: 16.6 | Radio: INITIALISED | Open hand and tap to arm
+0.9143098001368344,# STATUS: READY - DISARMED | Hand: UNKNOWN (current UNKNOWN) | Cmd: x STOP | Index: 57.4 deg | Middle: 79.6 deg | Roll: -6.4 | Pitch: 16.7 | Radio: INITIALISED | Open hand and tap to arm
+1.4147296999581158,# STATUS: READY - DISARMED | Hand: UNKNOWN (current UNKNOWN) | Cmd: x STOP | Index: 57.3 deg | Middle: 82.2 deg | Roll: -6.5 | Pitch: 16.7 | Radio: INITIALISED | Open hand and tap to arm
+1.9142148999962956,# STATUS: READY - DISARMED | Hand: UNKNOWN (current UNKNOWN) | Cmd: x STOP | Index: 57.3 deg | Middle: 84.4 deg | Roll: -6.4 | Pitch: 16.7 | Radio: INITIALISED | Open hand and tap to arm
+2.4142169000115246,# STATUS: READY - DISARMED | Hand: UNKNOWN (current UNKNOWN) | Cmd: x STOP | Index: 57.5 deg | Middle: 86.7 deg | Roll: -6.5 | Pitch: 16.7 | Radio: INITIALISED | Open hand and tap to arm
+2.9143604000564665,# STATUS: READY - DISARMED | Hand: UNKNOWN (current UNKNOWN) | Cmd: x STOP | Index: 57.6 deg | Middle: 89.1 deg | Roll: -6.6 | Pitch: 16.7 | Radio: INITIALISED | Open hand and tap to arm
+3.0211812001653016,# STATUS: READY - DISARMED | Hand: UNKNOWN (current UNKNOWN) | Cmd: x STOP | Index: 57.7 deg | Middle: 89.7 deg | Roll: -6.6 | Pitch: 16.7 | Radio: INITIALISED | Raw telemetry ON
+21.07731920015067,# STATUS: READY - DISARMED | Hand: OPEN (current OPEN) | Cmd: x STOP | Index: 34.1 deg | Middle: 34.3 deg | Roll: -0.1 | Pitch: -0.6 | Radio: INITIALISED | Raw telemetry ON
+24.97375150001608,# STATUS: READY - DISARMED | Hand: UNKNOWN (current UNKNOWN) | Cmd: x STOP | Index: 35.0 deg | Middle: 4.4 deg | Roll: -0.2 | Pitch: -0.5 | Radio: INITIALISED | Raw telemetry ON
+29.09904620004818,# STATUS: READY - DISARMED | Hand: CLOSED (current CLOSED) | Cmd: x STOP | Index: 104.0 deg | Middle: 83.7 deg | Roll: -6.5 | Pitch: 4.6 | Radio: INITIALISED | Raw telemetry ON
+34.10297040012665,# STATUS: READY - DISARMED | Hand: UNKNOWN (current UNKNOWN) | Cmd: x STOP | Index: 84.4 deg | Middle: 69.6 deg | Roll: -2.2 | Pitch: 11.8 | Radio: INITIALISED | Raw telemetry ON

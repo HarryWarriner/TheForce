@@ -1,0 +1,21 @@
+elapsed_s,event,detail
+3.005571500165388,display_thresholds,"open=35, closed=80, activation=20, release=12, max_roll=150, max_pitch=75"
+4.114924099994823,session_ready,
+37.633543899981305,action_countdown,Stationary
+39.68671550019644,action_start,1: Stationary
+54.93583229999058,action_end,1: Stationary (stop_button)
+57.786631599999964,action_countdown,Closed neutral
+59.82460050005466,action_start,2: Closed neutral
+79.94467210001312,action_end,2: Closed neutral (stop_button)
+94.6010779000353,action_countdown,Closed neutral
+96.72219250001945,action_start,3: Closed neutral
+115.0093584000133,action_end,3: Closed neutral (space_pressed)
+147.43567170016468,action_countdown,Open hand tilt
+149.43605020013638,action_start,4: Open hand tilt
+162.82421120000072,action_end,4: Open hand tilt (space_pressed)
+167.28179620020092,action_countdown,Forward
+169.4158211001195,action_start,5: Forward
+175.389602500014,action_end,5: Forward (space_pressed)
+184.23607029998675,action_countdown,Forward left
+186.31010800017975,action_start,6: Forward left
+198.02089130016975,action_end,6: Forward left (space_pressed)
