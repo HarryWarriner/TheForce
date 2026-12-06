@@ -1,4 +1,17 @@
-from .config import *
+from .config import (
+    TILT_THRESHOLD,
+    TILT_RELEASE,
+    OPEN_THRESHOLD,
+    CLOSED_THRESHOLD,
+    CONFIRM_SAMPLES,
+    DATA_TIMEOUT,
+    MAX_ROLL,
+    MAX_PITCH,
+    FORWARD_SIGN,
+    FORWARD_AXIS,
+    RIGHT_SIGN,
+    RIGHT_AXIS
+)
 
 
 COMMANDS = {
@@ -45,9 +58,7 @@ def direction(angle, previous):
 
 
 class ControlLogic:
-
     def __init__(self):
-
         self.armed = False
 
         self.candidate = None
@@ -58,20 +69,17 @@ class ControlLogic:
         self.right = 0
 
     def observe(self, angles):
+        index = angles[1]
+        middle = angles[2]
 
-        index, middle = angles[1:3]
-
-        if max(index, middle) <= OPEN_THRESHOLD:
+        if index <= OPEN_THRESHOLD and middle <= OPEN_THRESHOLD:
             state = 'HAND_OPEN'
 
-        elif min(index, middle) > CLOSED_THRESHOLD:
+        elif index > CLOSED_THRESHOLD and middle > CLOSED_THRESHOLD:
             state = 'HAND_CLOSED'
 
         else:
             state = 'HAND_UNKNOWN'
-
-        # Require consecutive measurements
-        # before confirming a configuration.
 
         if state == self.candidate:
             self.streak += 1
@@ -84,54 +92,64 @@ class ControlLogic:
             self.confirmed = state
 
     def arm(self, ready, age):
+        data_valid = age <= DATA_TIMEOUT
 
-        if (
-            ready
-            and age <= DATA_TIMEOUT
-            and self.confirmed == 'HAND_OPEN'
+        hand_open = (
+            self.confirmed == 'HAND_OPEN'
             and self.candidate == 'HAND_OPEN'
-        ):
+        )
+
+        if ready and data_valid and hand_open:
             self.armed = True
 
         return self.armed
 
+    def stop(self):
+        self.forward = 0
+        self.right = 0
+
+        return 'x'
+
     def command(self, tilt, ready, age):
-
-        # Disarm if sensor communication stops.
-
         if age > DATA_TIMEOUT:
             self.armed = False
 
-        # Safety and movement activation conditions.
+        if not self.armed:
+            return self.stop()
 
-        if (
-            not self.armed
-            or not ready
-            or tilt is None
-            or self.confirmed != 'HAND_CLOSED'
-            or self.candidate != 'HAND_CLOSED'
-            or abs(tilt[0]) > MAX_ROLL
-            or abs(tilt[1]) > MAX_PITCH
-        ):
-            self.forward = 0
-            self.right = 0
+        if not ready:
+            return self.stop()
 
-            return 'x'
+        if tilt is None:
+            return self.stop()
 
-        # Forward and backward control.
+        if self.confirmed != 'HAND_CLOSED':
+            return self.stop()
+
+        if self.candidate != 'HAND_CLOSED':
+            return self.stop()
+
+        roll = tilt[0]
+        pitch = tilt[1]
+
+        if abs(roll) > MAX_ROLL:
+            return self.stop()
+        
+        if abs(pitch) >MAX_PITCH:
+            return self.stop()
+        
+        forward_angle = FORWARD_SIGN * tilt[FORWARD_AXIS]
+        right_angle = RIGHT_SIGN * tilt[RIGHT_AXIS]
 
         self.forward = direction(
-            FORWARD_SIGN * tilt[FORWARD_AXIS],
-            self.forward
+            forward_angle, self.forward
         )
-
-        # Left and right control.
 
         self.right = direction(
-            RIGHT_SIGN * tilt[RIGHT_AXIS],
-            self.right
+            right_angle, self.right
         )
 
-        # Combine both axes into a movement command.
+        command = COMMANDS[(self.forward, self.right)]
 
-        return COMMANDS[self.forward, self.right]
+        return command
+        

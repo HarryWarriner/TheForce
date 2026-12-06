@@ -1,10 +1,11 @@
 import numpy as np
 from scipy.spatial.transform import Rotation as R
-from .config import *
+from .config import HAND, DT, ACC_GAIN
 
 
 def unit(v):
-    return v / np.linalg.norm(v)
+    magnitude = np.linalg.norm(v)
+    return v / magnitude
 
 
 class SensorFusion:
@@ -16,85 +17,93 @@ class SensorFusion:
         self.hand = calibration.initial_hand
         self.initial_hand = self.hand
 
-        self.relative = [
-            R.identity() for _ in range(3)
-        ]
+        self.relative = []
+
+        for i in range(3):
+            self.relative.append(R.identity())
 
     def update(self, v):
-
-        # Separate accelerometer and gyroscope data
         acc = v[:, :3]
 
-        # Remove gyroscope bias
-        corrected = v[:, 3:] - self.bias
+        gyro = v[:, 3:]
+        corrected = gyro - self.bias
 
-        # Convert degrees/s to radians/s
-        w = np.radians(corrected)
+        angular_velocity = np.radians(corrected)
 
-        # Hand angular velocity
-        wh = w[HAND].copy()
+        hand_velocity = angular_velocity[HAND].copy()
 
-        # Incremental hand rotation
-        dh = R.from_rotvec(wh * DT)
+        hand_rotation = R.from_rotvec(hand_velocity * DT)
 
-        # Estimate relative finger orientations
+        self.update_fingers(acc, angular_velocity, hand_rotation)
+        self.update_hand(acc, hand_velocity)
+
+        angles = []
+
+        for rotation in self.relative:
+            angle = np.degrees(rotation.magnitude())
+            angles.append(angle)
+        
+        angles = np.array(angles)
+
+        relative_hand = self.initial_hand.inv() * self.hand
+        tilt = relative_hand.as_euler('xyz', degrees=True)
+
+        return corrected, angles, tilt
+
+    def valid_acceleration(self, acceleration):
+        magnitude = np.linalg.norm(acceleration)
+
+        if 0.85 < magnitude < 1.15:
+            return True
+
+        return False
+
+    def update_fingers(self, acc, angular_velocity, hand_rotation):
         for i in range(3):
-
-            wf = self.mount[i].apply(w[i])
-
-            q = (
-                dh.inv()
-                * self.relative[i]
-                * R.from_rotvec(wf * DT)
+            finger_velocity = self.mount[i].apply(
+                angular_velocity[i]
             )
 
-            # Accelerometer correction
-            if (
-                0.85 < np.linalg.norm(acc[HAND]) < 1.15
-                and
-                0.85 < np.linalg.norm(acc[i]) < 1.15
-            ):
+            finger_rotation = R.from_rotvec(
+                finger_velocity * DT
+            )
 
-                measured = self.mount[i].apply(
-                    unit(acc[i])
-                )
+            rotation = (
+                hand_rotation.inv()
+                * self.relative[i]
+                * finger_rotation
+            )
 
-                predicted = q.inv().apply(
-                    unit(acc[HAND])
-                )
+            hand_valid = self.valid_acceleration(acc[HAND])
+            finger_valid = self.valid_acceleration(acc[i])
 
-                correction = np.cross(
-                    measured, predicted
-                )
+            if hand_valid and finger_valid:
+                finger_acc = unit(acc[i])
+                hand_acc = unit(acc[HAND])
 
-                q = q * R.from_rotvec(
+                measured = self.mount[i].apply(finger_acc)
+                predicted = rotation.inv().apply(hand_acc)
+
+                correction = np.cross(measured, predicted)
+
+                correction_rotation = R.from_rotvec(
                     ACC_GAIN * correction * DT
                 )
 
-            self.relative[i] = q
+                rotation = rotation * correction_rotation
 
-        # Hand orientation correction
-        if 0.85 < np.linalg.norm(acc[HAND]) < 1.15:
+            self.relative[i] = rotation
 
-            wh += ACC_GAIN * np.cross(
-                unit(acc[HAND]),
-                self.hand.inv().apply([0, 0, 1])
-            )
+    def update_hand(self, acc, hand_velocity):
+        if self.valid_acceleration(acc[HAND]):
+            measured = unit(acc[HAND])
 
-        # Integrate hand orientation
-        self.hand = self.hand * R.from_rotvec(
-            wh * DT
-        )
+            predicted = self.hand.inv().apply([0, 0, 1])
 
-        # Relative finger rotation magnitudes
-        angles = np.array([
-            np.degrees(q.magnitude())
-            for q in self.relative
-        ])
+            correction = np.cross(measured, predicted)
 
-        # Hand roll, pitch and yaw
-        tilt = (
-            self.initial_hand.inv() * self.hand
-        ).as_euler('xyz', degrees=True)
+            hand_velocity += ACC_GAIN * correction
 
-        return corrected, angles, tilt
+        rotation = R.from_rotvec(hand_velocity * DT)
+
+        self.hand = self.hand * rotation
