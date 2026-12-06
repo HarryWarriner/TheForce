@@ -1,0 +1,247 @@
+{
+  "test": 4,
+  "seed": 42,
+  "allow_motion": false,
+  "steps": [
+    {
+      "label": "Trial 1: Open horizontal",
+      "seconds": 5,
+      "reference": "open",
+      "reset": false
+    },
+    {
+      "label": "Trial 1: Open tilted upwards",
+      "seconds": 5,
+      "reference": "open",
+      "reset": false
+    },
+    {
+      "label": "Trial 1: Open vertical",
+      "seconds": 5,
+      "reference": "open",
+      "reset": false
+    },
+    {
+      "label": "Trial 1: Open tilted sideways",
+      "seconds": 5,
+      "reference": "open",
+      "reset": false
+    },
+    {
+      "label": "Trial 1: Open horizontal again",
+      "seconds": 5,
+      "reference": "open",
+      "reset": false
+    },
+    {
+      "label": "Trial 1: Close hand",
+      "seconds": 5,
+      "reference": "closed",
+      "reset": false
+    },
+    {
+      "label": "Trial 1: Tilt closed hand",
+      "seconds": 5,
+      "reference": "closed",
+      "reset": false
+    },
+    {
+      "label": "Trial 1: Open hand",
+      "seconds": 5,
+      "reference": "open",
+      "reset": false
+    },
+    {
+      "label": "Trial 2: Open horizontal",
+      "seconds": 5,
+      "reference": "open",
+      "reset": false
+    },
+    {
+      "label": "Trial 2: Open tilted upwards",
+      "seconds": 5,
+      "reference": "open",
+      "reset": false
+    },
+    {
+      "label": "Trial 2: Open vertical",
+      "seconds": 5,
+      "reference": "open",
+      "reset": false
+    },
+    {
+      "label": "Trial 2: Open tilted sideways",
+      "seconds": 5,
+      "reference": "open",
+      "reset": false
+    },
+    {
+      "label": "Trial 2: Open horizontal again",
+      "seconds": 5,
+      "reference": "open",
+      "reset": false
+    },
+    {
+      "label": "Trial 2: Close hand",
+      "seconds": 5,
+      "reference": "closed",
+      "reset": false
+    },
+    {
+      "label": "Trial 2: Tilt closed hand",
+      "seconds": 5,
+      "reference": "closed",
+      "reset": false
+    },
+    {
+      "label": "Trial 2: Open hand",
+      "seconds": 5,
+      "reference": "open",
+      "reset": false
+    },
+    {
+      "label": "Trial 3: Open horizontal",
+      "seconds": 5,
+      "reference": "open",
+      "reset": false
+    },
+    {
+      "label": "Trial 3: Open tilted upwards",
+      "seconds": 5,
+      "reference": "open",
+      "reset": false
+    },
+    {
+      "label": "Trial 3: Open vertical",
+      "seconds": 5,
+      "reference": "open",
+      "reset": false
+    },
+    {
+      "label": "Trial 3: Open tilted sideways",
+      "seconds": 5,
+      "reference": "open",
+      "reset": false
+    },
+    {
+      "label": "Trial 3: Open horizontal again",
+      "seconds": 5,
+      "reference": "open",
+      "reset": false
+    },
+    {
+      "label": "Trial 3: Close hand",
+      "seconds": 5,
+      "reference": "closed",
+      "reset": false
+    },
+    {
+      "label": "Trial 3: Tilt closed hand",
+      "seconds": 5,
+      "reference": "closed",
+      "reset": false
+    },
+    {
+      "label": "Trial 3: Open hand",
+      "seconds": 5,
+      "reference": "open",
+      "reset": false
+    },
+    {
+      "label": "Trial 4: Open horizontal",
+      "seconds": 5,
+      "reference": "open",
+      "reset": false
+    },
+    {
+      "label": "Trial 4: Open tilted upwards",
+      "seconds": 5,
+      "reference": "open",
+      "reset": false
+    },
+    {
+      "label": "Trial 4: Open vertical",
+      "seconds": 5,
+      "reference": "open",
+      "reset": false
+    },
+    {
+      "label": "Trial 4: Open tilted sideways",
+      "seconds": 5,
+      "reference": "open",
+      "reset": false
+    },
+    {
+      "label": "Trial 4: Open horizontal again",
+      "seconds": 5,
+      "reference": "open",
+      "reset": false
+    },
+    {
+      "label": "Trial 4: Close hand",
+      "seconds": 5,
+      "reference": "closed",
+      "reset": false
+    },
+    {
+      "label": "Trial 4: Tilt closed hand",
+      "seconds": 5,
+      "reference": "closed",
+      "reset": false
+    },
+    {
+      "label": "Trial 4: Open hand",
+      "seconds": 5,
+      "reference": "open",
+      "reset": false
+    },
+    {
+      "label": "Trial 5: Open horizontal",
+      "seconds": 5,
+      "reference": "open",
+      "reset": false
+    },
+    {
+      "label": "Trial 5: Open tilted upwards",
+      "seconds": 5,
+      "reference": "open",
+      "reset": false
+    },
+    {
+      "label": "Trial 5: Open vertical",
+      "seconds": 5,
+      "reference": "open",
+      "reset": false
+    },
+    {
+      "label": "Trial 5: Open tilted sideways",
+      "seconds": 5,
+      "reference": "open",
+      "reset": false
+    },
+    {
+      "label": "Trial 5: Open horizontal again",
+      "seconds": 5,
+      "reference": "open",
+      "reset": false
+    },
+    {
+      "label": "Trial 5: Close hand",
+      "seconds": 5,
+      "reference": "closed",
+      "reset": false
+    },
+    {
+      "label": "Trial 5: Tilt closed hand",
+      "seconds": 5,
+      "reference": "closed",
+      "reset": false
+    },
+    {
+      "label": "Trial 5: Open hand",
+      "seconds": 5,
+      "reference": "open",
+      "reset": false
+    }
+  ]
+}

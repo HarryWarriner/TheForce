@@ -1,0 +1,91 @@
+step,label,reference,event,elapsed_s,note
+1,Trial 1: Open hand at varied orientation,HAND_OPEN,start,32.220283,
+1,Trial 1: Open hand at varied orientation,HAND_OPEN,end,35.3230779,
+1,Trial 1: Open hand at varied orientation,HAND_OPEN,observation,37.3475401,pass
+2,Trial 1: Partially flex fingers,HAND_UNKNOWN,start,41.0971538,
+2,Trial 1: Partially flex fingers,HAND_UNKNOWN,end,44.2019188,
+2,Trial 1: Partially flex fingers,HAND_UNKNOWN,observation,45.0949169,pass
+3,Trial 1: Close hand at varied orientation,HAND_CLOSED,start,48.312411,
+3,Trial 1: Close hand at varied orientation,HAND_CLOSED,end,51.397336,
+3,Trial 1: Close hand at varied orientation,HAND_CLOSED,observation,52.2246775,pass
+4,Trial 2: Open hand at varied orientation,HAND_OPEN,start,55.3657702,
+4,Trial 2: Open hand at varied orientation,HAND_OPEN,end,58.4413501,
+4,Trial 2: Open hand at varied orientation,HAND_OPEN,observation,59.0867752,pass
+5,Trial 2: Partially flex fingers,HAND_UNKNOWN,start,62.2300647,
+5,Trial 2: Partially flex fingers,HAND_UNKNOWN,end,65.2538377,
+5,Trial 2: Partially flex fingers,HAND_UNKNOWN,observation,66.1407726,pass
+6,Trial 2: Close hand at varied orientation,HAND_CLOSED,start,68.8913963,
+6,Trial 2: Close hand at varied orientation,HAND_CLOSED,end,71.931439,
+6,Trial 2: Close hand at varied orientation,HAND_CLOSED,observation,72.8030311,pass
+7,Trial 3: Open hand at varied orientation,HAND_OPEN,start,75.6194768,
+7,Trial 3: Open hand at varied orientation,HAND_OPEN,end,78.6689855,
+7,Trial 3: Open hand at varied orientation,HAND_OPEN,observation,79.3013402,pass
+8,Trial 3: Partially flex fingers,HAND_UNKNOWN,start,81.4513568,
+8,Trial 3: Partially flex fingers,HAND_UNKNOWN,end,84.4631937,
+8,Trial 3: Partially flex fingers,HAND_UNKNOWN,observation,85.1069572,pass
+9,Trial 3: Close hand at varied orientation,HAND_CLOSED,start,95.0446855,
+9,Trial 3: Close hand at varied orientation,HAND_CLOSED,end,98.0906835,
+9,Trial 3: Close hand at varied orientation,HAND_CLOSED,observation,98.9173638,pass
+10,Trial 4: Open hand at varied orientation,HAND_OPEN,start,101.3760146,
+10,Trial 4: Open hand at varied orientation,HAND_OPEN,end,104.4806985,
+10,Trial 4: Open hand at varied orientation,HAND_OPEN,observation,105.2942775,pass
+11,Trial 4: Partially flex fingers,HAND_UNKNOWN,start,107.1619727,
+11,Trial 4: Partially flex fingers,HAND_UNKNOWN,end,110.2945772,
+11,Trial 4: Partially flex fingers,HAND_UNKNOWN,observation,111.0988736,pass
+12,Trial 4: Close hand at varied orientation,HAND_CLOSED,start,115.482856,
+12,Trial 4: Close hand at varied orientation,HAND_CLOSED,end,118.4939867,
+12,Trial 4: Close hand at varied orientation,HAND_CLOSED,observation,119.2824214,pass
+13,Trial 5: Open hand at varied orientation,HAND_OPEN,start,121.5429769,
+13,Trial 5: Open hand at varied orientation,HAND_OPEN,end,124.5440099,
+13,Trial 5: Open hand at varied orientation,HAND_OPEN,observation,125.3221449,pass
+14,Trial 5: Partially flex fingers,HAND_UNKNOWN,start,129.0989746,
+14,Trial 5: Partially flex fingers,HAND_UNKNOWN,end,132.138641,
+14,Trial 5: Partially flex fingers,HAND_UNKNOWN,observation,132.7069225,pass
+15,Trial 5: Close hand at varied orientation,HAND_CLOSED,start,136.6984103,
+15,Trial 5: Close hand at varied orientation,HAND_CLOSED,end,139.8120602,
+15,Trial 5: Close hand at varied orientation,HAND_CLOSED,observation,140.9003782,pass
+16,Trial 6: Open hand at varied orientation,HAND_OPEN,start,144.8886591,
+16,Trial 6: Open hand at varied orientation,HAND_OPEN,end,147.8914568,
+16,Trial 6: Open hand at varied orientation,HAND_OPEN,observation,148.5106221,pass
+17,Trial 6: Partially flex fingers,HAND_UNKNOWN,start,151.2424211,
+17,Trial 6: Partially flex fingers,HAND_UNKNOWN,end,154.3144357,
+17,Trial 6: Partially flex fingers,HAND_UNKNOWN,observation,157.8045033,pass
+18,Trial 6: Close hand at varied orientation,HAND_CLOSED,start,162.36768,
+18,Trial 6: Close hand at varied orientation,HAND_CLOSED,end,165.4584426,
+18,Trial 6: Close hand at varied orientation,HAND_CLOSED,observation,166.1204377,pass
+19,Trial 7: Open hand at varied orientation,HAND_OPEN,start,168.4605629,
+19,Trial 7: Open hand at varied orientation,HAND_OPEN,end,171.4753413,
+19,Trial 7: Open hand at varied orientation,HAND_OPEN,observation,172.5334385,pass
+20,Trial 7: Partially flex fingers,HAND_UNKNOWN,start,174.7599377,
+20,Trial 7: Partially flex fingers,HAND_UNKNOWN,end,177.7939103,
+20,Trial 7: Partially flex fingers,HAND_UNKNOWN,observation,179.8407174,pass
+21,Trial 7: Close hand at varied orientation,HAND_CLOSED,start,187.0364715,
+21,Trial 7: Close hand at varied orientation,HAND_CLOSED,end,190.1029941,
+21,Trial 7: Close hand at varied orientation,HAND_CLOSED,observation,192.4122527,not assessed
+22,Trial 8: Open hand at varied orientation,HAND_OPEN,start,196.8564231,
+22,Trial 8: Open hand at varied orientation,HAND_OPEN,end,199.8631066,
+22,Trial 8: Open hand at varied orientation,HAND_OPEN,observation,201.2944441,pass
+23,Trial 8: Partially flex fingers,HAND_UNKNOWN,start,208.4810099,
+23,Trial 8: Partially flex fingers,HAND_UNKNOWN,end,211.5631679,
+23,Trial 8: Partially flex fingers,HAND_UNKNOWN,observation,214.4075877,pass
+24,Trial 8: Close hand at varied orientation,HAND_CLOSED,start,221.2713835,
+24,Trial 8: Close hand at varied orientation,HAND_CLOSED,end,224.2905763,
+24,Trial 8: Close hand at varied orientation,HAND_CLOSED,observation,225.2573467,not assessed
+25,Trial 9: Open hand at varied orientation,HAND_OPEN,start,227.9786843,
+25,Trial 9: Open hand at varied orientation,HAND_OPEN,end,231.0608988,
+25,Trial 9: Open hand at varied orientation,HAND_OPEN,observation,232.1325535,pass
+26,Trial 9: Partially flex fingers,HAND_UNKNOWN,start,234.2102132,
+26,Trial 9: Partially flex fingers,HAND_UNKNOWN,end,237.3399143,
+26,Trial 9: Partially flex fingers,HAND_UNKNOWN,observation,238.6365541,pass
+27,Trial 9: Close hand at varied orientation,HAND_CLOSED,start,245.5336543,
+27,Trial 9: Close hand at varied orientation,HAND_CLOSED,end,248.5599495,
+27,Trial 9: Close hand at varied orientation,HAND_CLOSED,observation,250.1318555,pass
+28,Trial 10: Open hand at varied orientation,HAND_OPEN,start,252.5812804,
+28,Trial 10: Open hand at varied orientation,HAND_OPEN,end,255.5933433,
+28,Trial 10: Open hand at varied orientation,HAND_OPEN,observation,256.2889262,pass
+29,Trial 10: Partially flex fingers,HAND_UNKNOWN,start,260.1676895,
+29,Trial 10: Partially flex fingers,HAND_UNKNOWN,end,263.215308,
+29,Trial 10: Partially flex fingers,HAND_UNKNOWN,observation,263.8972665,pass
+30,Trial 10: Close hand at varied orientation,HAND_CLOSED,start,271.2552764,
+30,Trial 10: Close hand at varied orientation,HAND_CLOSED,end,274.3742453,
+30,Trial 10: Close hand at varied orientation,HAND_CLOSED,observation,275.155006,pass

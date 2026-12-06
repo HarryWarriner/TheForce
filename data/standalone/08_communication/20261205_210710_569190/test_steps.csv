@@ -1,0 +1,11 @@
+step,label,reference,event,elapsed_s,note
+1,0.5 m LOS; keep disarmed,0.5 m LOS,start,36.93122490006499,
+1,0.5 m LOS; keep disarmed,0.5 m LOS,end,66.931418400025,
+2,1 m LOS; keep disarmed,1 m LOS,start,105.59537180000916,
+2,1 m LOS; keep disarmed,1 m LOS,end,135.5956685000565,
+3,3 m LOS; keep disarmed,3 m LOS,start,154.35056359996088,
+3,3 m LOS; keep disarmed,3 m LOS,end,184.35097200004384,
+4,5 m LOS; keep disarmed,5 m LOS,start,219.17757069994695,
+4,5 m LOS; keep disarmed,5 m LOS,end,249.17775699985214,
+5,10 m LOS; keep disarmed,10 m LOS,start,259.0841556000523,
+5,10 m LOS; keep disarmed,10 m LOS,aborted,268.36408259999007,interrupted

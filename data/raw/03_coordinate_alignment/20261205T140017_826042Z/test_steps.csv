@@ -1,0 +1,34 @@
+step,label,reference,event,elapsed_s,note
+1,Trial 1: Recalibrate with straight fingers; rotate around multiple axes,calibration,start,58.7749475,
+1,Trial 1: Recalibrate with straight fingers; rotate around multiple axes,calibration,end,77.8541135,
+1,Trial 1: Recalibrate with straight fingers; rotate around multiple axes,calibration,observation,83.6180138,pass
+2,Trial 1: Independent rigid-hand multi-axis motion,rigid hand,start,88.8187368,
+2,Trial 1: Independent rigid-hand multi-axis motion,rigid hand,end,108.9045094,
+2,Trial 1: Independent rigid-hand multi-axis motion,rigid hand,observation,112.0243569,fail
+3,Trial 2: Recalibrate with straight fingers; rotate around multiple axes,calibration,start,119.1666919,
+3,Trial 2: Recalibrate with straight fingers; rotate around multiple axes,calibration,end,141.3316436,
+3,Trial 2: Recalibrate with straight fingers; rotate around multiple axes,calibration,observation,145.5171913,pass
+4,Trial 2: Independent rigid-hand multi-axis motion,rigid hand,start,152.2872353,
+4,Trial 2: Independent rigid-hand multi-axis motion,rigid hand,end,172.3207603,
+4,Trial 2: Independent rigid-hand multi-axis motion,rigid hand,observation,175.1503027,pass
+5,Trial 3: Recalibrate with straight fingers; rotate around multiple axes,calibration,start,183.391163,
+5,Trial 3: Recalibrate with straight fingers; rotate around multiple axes,calibration,end,202.5208694,
+5,Trial 3: Recalibrate with straight fingers; rotate around multiple axes,calibration,observation,208.9005404,pass
+6,Trial 3: Independent rigid-hand multi-axis motion,rigid hand,start,213.6393383,
+6,Trial 3: Independent rigid-hand multi-axis motion,rigid hand,end,233.7963066,
+6,Trial 3: Independent rigid-hand multi-axis motion,rigid hand,observation,238.6327967,pass
+7,Trial 4: Recalibrate with straight fingers; rotate around multiple axes,calibration,start,247.7397871,
+7,Trial 4: Recalibrate with straight fingers; rotate around multiple axes,calibration,end,269.8043658,
+7,Trial 4: Recalibrate with straight fingers; rotate around multiple axes,calibration,observation,272.8954072,pass
+8,Trial 4: Independent rigid-hand multi-axis motion,rigid hand,start,274.8705204,
+8,Trial 4: Independent rigid-hand multi-axis motion,rigid hand,end,294.9202183,
+8,Trial 4: Independent rigid-hand multi-axis motion,rigid hand,observation,296.6309941,pass
+9,Trial 5: Recalibrate with straight fingers; rotate around multiple axes,calibration,start,298.3990125,
+9,Trial 5: Recalibrate with straight fingers; rotate around multiple axes,calibration,end,323.4829263,
+9,Trial 5: Recalibrate with straight fingers; rotate around multiple axes,calibration,observation,327.4393542,pass
+10,Trial 5: Independent rigid-hand multi-axis motion,rigid hand,start,336.6211887,
+10,Trial 5: Independent rigid-hand multi-axis motion,rigid hand,end,356.7641392,
+10,Trial 5: Independent rigid-hand multi-axis motion,rigid hand,observation,359.4205118,pass
+11,Trial 6: Recalibrate with straight fingers; rotate around multiple axes,calibration,start,368.6395257,
+11,Trial 6: Recalibrate with straight fingers; rotate around multiple axes,calibration,end,393.7684314,
+11,Trial 6: Recalibrate with straight fingers; rotate around multiple axes,calibration,observation,398.2048998,pass

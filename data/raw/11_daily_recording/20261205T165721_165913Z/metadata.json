@@ -1,0 +1,37 @@
+{
+  "start_utc": "2026-12-05T16:57:21.167978+00:00",
+  "port": "COM10",
+  "timestamp_source": "host monotonic clock at packet parsing; not sensor acquisition",
+  "config": {
+    "PORT": "COM10",
+    "BAUD": 115200,
+    "DT": 0.02,
+    "STATIC_SAMPLES": 150,
+    "DYNAMIC_SAMPLES": 500,
+    "WINDOW": 250,
+    "ACC_GAIN": 1.5,
+    "OPEN_THRESHOLD": 35,
+    "CLOSED_THRESHOLD": 75,
+    "CONFIRM_SAMPLES": 5,
+    "HAND": 3,
+    "NAMES": [
+      "Thumb",
+      "Index",
+      "Middle",
+      "Back of hand"
+    ],
+    "TILT_THRESHOLD": 20,
+    "TILT_RELEASE": 12,
+    "FORWARD_AXIS": 1,
+    "RIGHT_AXIS": 0,
+    "FORWARD_SIGN": 1,
+    "RIGHT_SIGN": -1,
+    "MAX_ROLL": 150,
+    "MAX_PITCH": 75,
+    "DATA_TIMEOUT": 0.25
+  },
+  "end_utc": "2026-12-05T16:57:28.812887+00:00",
+  "duration_s": 7.646965,
+  "valid_packets": 380,
+  "invalid_records": 0
+}

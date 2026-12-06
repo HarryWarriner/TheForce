@@ -1,0 +1,127 @@
+{
+  "test": 3,
+  "seed": 42,
+  "allow_motion": false,
+  "steps": [
+    {
+      "label": "Trial 1: Recalibrate with straight fingers; rotate around multiple axes",
+      "seconds": 0,
+      "reference": "calibration",
+      "reset": true
+    },
+    {
+      "label": "Trial 1: Independent rigid-hand multi-axis motion",
+      "seconds": 20,
+      "reference": "rigid hand",
+      "reset": false
+    },
+    {
+      "label": "Trial 2: Recalibrate with straight fingers; rotate around multiple axes",
+      "seconds": 0,
+      "reference": "calibration",
+      "reset": true
+    },
+    {
+      "label": "Trial 2: Independent rigid-hand multi-axis motion",
+      "seconds": 20,
+      "reference": "rigid hand",
+      "reset": false
+    },
+    {
+      "label": "Trial 3: Recalibrate with straight fingers; rotate around multiple axes",
+      "seconds": 0,
+      "reference": "calibration",
+      "reset": true
+    },
+    {
+      "label": "Trial 3: Independent rigid-hand multi-axis motion",
+      "seconds": 20,
+      "reference": "rigid hand",
+      "reset": false
+    },
+    {
+      "label": "Trial 4: Recalibrate with straight fingers; rotate around multiple axes",
+      "seconds": 0,
+      "reference": "calibration",
+      "reset": true
+    },
+    {
+      "label": "Trial 4: Independent rigid-hand multi-axis motion",
+      "seconds": 20,
+      "reference": "rigid hand",
+      "reset": false
+    },
+    {
+      "label": "Trial 5: Recalibrate with straight fingers; rotate around multiple axes",
+      "seconds": 0,
+      "reference": "calibration",
+      "reset": true
+    },
+    {
+      "label": "Trial 5: Independent rigid-hand multi-axis motion",
+      "seconds": 20,
+      "reference": "rigid hand",
+      "reset": false
+    },
+    {
+      "label": "Trial 6: Recalibrate with straight fingers; rotate around multiple axes",
+      "seconds": 0,
+      "reference": "calibration",
+      "reset": true
+    },
+    {
+      "label": "Trial 6: Independent rigid-hand multi-axis motion",
+      "seconds": 20,
+      "reference": "rigid hand",
+      "reset": false
+    },
+    {
+      "label": "Trial 7: Recalibrate with straight fingers; rotate around multiple axes",
+      "seconds": 0,
+      "reference": "calibration",
+      "reset": true
+    },
+    {
+      "label": "Trial 7: Independent rigid-hand multi-axis motion",
+      "seconds": 20,
+      "reference": "rigid hand",
+      "reset": false
+    },
+    {
+      "label": "Trial 8: Recalibrate with straight fingers; rotate around multiple axes",
+      "seconds": 0,
+      "reference": "calibration",
+      "reset": true
+    },
+    {
+      "label": "Trial 8: Independent rigid-hand multi-axis motion",
+      "seconds": 20,
+      "reference": "rigid hand",
+      "reset": false
+    },
+    {
+      "label": "Trial 9: Recalibrate with straight fingers; rotate around multiple axes",
+      "seconds": 0,
+      "reference": "calibration",
+      "reset": true
+    },
+    {
+      "label": "Trial 9: Independent rigid-hand multi-axis motion",
+      "seconds": 20,
+      "reference": "rigid hand",
+      "reset": false
+    },
+    {
+      "label": "Trial 10: Recalibrate with straight fingers; rotate around multiple axes",
+      "seconds": 0,
+      "reference": "calibration",
+      "reset": true
+    },
+    {
+      "label": "Trial 10: Independent rigid-hand multi-axis motion",
+      "seconds": 20,
+      "reference": "rigid hand",
+      "reset": false
+    }
+  ]
+}

@@ -1,4 +1,0 @@
-session,test,date,duration_s,raw_packets,raw_values,processed_samples,invalid_records,labelled_seconds,labels,armed_samples
-11_daily_recording\20261204T225422_804748Z,11_daily_recording,2026-12-04,293.0498258,14648,351552,13248,1,211.31300209999998,7,0
-11_daily_recording\20261204T230339_992561Z,11_daily_recording,2026-12-04,179.626954,8977,215448,7727,1,96.61112349999999,7,0
-11_daily_recording\20261204T231020_158241Z,11_daily_recording,2026-12-04,220.4825564,11020,264480,9770,1,123.0988934,15,0

@@ -1,0 +1,121 @@
+step,label,reference,event,elapsed_s,note
+1,Trial 1: Open horizontal,open,start,31.3127393,
+1,Trial 1: Open horizontal,open,end,36.3193997,
+1,Trial 1: Open horizontal,open,observation,37.9652133,pass
+2,Trial 1: Open tilted upwards,open,start,40.1657036,
+2,Trial 1: Open tilted upwards,open,end,45.2319625,
+2,Trial 1: Open tilted upwards,open,observation,46.134497,pass
+3,Trial 1: Open vertical,open,start,54.436515,
+3,Trial 1: Open vertical,open,end,59.4889485,
+3,Trial 1: Open vertical,open,observation,61.1863517,pass
+4,Trial 1: Open tilted sideways,open,start,65.0243228,
+4,Trial 1: Open tilted sideways,open,end,70.0536522,
+4,Trial 1: Open tilted sideways,open,observation,71.2144615,pass
+5,Trial 1: Open horizontal again,open,start,75.9964544,
+5,Trial 1: Open horizontal again,open,end,81.1233934,
+5,Trial 1: Open horizontal again,open,observation,82.1791131,pass
+6,Trial 1: Close hand,closed,start,87.0727164,
+6,Trial 1: Close hand,closed,end,92.1384234,
+6,Trial 1: Close hand,closed,observation,93.9239193,pass
+7,Trial 1: Tilt closed hand,closed,start,101.456475,
+7,Trial 1: Tilt closed hand,closed,end,106.5709947,
+7,Trial 1: Tilt closed hand,closed,observation,108.8878162,pass
+8,Trial 1: Open hand,open,start,112.506767,
+8,Trial 1: Open hand,open,end,117.6237897,
+8,Trial 1: Open hand,open,observation,118.6786793,pass
+9,Trial 2: Open horizontal,open,start,123.7043018,
+9,Trial 2: Open horizontal,open,end,128.7571406,
+9,Trial 2: Open horizontal,open,observation,130.3143998,pass
+10,Trial 2: Open tilted upwards,open,start,133.1464854,
+10,Trial 2: Open tilted upwards,open,end,138.229228,
+10,Trial 2: Open tilted upwards,open,observation,139.8391892,pass
+11,Trial 2: Open vertical,open,start,144.9022281,
+11,Trial 2: Open vertical,open,end,150.0192341,
+11,Trial 2: Open vertical,open,observation,151.0531121,pass
+12,Trial 2: Open tilted sideways,open,start,154.186289,
+12,Trial 2: Open tilted sideways,open,end,159.2772744,
+12,Trial 2: Open tilted sideways,open,observation,159.9470324,pass
+13,Trial 2: Open horizontal again,open,start,162.766891,
+13,Trial 2: Open horizontal again,open,end,167.8192149,
+13,Trial 2: Open horizontal again,open,observation,168.8897683,pass
+14,Trial 2: Close hand,closed,start,178.5335728,
+14,Trial 2: Close hand,closed,end,183.5553532,
+14,Trial 2: Close hand,closed,observation,189.8129174,pass
+15,Trial 2: Tilt closed hand,closed,start,193.3986275,
+15,Trial 2: Tilt closed hand,closed,end,198.4883151,
+15,Trial 2: Tilt closed hand,closed,observation,199.5331796,pass
+16,Trial 2: Open hand,open,start,202.4893187,
+16,Trial 2: Open hand,open,end,207.5736068,
+16,Trial 2: Open hand,open,observation,209.3948438,pass
+17,Trial 3: Open horizontal,open,start,210.9589405,
+17,Trial 3: Open horizontal,open,end,216.0036405,
+17,Trial 3: Open horizontal,open,observation,218.4746726,pass
+18,Trial 3: Open tilted upwards,open,start,220.6731476,
+18,Trial 3: Open tilted upwards,open,end,225.7595225,
+18,Trial 3: Open tilted upwards,open,observation,226.4078844,pass
+19,Trial 3: Open vertical,open,start,229.9023862,
+19,Trial 3: Open vertical,open,end,235.0354601,
+19,Trial 3: Open vertical,open,observation,235.9912836,pass
+20,Trial 3: Open tilted sideways,open,start,240.3183912,
+20,Trial 3: Open tilted sideways,open,end,245.3906198,
+20,Trial 3: Open tilted sideways,open,observation,246.477407,pass
+21,Trial 3: Open horizontal again,open,start,250.2675818,
+21,Trial 3: Open horizontal again,open,end,255.2701922,
+21,Trial 3: Open horizontal again,open,observation,256.1854259,pass
+22,Trial 3: Close hand,closed,start,260.7629427,
+22,Trial 3: Close hand,closed,end,265.8202652,
+22,Trial 3: Close hand,closed,observation,266.7694029,pass
+23,Trial 3: Tilt closed hand,closed,start,269.7964455,
+23,Trial 3: Tilt closed hand,closed,end,274.8353793,
+23,Trial 3: Tilt closed hand,closed,observation,275.879662,pass
+24,Trial 3: Open hand,open,start,279.4729889,
+24,Trial 3: Open hand,open,end,284.5896403,
+24,Trial 3: Open hand,open,observation,285.266559,pass
+25,Trial 4: Open horizontal,open,start,286.6955128,
+25,Trial 4: Open horizontal,open,end,291.7477152,
+25,Trial 4: Open horizontal,open,observation,292.7995325,pass
+26,Trial 4: Open tilted upwards,open,start,295.6325715,
+26,Trial 4: Open tilted upwards,open,end,300.6705695,
+26,Trial 4: Open tilted upwards,open,observation,301.1971343,pass
+27,Trial 4: Open vertical,open,start,305.4043788,
+27,Trial 4: Open vertical,open,end,310.502494,
+27,Trial 4: Open vertical,open,observation,311.1580546,pass
+28,Trial 4: Open tilted sideways,open,start,314.0813393,
+28,Trial 4: Open tilted sideways,open,end,319.1412513,
+28,Trial 4: Open tilted sideways,open,observation,319.9264741,pass
+29,Trial 4: Open horizontal again,open,start,321.9922108,
+29,Trial 4: Open horizontal again,open,end,327.1248477,
+29,Trial 4: Open horizontal again,open,observation,328.2157497,pass
+30,Trial 4: Close hand,closed,start,335.8382017,
+30,Trial 4: Close hand,closed,end,340.957648,
+30,Trial 4: Close hand,closed,observation,341.4891986,pass
+31,Trial 4: Tilt closed hand,closed,start,344.2698932,
+31,Trial 4: Tilt closed hand,closed,end,349.2939857,
+31,Trial 4: Tilt closed hand,closed,observation,350.2218039,pass
+32,Trial 4: Open hand,open,start,355.5094293,
+32,Trial 4: Open hand,open,end,360.615695,
+32,Trial 4: Open hand,open,observation,361.5453207,pass
+33,Trial 5: Open horizontal,open,start,362.7131861,
+33,Trial 5: Open horizontal,open,end,367.8011632,
+33,Trial 5: Open horizontal,open,observation,368.6290944,pass
+34,Trial 5: Open tilted upwards,open,start,371.8350676,
+34,Trial 5: Open tilted upwards,open,end,376.9217573,
+34,Trial 5: Open tilted upwards,open,observation,377.8247286,pass
+35,Trial 5: Open vertical,open,start,380.4890891,
+35,Trial 5: Open vertical,open,end,385.508472,
+35,Trial 5: Open vertical,open,observation,386.0144873,pass
+36,Trial 5: Open tilted sideways,open,start,389.8132009,
+36,Trial 5: Open tilted sideways,open,end,394.9306507,
+36,Trial 5: Open tilted sideways,open,observation,395.7535393,pass
+37,Trial 5: Open horizontal again,open,start,399.116585,
+37,Trial 5: Open horizontal again,open,end,404.1578843,
+37,Trial 5: Open horizontal again,open,observation,404.8016251,pass
+38,Trial 5: Close hand,closed,start,408.4637879,
+38,Trial 5: Close hand,closed,end,413.5399516,
+38,Trial 5: Close hand,closed,observation,414.4298437,pass
+39,Trial 5: Tilt closed hand,closed,start,415.8380171,
+39,Trial 5: Tilt closed hand,closed,end,420.9584447,
+39,Trial 5: Tilt closed hand,closed,observation,422.2388784,pass
+40,Trial 5: Open hand,open,start,425.0132922,
+40,Trial 5: Open hand,open,end,430.0780804,
+40,Trial 5: Open hand,open,observation,430.9792867,pass

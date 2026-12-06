@@ -1,0 +1,16 @@
+{
+  "start_utc": "2026-12-05T21:07:10.569166+00:00",
+  "duration_s": 268.460851599928,
+  "valid_packets": 6518,
+  "invalid_records": 3297,
+  "source": "embedded telemetry",
+  "port": "COM10",
+  "receiver_port": "COM8",
+  "config": {
+    "DT": 0.02,
+    "OPEN_THRESHOLD": 35,
+    "CLOSED_THRESHOLD": 80,
+    "gyro_range_dps": 1000
+  },
+  "reader_error": null
+}

@@ -1,0 +1,10 @@
+step,label,reference,event,elapsed_s,note
+1,Trial 1: Glove stationary on table,stationary,start,26.0427496,
+1,Trial 1: Glove stationary on table,stationary,end,86.1222097,
+1,Trial 1: Glove stationary on table,stationary,observation,95.6396074,pass
+2,Trial 2: Glove stationary on table,stationary,start,110.7145773,
+2,Trial 2: Glove stationary on table,stationary,end,170.7342839,
+2,Trial 2: Glove stationary on table,stationary,observation,173.9417587,pass
+3,Trial 3: Glove stationary on table,stationary,start,189.2923325,
+3,Trial 3: Glove stationary on table,stationary,end,249.375882,
+3,Trial 3: Glove stationary on table,stationary,observation,252.6400258,pass

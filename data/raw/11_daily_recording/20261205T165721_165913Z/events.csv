@@ -1,0 +1,4 @@
+elapsed_s,event,detail
+0.0030485,calibration_start,1
+3.0705436,calibration_attempt,"{'stage': 'static', 'accepted': False, 'reason': 'Movement detected — keep open hand still; retrying'}"
+6.0027729,calibration_attempt,"{'stage': 'static', 'accepted': False, 'reason': 'Movement detected — keep open hand still; retrying'}"

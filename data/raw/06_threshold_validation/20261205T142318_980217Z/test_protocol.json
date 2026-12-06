@@ -1,0 +1,547 @@
+{
+  "test": 6,
+  "seed": 42,
+  "allow_motion": false,
+  "steps": [
+    {
+      "label": "Trial 1: Open hand at varied orientation",
+      "seconds": 3,
+      "reference": "HAND_OPEN",
+      "reset": false
+    },
+    {
+      "label": "Trial 1: Partially flex fingers",
+      "seconds": 3,
+      "reference": "HAND_UNKNOWN",
+      "reset": false
+    },
+    {
+      "label": "Trial 1: Close hand at varied orientation",
+      "seconds": 3,
+      "reference": "HAND_CLOSED",
+      "reset": false
+    },
+    {
+      "label": "Trial 2: Open hand at varied orientation",
+      "seconds": 3,
+      "reference": "HAND_OPEN",
+      "reset": false
+    },
+    {
+      "label": "Trial 2: Partially flex fingers",
+      "seconds": 3,
+      "reference": "HAND_UNKNOWN",
+      "reset": false
+    },
+    {
+      "label": "Trial 2: Close hand at varied orientation",
+      "seconds": 3,
+      "reference": "HAND_CLOSED",
+      "reset": false
+    },
+    {
+      "label": "Trial 3: Open hand at varied orientation",
+      "seconds": 3,
+      "reference": "HAND_OPEN",
+      "reset": false
+    },
+    {
+      "label": "Trial 3: Partially flex fingers",
+      "seconds": 3,
+      "reference": "HAND_UNKNOWN",
+      "reset": false
+    },
+    {
+      "label": "Trial 3: Close hand at varied orientation",
+      "seconds": 3,
+      "reference": "HAND_CLOSED",
+      "reset": false
+    },
+    {
+      "label": "Trial 4: Open hand at varied orientation",
+      "seconds": 3,
+      "reference": "HAND_OPEN",
+      "reset": false
+    },
+    {
+      "label": "Trial 4: Partially flex fingers",
+      "seconds": 3,
+      "reference": "HAND_UNKNOWN",
+      "reset": false
+    },
+    {
+      "label": "Trial 4: Close hand at varied orientation",
+      "seconds": 3,
+      "reference": "HAND_CLOSED",
+      "reset": false
+    },
+    {
+      "label": "Trial 5: Open hand at varied orientation",
+      "seconds": 3,
+      "reference": "HAND_OPEN",
+      "reset": false
+    },
+    {
+      "label": "Trial 5: Partially flex fingers",
+      "seconds": 3,
+      "reference": "HAND_UNKNOWN",
+      "reset": false
+    },
+    {
+      "label": "Trial 5: Close hand at varied orientation",
+      "seconds": 3,
+      "reference": "HAND_CLOSED",
+      "reset": false
+    },
+    {
+      "label": "Trial 6: Open hand at varied orientation",
+      "seconds": 3,
+      "reference": "HAND_OPEN",
+      "reset": false
+    },
+    {
+      "label": "Trial 6: Partially flex fingers",
+      "seconds": 3,
+      "reference": "HAND_UNKNOWN",
+      "reset": false
+    },
+    {
+      "label": "Trial 6: Close hand at varied orientation",
+      "seconds": 3,
+      "reference": "HAND_CLOSED",
+      "reset": false
+    },
+    {
+      "label": "Trial 7: Open hand at varied orientation",
+      "seconds": 3,
+      "reference": "HAND_OPEN",
+      "reset": false
+    },
+    {
+      "label": "Trial 7: Partially flex fingers",
+      "seconds": 3,
+      "reference": "HAND_UNKNOWN",
+      "reset": false
+    },
+    {
+      "label": "Trial 7: Close hand at varied orientation",
+      "seconds": 3,
+      "reference": "HAND_CLOSED",
+      "reset": false
+    },
+    {
+      "label": "Trial 8: Open hand at varied orientation",
+      "seconds": 3,
+      "reference": "HAND_OPEN",
+      "reset": false
+    },
+    {
+      "label": "Trial 8: Partially flex fingers",
+      "seconds": 3,
+      "reference": "HAND_UNKNOWN",
+      "reset": false
+    },
+    {
+      "label": "Trial 8: Close hand at varied orientation",
+      "seconds": 3,
+      "reference": "HAND_CLOSED",
+      "reset": false
+    },
+    {
+      "label": "Trial 9: Open hand at varied orientation",
+      "seconds": 3,
+      "reference": "HAND_OPEN",
+      "reset": false
+    },
+    {
+      "label": "Trial 9: Partially flex fingers",
+      "seconds": 3,
+      "reference": "HAND_UNKNOWN",
+      "reset": false
+    },
+    {
+      "label": "Trial 9: Close hand at varied orientation",
+      "seconds": 3,
+      "reference": "HAND_CLOSED",
+      "reset": false
+    },
+    {
+      "label": "Trial 10: Open hand at varied orientation",
+      "seconds": 3,
+      "reference": "HAND_OPEN",
+      "reset": false
+    },
+    {
+      "label": "Trial 10: Partially flex fingers",
+      "seconds": 3,
+      "reference": "HAND_UNKNOWN",
+      "reset": false
+    },
+    {
+      "label": "Trial 10: Close hand at varied orientation",
+      "seconds": 3,
+      "reference": "HAND_CLOSED",
+      "reset": false
+    },
+    {
+      "label": "Trial 11: Open hand at varied orientation",
+      "seconds": 3,
+      "reference": "HAND_OPEN",
+      "reset": false
+    },
+    {
+      "label": "Trial 11: Partially flex fingers",
+      "seconds": 3,
+      "reference": "HAND_UNKNOWN",
+      "reset": false
+    },
+    {
+      "label": "Trial 11: Close hand at varied orientation",
+      "seconds": 3,
+      "reference": "HAND_CLOSED",
+      "reset": false
+    },
+    {
+      "label": "Trial 12: Open hand at varied orientation",
+      "seconds": 3,
+      "reference": "HAND_OPEN",
+      "reset": false
+    },
+    {
+      "label": "Trial 12: Partially flex fingers",
+      "seconds": 3,
+      "reference": "HAND_UNKNOWN",
+      "reset": false
+    },
+    {
+      "label": "Trial 12: Close hand at varied orientation",
+      "seconds": 3,
+      "reference": "HAND_CLOSED",
+      "reset": false
+    },
+    {
+      "label": "Trial 13: Open hand at varied orientation",
+      "seconds": 3,
+      "reference": "HAND_OPEN",
+      "reset": false
+    },
+    {
+      "label": "Trial 13: Partially flex fingers",
+      "seconds": 3,
+      "reference": "HAND_UNKNOWN",
+      "reset": false
+    },
+    {
+      "label": "Trial 13: Close hand at varied orientation",
+      "seconds": 3,
+      "reference": "HAND_CLOSED",
+      "reset": false
+    },
+    {
+      "label": "Trial 14: Open hand at varied orientation",
+      "seconds": 3,
+      "reference": "HAND_OPEN",
+      "reset": false
+    },
+    {
+      "label": "Trial 14: Partially flex fingers",
+      "seconds": 3,
+      "reference": "HAND_UNKNOWN",
+      "reset": false
+    },
+    {
+      "label": "Trial 14: Close hand at varied orientation",
+      "seconds": 3,
+      "reference": "HAND_CLOSED",
+      "reset": false
+    },
+    {
+      "label": "Trial 15: Open hand at varied orientation",
+      "seconds": 3,
+      "reference": "HAND_OPEN",
+      "reset": false
+    },
+    {
+      "label": "Trial 15: Partially flex fingers",
+      "seconds": 3,
+      "reference": "HAND_UNKNOWN",
+      "reset": false
+    },
+    {
+      "label": "Trial 15: Close hand at varied orientation",
+      "seconds": 3,
+      "reference": "HAND_CLOSED",
+      "reset": false
+    },
+    {
+      "label": "Trial 16: Open hand at varied orientation",
+      "seconds": 3,
+      "reference": "HAND_OPEN",
+      "reset": false
+    },
+    {
+      "label": "Trial 16: Partially flex fingers",
+      "seconds": 3,
+      "reference": "HAND_UNKNOWN",
+      "reset": false
+    },
+    {
+      "label": "Trial 16: Close hand at varied orientation",
+      "seconds": 3,
+      "reference": "HAND_CLOSED",
+      "reset": false
+    },
+    {
+      "label": "Trial 17: Open hand at varied orientation",
+      "seconds": 3,
+      "reference": "HAND_OPEN",
+      "reset": false
+    },
+    {
+      "label": "Trial 17: Partially flex fingers",
+      "seconds": 3,
+      "reference": "HAND_UNKNOWN",
+      "reset": false
+    },
+    {
+      "label": "Trial 17: Close hand at varied orientation",
+      "seconds": 3,
+      "reference": "HAND_CLOSED",
+      "reset": false
+    },
+    {
+      "label": "Trial 18: Open hand at varied orientation",
+      "seconds": 3,
+      "reference": "HAND_OPEN",
+      "reset": false
+    },
+    {
+      "label": "Trial 18: Partially flex fingers",
+      "seconds": 3,
+      "reference": "HAND_UNKNOWN",
+      "reset": false
+    },
+    {
+      "label": "Trial 18: Close hand at varied orientation",
+      "seconds": 3,
+      "reference": "HAND_CLOSED",
+      "reset": false
+    },
+    {
+      "label": "Trial 19: Open hand at varied orientation",
+      "seconds": 3,
+      "reference": "HAND_OPEN",
+      "reset": false
+    },
+    {
+      "label": "Trial 19: Partially flex fingers",
+      "seconds": 3,
+      "reference": "HAND_UNKNOWN",
+      "reset": false
+    },
+    {
+      "label": "Trial 19: Close hand at varied orientation",
+      "seconds": 3,
+      "reference": "HAND_CLOSED",
+      "reset": false
+    },
+    {
+      "label": "Trial 20: Open hand at varied orientation",
+      "seconds": 3,
+      "reference": "HAND_OPEN",
+      "reset": false
+    },
+    {
+      "label": "Trial 20: Partially flex fingers",
+      "seconds": 3,
+      "reference": "HAND_UNKNOWN",
+      "reset": false
+    },
+    {
+      "label": "Trial 20: Close hand at varied orientation",
+      "seconds": 3,
+      "reference": "HAND_CLOSED",
+      "reset": false
+    },
+    {
+      "label": "Trial 21: Open hand at varied orientation",
+      "seconds": 3,
+      "reference": "HAND_OPEN",
+      "reset": false
+    },
+    {
+      "label": "Trial 21: Partially flex fingers",
+      "seconds": 3,
+      "reference": "HAND_UNKNOWN",
+      "reset": false
+    },
+    {
+      "label": "Trial 21: Close hand at varied orientation",
+      "seconds": 3,
+      "reference": "HAND_CLOSED",
+      "reset": false
+    },
+    {
+      "label": "Trial 22: Open hand at varied orientation",
+      "seconds": 3,
+      "reference": "HAND_OPEN",
+      "reset": false
+    },
+    {
+      "label": "Trial 22: Partially flex fingers",
+      "seconds": 3,
+      "reference": "HAND_UNKNOWN",
+      "reset": false
+    },
+    {
+      "label": "Trial 22: Close hand at varied orientation",
+      "seconds": 3,
+      "reference": "HAND_CLOSED",
+      "reset": false
+    },
+    {
+      "label": "Trial 23: Open hand at varied orientation",
+      "seconds": 3,
+      "reference": "HAND_OPEN",
+      "reset": false
+    },
+    {
+      "label": "Trial 23: Partially flex fingers",
+      "seconds": 3,
+      "reference": "HAND_UNKNOWN",
+      "reset": false
+    },
+    {
+      "label": "Trial 23: Close hand at varied orientation",
+      "seconds": 3,
+      "reference": "HAND_CLOSED",
+      "reset": false
+    },
+    {
+      "label": "Trial 24: Open hand at varied orientation",
+      "seconds": 3,
+      "reference": "HAND_OPEN",
+      "reset": false
+    },
+    {
+      "label": "Trial 24: Partially flex fingers",
+      "seconds": 3,
+      "reference": "HAND_UNKNOWN",
+      "reset": false
+    },
+    {
+      "label": "Trial 24: Close hand at varied orientation",
+      "seconds": 3,
+      "reference": "HAND_CLOSED",
+      "reset": false
+    },
+    {
+      "label": "Trial 25: Open hand at varied orientation",
+      "seconds": 3,
+      "reference": "HAND_OPEN",
+      "reset": false
+    },
+    {
+      "label": "Trial 25: Partially flex fingers",
+      "seconds": 3,
+      "reference": "HAND_UNKNOWN",
+      "reset": false
+    },
+    {
+      "label": "Trial 25: Close hand at varied orientation",
+      "seconds": 3,
+      "reference": "HAND_CLOSED",
+      "reset": false
+    },
+    {
+      "label": "Trial 26: Open hand at varied orientation",
+      "seconds": 3,
+      "reference": "HAND_OPEN",
+      "reset": false
+    },
+    {
+      "label": "Trial 26: Partially flex fingers",
+      "seconds": 3,
+      "reference": "HAND_UNKNOWN",
+      "reset": false
+    },
+    {
+      "label": "Trial 26: Close hand at varied orientation",
+      "seconds": 3,
+      "reference": "HAND_CLOSED",
+      "reset": false
+    },
+    {
+      "label": "Trial 27: Open hand at varied orientation",
+      "seconds": 3,
+      "reference": "HAND_OPEN",
+      "reset": false
+    },
+    {
+      "label": "Trial 27: Partially flex fingers",
+      "seconds": 3,
+      "reference": "HAND_UNKNOWN",
+      "reset": false
+    },
+    {
+      "label": "Trial 27: Close hand at varied orientation",
+      "seconds": 3,
+      "reference": "HAND_CLOSED",
+      "reset": false
+    },
+    {
+      "label": "Trial 28: Open hand at varied orientation",
+      "seconds": 3,
+      "reference": "HAND_OPEN",
+      "reset": false
+    },
+    {
+      "label": "Trial 28: Partially flex fingers",
+      "seconds": 3,
+      "reference": "HAND_UNKNOWN",
+      "reset": false
+    },
+    {
+      "label": "Trial 28: Close hand at varied orientation",
+      "seconds": 3,
+      "reference": "HAND_CLOSED",
+      "reset": false
+    },
+    {
+      "label": "Trial 29: Open hand at varied orientation",
+      "seconds": 3,
+      "reference": "HAND_OPEN",
+      "reset": false
+    },
+    {
+      "label": "Trial 29: Partially flex fingers",
+      "seconds": 3,
+      "reference": "HAND_UNKNOWN",
+      "reset": false
+    },
+    {
+      "label": "Trial 29: Close hand at varied orientation",
+      "seconds": 3,
+      "reference": "HAND_CLOSED",
+      "reset": false
+    },
+    {
+      "label": "Trial 30: Open hand at varied orientation",
+      "seconds": 3,
+      "reference": "HAND_OPEN",
+      "reset": false
+    },
+    {
+      "label": "Trial 30: Partially flex fingers",
+      "seconds": 3,
+      "reference": "HAND_UNKNOWN",
+      "reset": false
+    },
+    {
+      "label": "Trial 30: Close hand at varied orientation",
+      "seconds": 3,
+      "reference": "HAND_CLOSED",
+      "reset": false
+    }
+  ]
+}

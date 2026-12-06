@@ -1,0 +1,5 @@
+elapsed_s,message
+5.9271061001345515,# STATUS: ARMED - STOPPED | Hand: UNKNOWN (current UNKNOWN) | Cmd: x STOP | Index: 59.2 deg | Middle: 46.5 deg | Roll: -3.9 | Pitch: 6.0 | Radio: INITIALISED | Raw telemetry ON
+6.142259600106627,# STATUS: ARMED - STOPPED | Hand: CLOSED (current CLOSED) | Cmd: x STOP | Index: 100.5 deg | Middle: 95.7 deg | Roll: -2.8 | Pitch: -2.3 | Radio: INITIALISED | Raw telemetry ON
+11.907142800046131,# STATUS: ARMED - STOPPED | Hand: UNKNOWN (current UNKNOWN) | Cmd: x STOP | Index: 80.5 deg | Middle: 64.3 deg | Roll: 6.9 | Pitch: 2.9 | Radio: INITIALISED | Raw telemetry ON
+12.26670360006392,# STATUS: ARMED - STOPPED | Hand: OPEN (current OPEN) | Cmd: x STOP | Index: 26.1 deg | Middle: 23.3 deg | Roll: 6.1 | Pitch: 6.6 | Radio: INITIALISED | Raw telemetry ON

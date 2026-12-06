@@ -1,0 +1,67 @@
+{
+  "test": 2,
+  "seed": 42,
+  "allow_motion": false,
+  "steps": [
+    {
+      "label": "Trial 1: Recalibrate: stationary, rigid rotation, stationary",
+      "seconds": 0,
+      "reference": "calibration",
+      "reset": true
+    },
+    {
+      "label": "Trial 1: Independent stationary hold",
+      "seconds": 30,
+      "reference": "zero angular velocity",
+      "reset": false
+    },
+    {
+      "label": "Trial 2: Recalibrate: stationary, rigid rotation, stationary",
+      "seconds": 0,
+      "reference": "calibration",
+      "reset": true
+    },
+    {
+      "label": "Trial 2: Independent stationary hold",
+      "seconds": 30,
+      "reference": "zero angular velocity",
+      "reset": false
+    },
+    {
+      "label": "Trial 3: Recalibrate: stationary, rigid rotation, stationary",
+      "seconds": 0,
+      "reference": "calibration",
+      "reset": true
+    },
+    {
+      "label": "Trial 3: Independent stationary hold",
+      "seconds": 30,
+      "reference": "zero angular velocity",
+      "reset": false
+    },
+    {
+      "label": "Trial 4: Recalibrate: stationary, rigid rotation, stationary",
+      "seconds": 0,
+      "reference": "calibration",
+      "reset": true
+    },
+    {
+      "label": "Trial 4: Independent stationary hold",
+      "seconds": 30,
+      "reference": "zero angular velocity",
+      "reset": false
+    },
+    {
+      "label": "Trial 5: Recalibrate: stationary, rigid rotation, stationary",
+      "seconds": 0,
+      "reference": "calibration",
+      "reset": true
+    },
+    {
+      "label": "Trial 5: Independent stationary hold",
+      "seconds": 30,
+      "reference": "zero angular velocity",
+      "reset": false
+    }
+  ]
+}

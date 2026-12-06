@@ -1,0 +1,217 @@
+{
+  "test": 5,
+  "seed": 42,
+  "allow_motion": false,
+  "steps": [
+    {
+      "label": "Trial 1: Hold hand at 0 degrees using angle jig; pitch only",
+      "seconds": 5,
+      "reference": "0",
+      "reset": false
+    },
+    {
+      "label": "Trial 1: Hold hand at 30 degrees using angle jig; pitch only",
+      "seconds": 5,
+      "reference": "30",
+      "reset": false
+    },
+    {
+      "label": "Trial 1: Hold hand at 60 degrees using angle jig; pitch only",
+      "seconds": 5,
+      "reference": "60",
+      "reset": false
+    },
+    {
+      "label": "Trial 1: Hold hand at 0 degrees using angle jig; pitch only",
+      "seconds": 5,
+      "reference": "0",
+      "reset": false
+    },
+    {
+      "label": "Trial 1: Hold hand at -30 degrees using angle jig; pitch only",
+      "seconds": 5,
+      "reference": "-30",
+      "reset": false
+    },
+    {
+      "label": "Trial 1: Hold hand at -60 degrees using angle jig; pitch only",
+      "seconds": 5,
+      "reference": "-60",
+      "reset": false
+    },
+    {
+      "label": "Trial 1: Hold hand at 0 degrees using angle jig; pitch only",
+      "seconds": 5,
+      "reference": "0",
+      "reset": false
+    },
+    {
+      "label": "Trial 2: Hold hand at 0 degrees using angle jig; pitch only",
+      "seconds": 5,
+      "reference": "0",
+      "reset": false
+    },
+    {
+      "label": "Trial 2: Hold hand at 30 degrees using angle jig; pitch only",
+      "seconds": 5,
+      "reference": "30",
+      "reset": false
+    },
+    {
+      "label": "Trial 2: Hold hand at 60 degrees using angle jig; pitch only",
+      "seconds": 5,
+      "reference": "60",
+      "reset": false
+    },
+    {
+      "label": "Trial 2: Hold hand at 0 degrees using angle jig; pitch only",
+      "seconds": 5,
+      "reference": "0",
+      "reset": false
+    },
+    {
+      "label": "Trial 2: Hold hand at -30 degrees using angle jig; pitch only",
+      "seconds": 5,
+      "reference": "-30",
+      "reset": false
+    },
+    {
+      "label": "Trial 2: Hold hand at -60 degrees using angle jig; pitch only",
+      "seconds": 5,
+      "reference": "-60",
+      "reset": false
+    },
+    {
+      "label": "Trial 2: Hold hand at 0 degrees using angle jig; pitch only",
+      "seconds": 5,
+      "reference": "0",
+      "reset": false
+    },
+    {
+      "label": "Trial 3: Hold hand at 0 degrees using angle jig; pitch only",
+      "seconds": 5,
+      "reference": "0",
+      "reset": false
+    },
+    {
+      "label": "Trial 3: Hold hand at 30 degrees using angle jig; pitch only",
+      "seconds": 5,
+      "reference": "30",
+      "reset": false
+    },
+    {
+      "label": "Trial 3: Hold hand at 60 degrees using angle jig; pitch only",
+      "seconds": 5,
+      "reference": "60",
+      "reset": false
+    },
+    {
+      "label": "Trial 3: Hold hand at 0 degrees using angle jig; pitch only",
+      "seconds": 5,
+      "reference": "0",
+      "reset": false
+    },
+    {
+      "label": "Trial 3: Hold hand at -30 degrees using angle jig; pitch only",
+      "seconds": 5,
+      "reference": "-30",
+      "reset": false
+    },
+    {
+      "label": "Trial 3: Hold hand at -60 degrees using angle jig; pitch only",
+      "seconds": 5,
+      "reference": "-60",
+      "reset": false
+    },
+    {
+      "label": "Trial 3: Hold hand at 0 degrees using angle jig; pitch only",
+      "seconds": 5,
+      "reference": "0",
+      "reset": false
+    },
+    {
+      "label": "Trial 4: Hold hand at 0 degrees using angle jig; pitch only",
+      "seconds": 5,
+      "reference": "0",
+      "reset": false
+    },
+    {
+      "label": "Trial 4: Hold hand at 30 degrees using angle jig; pitch only",
+      "seconds": 5,
+      "reference": "30",
+      "reset": false
+    },
+    {
+      "label": "Trial 4: Hold hand at 60 degrees using angle jig; pitch only",
+      "seconds": 5,
+      "reference": "60",
+      "reset": false
+    },
+    {
+      "label": "Trial 4: Hold hand at 0 degrees using angle jig; pitch only",
+      "seconds": 5,
+      "reference": "0",
+      "reset": false
+    },
+    {
+      "label": "Trial 4: Hold hand at -30 degrees using angle jig; pitch only",
+      "seconds": 5,
+      "reference": "-30",
+      "reset": false
+    },
+    {
+      "label": "Trial 4: Hold hand at -60 degrees using angle jig; pitch only",
+      "seconds": 5,
+      "reference": "-60",
+      "reset": false
+    },
+    {
+      "label": "Trial 4: Hold hand at 0 degrees using angle jig; pitch only",
+      "seconds": 5,
+      "reference": "0",
+      "reset": false
+    },
+    {
+      "label": "Trial 5: Hold hand at 0 degrees using angle jig; pitch only",
+      "seconds": 5,
+      "reference": "0",
+      "reset": false
+    },
+    {
+      "label": "Trial 5: Hold hand at 30 degrees using angle jig; pitch only",
+      "seconds": 5,
+      "reference": "30",
+      "reset": false
+    },
+    {
+      "label": "Trial 5: Hold hand at 60 degrees using angle jig; pitch only",
+      "seconds": 5,
+      "reference": "60",
+      "reset": false
+    },
+    {
+      "label": "Trial 5: Hold hand at 0 degrees using angle jig; pitch only",
+      "seconds": 5,
+      "reference": "0",
+      "reset": false
+    },
+    {
+      "label": "Trial 5: Hold hand at -30 degrees using angle jig; pitch only",
+      "seconds": 5,
+      "reference": "-30",
+      "reset": false
+    },
+    {
+      "label": "Trial 5: Hold hand at -60 degrees using angle jig; pitch only",
+      "seconds": 5,
+      "reference": "-60",
+      "reset": false
+    },
+    {
+      "label": "Trial 5: Hold hand at 0 degrees using angle jig; pitch only",
+      "seconds": 5,
+      "reference": "0",
+      "reset": false
+    }
+  ]
+}

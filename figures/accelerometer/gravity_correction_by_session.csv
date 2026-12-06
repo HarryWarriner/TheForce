@@ -1,0 +1,197 @@
+version,condition,session,estimator,samples,acceptance_pct
+Embedded,All run samples,08_communication\20261205_210710_569190,thumb,6518,77.30899048787971
+Embedded,All run samples,09_failsafe\20261205_213329_310642,thumb,395,98.9873417721519
+Embedded,All run samples,09_failsafe\20261205_213352_016527,thumb,1843,88.93109061313076
+Embedded,All run samples,09_failsafe\20261205_213605_738692,thumb,1325,95.69811320754718
+Embedded,All run samples,12_efficiency\20261205_214028_431596,thumb,6638,84.13678818921362
+Embedded,All run samples,mislabelled\07_control_accuracy\20261205_203120_669018,thumb,13921,95.35952876948495
+Embedded,All run samples,mislabelled\07_control_accuracy\20261205_204514_708520,thumb,13223,93.22392800423505
+Embedded,All run samples,08_communication\20261205_210710_569190,index,6518,69.2850567658791
+Embedded,All run samples,09_failsafe\20261205_213329_310642,index,395,97.9746835443038
+Embedded,All run samples,09_failsafe\20261205_213352_016527,index,1843,83.07107976125882
+Embedded,All run samples,09_failsafe\20261205_213605_738692,index,1325,90.71698113207547
+Embedded,All run samples,12_efficiency\20261205_214028_431596,index,6638,81.16902681530581
+Embedded,All run samples,mislabelled\07_control_accuracy\20261205_203120_669018,index,13921,92.01925149055384
+Embedded,All run samples,mislabelled\07_control_accuracy\20261205_204514_708520,index,13223,90.28964682749753
+Embedded,All run samples,08_communication\20261205_210710_569190,middle,6518,60.171831850260816
+Embedded,All run samples,09_failsafe\20261205_213329_310642,middle,395,94.9367088607595
+Embedded,All run samples,09_failsafe\20261205_213352_016527,middle,1843,79.97829625610417
+Embedded,All run samples,09_failsafe\20261205_213605_738692,middle,1325,87.9245283018868
+Embedded,All run samples,12_efficiency\20261205_214028_431596,middle,6638,78.12594154865924
+Embedded,All run samples,mislabelled\07_control_accuracy\20261205_203120_669018,middle,13921,84.54134042094678
+Embedded,All run samples,mislabelled\07_control_accuracy\20261205_204514_708520,middle,13223,82.7724419571958
+Embedded,All run samples,08_communication\20261205_210710_569190,hand,6518,85.39429272783062
+Embedded,All run samples,09_failsafe\20261205_213329_310642,hand,395,99.24050632911391
+Embedded,All run samples,09_failsafe\20261205_213352_016527,hand,1843,94.41128594682583
+Embedded,All run samples,09_failsafe\20261205_213605_738692,hand,1325,97.81132075471697
+Embedded,All run samples,12_efficiency\20261205_214028_431596,hand,6638,89.90659837300392
+Embedded,All run samples,mislabelled\07_control_accuracy\20261205_203120_669018,hand,13921,98.83629049637238
+Embedded,All run samples,mislabelled\07_control_accuracy\20261205_204514_708520,hand,13223,97.23209559101565
+Embedded,Directional trial,mislabelled\07_control_accuracy\20261205_203120_669018,thumb,3992,93.3867735470942
+Embedded,Directional trial,mislabelled\07_control_accuracy\20261205_204514_708520,thumb,3856,93.38692946058092
+Embedded,Directional trial,mislabelled\07_control_accuracy\20261205_203120_669018,index,3992,90.20541082164328
+Embedded,Directional trial,mislabelled\07_control_accuracy\20261205_204514_708520,index,3856,90.27489626556017
+Embedded,Directional trial,mislabelled\07_control_accuracy\20261205_203120_669018,middle,3992,83.59218436873748
+Embedded,Directional trial,mislabelled\07_control_accuracy\20261205_204514_708520,middle,3856,83.24688796680498
+Embedded,Directional trial,mislabelled\07_control_accuracy\20261205_203120_669018,hand,3992,98.42184368737476
+Embedded,Directional trial,mislabelled\07_control_accuracy\20261205_204514_708520,hand,3856,97.95124481327801
+Embedded,Dynamic,12_efficiency\20261205_214028_431596,thumb,2248,61.387900355871885
+Embedded,Dynamic,12_efficiency\20261205_214028_431596,index,2248,54.270462633451956
+Embedded,Dynamic,12_efficiency\20261205_214028_431596,middle,2248,47.4644128113879
+Embedded,Dynamic,12_efficiency\20261205_214028_431596,hand,2248,75.355871886121
+Embedded,Other labelled,08_communication\20261205_210710_569190,thumb,2923,68.8333903523777
+Embedded,Other labelled,09_failsafe\20261205_213352_016527,thumb,59,100.0
+Embedded,Other labelled,09_failsafe\20261205_213605_738692,thumb,59,100.0
+Embedded,Other labelled,mislabelled\07_control_accuracy\20261205_203120_669018,thumb,400,100.0
+Embedded,Other labelled,mislabelled\07_control_accuracy\20261205_204514_708520,thumb,500,99.8
+Embedded,Other labelled,08_communication\20261205_210710_569190,index,2923,59.254190899760516
+Embedded,Other labelled,09_failsafe\20261205_213352_016527,index,59,100.0
+Embedded,Other labelled,09_failsafe\20261205_213605_738692,index,59,88.13559322033898
+Embedded,Other labelled,mislabelled\07_control_accuracy\20261205_203120_669018,index,400,100.0
+Embedded,Other labelled,mislabelled\07_control_accuracy\20261205_204514_708520,index,500,99.8
+Embedded,Other labelled,08_communication\20261205_210710_569190,middle,2923,47.96442011631885
+Embedded,Other labelled,09_failsafe\20261205_213352_016527,middle,59,86.4406779661017
+Embedded,Other labelled,09_failsafe\20261205_213605_738692,middle,59,76.27118644067797
+Embedded,Other labelled,mislabelled\07_control_accuracy\20261205_203120_669018,middle,400,93.0
+Embedded,Other labelled,mislabelled\07_control_accuracy\20261205_204514_708520,middle,500,97.6
+Embedded,Other labelled,08_communication\20261205_210710_569190,hand,2923,79.13102976394116
+Embedded,Other labelled,09_failsafe\20261205_213352_016527,hand,59,100.0
+Embedded,Other labelled,09_failsafe\20261205_213605_738692,hand,59,100.0
+Embedded,Other labelled,mislabelled\07_control_accuracy\20261205_203120_669018,hand,400,100.0
+Embedded,Other labelled,mislabelled\07_control_accuracy\20261205_204514_708520,hand,500,100.0
+Embedded,Stationary,12_efficiency\20261205_214028_431596,thumb,2250,100.0
+Embedded,Stationary,12_efficiency\20261205_214028_431596,index,2250,100.0
+Embedded,Stationary,12_efficiency\20261205_214028_431596,middle,2250,100.0
+Embedded,Stationary,12_efficiency\20261205_214028_431596,hand,2250,100.0
+Python,All run samples,01_stationary\20261205T130333_908916Z,thumb,11720,97.39761092150171
+Python,All run samples,02_gyro_calibration\20261205T135025_145518Z,thumb,1871,82.89684660609299
+Python,All run samples,02_gyro_calibration\20261205T135154_029853Z,thumb,16630,92.92242934455803
+Python,All run samples,03_coordinate_alignment\20261205T140017_826042Z,thumb,13771,75.41935952363663
+Python,All run samples,04_relative_orientation\20261205T140746_961349Z,thumb,20490,96.41776476329918
+Python,All run samples,05_sensor_fusion\20261205T141514_999147Z,thumb,22162,94.51764281202057
+Python,All run samples,06_threshold_validation\20261205T142318_980217Z,thumb,12254,95.59327566508895
+Python,All run samples,11_daily_recording\20261204T225422_804748Z,thumb,13248,91.90066425120773
+Python,All run samples,11_daily_recording\20261204T230339_992561Z,thumb,7727,87.79603986023035
+Python,All run samples,11_daily_recording\20261204T231020_158241Z,thumb,9770,79.55987717502559
+Python,All run samples,11_daily_recording\20261205T165812_647426Z,thumb,1264,85.04746835443038
+Python,All run samples,01_stationary\20261205T130333_908916Z,index,11720,97.06484641638225
+Python,All run samples,02_gyro_calibration\20261205T135025_145518Z,index,1871,76.96419027258152
+Python,All run samples,02_gyro_calibration\20261205T135154_029853Z,index,16630,92.02044497895369
+Python,All run samples,03_coordinate_alignment\20261205T140017_826042Z,index,13771,72.39851862609832
+Python,All run samples,04_relative_orientation\20261205T140746_961349Z,index,20490,95.61249389946316
+Python,All run samples,05_sensor_fusion\20261205T141514_999147Z,index,22162,93.94458983846224
+Python,All run samples,06_threshold_validation\20261205T142318_980217Z,index,12254,94.37734617267832
+Python,All run samples,11_daily_recording\20261204T225422_804748Z,index,13248,89.71920289855072
+Python,All run samples,11_daily_recording\20261204T230339_992561Z,index,7727,86.32069367154135
+Python,All run samples,11_daily_recording\20261204T231020_158241Z,index,9770,75.80348004094166
+Python,All run samples,11_daily_recording\20261205T165812_647426Z,index,1264,80.85443037974683
+Python,All run samples,01_stationary\20261205T130333_908916Z,middle,11720,96.9283276450512
+Python,All run samples,02_gyro_calibration\20261205T135025_145518Z,middle,1871,74.93319080705506
+Python,All run samples,02_gyro_calibration\20261205T135154_029853Z,middle,16630,90.16235718580879
+Python,All run samples,03_coordinate_alignment\20261205T140017_826042Z,middle,13771,70.27085905163024
+Python,All run samples,04_relative_orientation\20261205T140746_961349Z,middle,20490,91.67886774036114
+Python,All run samples,05_sensor_fusion\20261205T141514_999147Z,middle,22162,92.1757964082664
+Python,All run samples,06_threshold_validation\20261205T142318_980217Z,middle,12254,91.08862412273542
+Python,All run samples,11_daily_recording\20261204T225422_804748Z,middle,13248,87.67361111111111
+Python,All run samples,11_daily_recording\20261204T230339_992561Z,middle,7727,84.32768215348777
+Python,All run samples,11_daily_recording\20261204T231020_158241Z,middle,9770,72.77379733879222
+Python,All run samples,11_daily_recording\20261205T165812_647426Z,middle,1264,73.73417721518987
+Python,All run samples,01_stationary\20261205T130333_908916Z,hand,11720,98.10580204778157
+Python,All run samples,02_gyro_calibration\20261205T135025_145518Z,hand,1871,88.98984500267237
+Python,All run samples,02_gyro_calibration\20261205T135154_029853Z,hand,16630,95.88093806374023
+Python,All run samples,03_coordinate_alignment\20261205T140017_826042Z,hand,13771,81.14879093747732
+Python,All run samples,04_relative_orientation\20261205T140746_961349Z,hand,20490,98.16983894582724
+Python,All run samples,05_sensor_fusion\20261205T141514_999147Z,hand,22162,96.15558162620702
+Python,All run samples,06_threshold_validation\20261205T142318_980217Z,hand,12254,97.33964419781296
+Python,All run samples,11_daily_recording\20261204T225422_804748Z,hand,13248,95.17663043478261
+Python,All run samples,11_daily_recording\20261204T230339_992561Z,hand,7727,91.87265432897632
+Python,All run samples,11_daily_recording\20261204T231020_158241Z,hand,9770,86.43807574206755
+Python,All run samples,11_daily_recording\20261205T165812_647426Z,hand,1264,92.32594936708861
+Python,Directional trial,11_daily_recording\20261204T225422_804748Z,thumb,2757,99.5284729778745
+Python,Directional trial,11_daily_recording\20261204T231020_158241Z,thumb,1424,99.64887640449437
+Python,Directional trial,11_daily_recording\20261204T225422_804748Z,index,2757,99.49220166848023
+Python,Directional trial,11_daily_recording\20261204T231020_158241Z,index,1424,99.71910112359551
+Python,Directional trial,11_daily_recording\20261204T225422_804748Z,middle,2757,99.60101559666305
+Python,Directional trial,11_daily_recording\20261204T231020_158241Z,middle,1424,96.1376404494382
+Python,Directional trial,11_daily_recording\20261204T225422_804748Z,hand,2757,99.96372869060573
+Python,Directional trial,11_daily_recording\20261204T231020_158241Z,hand,1424,100.0
+Python,Dynamic,11_daily_recording\20261204T225422_804748Z,thumb,2963,78.36652041849477
+Python,Dynamic,11_daily_recording\20261204T230339_992561Z,thumb,533,95.49718574108817
+Python,Dynamic,11_daily_recording\20261204T231020_158241Z,thumb,605,30.909090909090907
+Python,Dynamic,11_daily_recording\20261204T225422_804748Z,index,2963,72.15659804252446
+Python,Dynamic,11_daily_recording\20261204T230339_992561Z,index,533,92.6829268292683
+Python,Dynamic,11_daily_recording\20261204T231020_158241Z,index,605,24.297520661157023
+Python,Dynamic,11_daily_recording\20261204T225422_804748Z,middle,2963,68.5791427607155
+Python,Dynamic,11_daily_recording\20261204T230339_992561Z,middle,533,81.98874296435272
+Python,Dynamic,11_daily_recording\20261204T231020_158241Z,middle,605,20.0
+Python,Dynamic,11_daily_recording\20261204T225422_804748Z,hand,2963,85.62267971650354
+Python,Dynamic,11_daily_recording\20261204T230339_992561Z,hand,533,99.62476547842401
+Python,Dynamic,11_daily_recording\20261204T231020_158241Z,hand,605,44.132231404958674
+Python,Other labelled,03_coordinate_alignment\20261205T140017_826042Z,thumb,28,100.0
+Python,Other labelled,04_relative_orientation\20261205T140746_961349Z,thumb,7803,99.62834807125465
+Python,Other labelled,06_threshold_validation\20261205T142318_980217Z,thumb,4619,99.50205672223424
+Python,Other labelled,11_daily_recording\20261204T225422_804748Z,thumb,3133,99.6169805298436
+Python,Other labelled,11_daily_recording\20261204T230339_992561Z,thumb,2403,98.8347898460258
+Python,Other labelled,11_daily_recording\20261204T231020_158241Z,thumb,2774,80.74981975486662
+Python,Other labelled,03_coordinate_alignment\20261205T140017_826042Z,index,28,100.0
+Python,Other labelled,04_relative_orientation\20261205T140746_961349Z,index,7803,99.34640522875817
+Python,Other labelled,06_threshold_validation\20261205T142318_980217Z,index,4619,99.35050876813163
+Python,Other labelled,11_daily_recording\20261204T225422_804748Z,index,3133,99.7127353973827
+Python,Other labelled,11_daily_recording\20261204T230339_992561Z,index,2403,98.58510195588848
+Python,Other labelled,11_daily_recording\20261204T231020_158241Z,index,2774,74.18889689978371
+Python,Other labelled,03_coordinate_alignment\20261205T140017_826042Z,middle,28,100.0
+Python,Other labelled,04_relative_orientation\20261205T140746_961349Z,middle,7803,95.43765218505703
+Python,Other labelled,06_threshold_validation\20261205T142318_980217Z,middle,4619,98.09482571985278
+Python,Other labelled,11_daily_recording\20261204T225422_804748Z,middle,3133,99.2339610596872
+Python,Other labelled,11_daily_recording\20261204T230339_992561Z,middle,2403,96.67082813150229
+Python,Other labelled,11_daily_recording\20261204T231020_158241Z,middle,2774,69.97116077865898
+Python,Other labelled,03_coordinate_alignment\20261205T140017_826042Z,hand,28,100.0
+Python,Other labelled,04_relative_orientation\20261205T140746_961349Z,hand,7803,99.85902857875176
+Python,Other labelled,06_threshold_validation\20261205T142318_980217Z,hand,4619,99.69690409179476
+Python,Other labelled,11_daily_recording\20261204T225422_804748Z,hand,3133,99.7127353973827
+Python,Other labelled,11_daily_recording\20261204T230339_992561Z,hand,2403,99.95838535164377
+Python,Other labelled,11_daily_recording\20261204T231020_158241Z,hand,2774,86.3013698630137
+Python,Pitch reference,05_sensor_fusion\20261205T141514_999147Z,thumb,9089,100.0
+Python,Pitch reference,05_sensor_fusion\20261205T141514_999147Z,index,9089,99.9779953790296
+Python,Pitch reference,05_sensor_fusion\20261205T141514_999147Z,middle,9089,99.29585212894708
+Python,Pitch reference,05_sensor_fusion\20261205T141514_999147Z,hand,9089,100.0
+Python,Stationary,01_stationary\20261205T130333_908916Z,thumb,9026,100.0
+Python,Stationary,02_gyro_calibration\20261205T135025_145518Z,thumb,2,100.0
+Python,Stationary,02_gyro_calibration\20261205T135154_029853Z,thumb,7558,99.8015347975655
+Python,Stationary,11_daily_recording\20261204T230339_992561Z,thumb,1081,100.0
+Python,Stationary,11_daily_recording\20261204T231020_158241Z,thumb,633,100.0
+Python,Stationary,01_stationary\20261205T130333_908916Z,index,9026,100.0
+Python,Stationary,02_gyro_calibration\20261205T135025_145518Z,index,2,100.0
+Python,Stationary,02_gyro_calibration\20261205T135154_029853Z,index,7558,99.77507277057423
+Python,Stationary,11_daily_recording\20261204T230339_992561Z,index,1081,100.0
+Python,Stationary,11_daily_recording\20261204T231020_158241Z,index,633,100.0
+Python,Stationary,01_stationary\20261205T130333_908916Z,middle,9026,99.95568358076667
+Python,Stationary,02_gyro_calibration\20261205T135025_145518Z,middle,2,100.0
+Python,Stationary,02_gyro_calibration\20261205T135154_029853Z,middle,7558,99.70891770309606
+Python,Stationary,11_daily_recording\20261204T230339_992561Z,middle,1081,100.0
+Python,Stationary,11_daily_recording\20261204T231020_158241Z,middle,633,99.84202211690362
+Python,Stationary,01_stationary\20261205T130333_908916Z,hand,9026,100.0
+Python,Stationary,02_gyro_calibration\20261205T135025_145518Z,hand,2,100.0
+Python,Stationary,02_gyro_calibration\20261205T135154_029853Z,hand,7558,99.88092087853929
+Python,Stationary,11_daily_recording\20261204T230339_992561Z,hand,1081,100.0
+Python,Stationary,11_daily_recording\20261204T231020_158241Z,hand,633,100.0
+Python,Whole-hand rotation,03_coordinate_alignment\20261205T140017_826042Z,thumb,5063,51.17519257357298
+Python,Whole-hand rotation,04_relative_orientation\20261205T140746_961349Z,thumb,2601,98.57747020376777
+Python,Whole-hand rotation,11_daily_recording\20261204T225422_804748Z,thumb,1676,96.53937947494033
+Python,Whole-hand rotation,11_daily_recording\20261204T230339_992561Z,thumb,762,39.23884514435695
+Python,Whole-hand rotation,11_daily_recording\20261204T231020_158241Z,thumb,612,86.11111111111111
+Python,Whole-hand rotation,03_coordinate_alignment\20261205T140017_826042Z,index,5063,47.69899269207979
+Python,Whole-hand rotation,04_relative_orientation\20261205T140746_961349Z,index,2601,98.2314494425221
+Python,Whole-hand rotation,11_daily_recording\20261204T225422_804748Z,index,1676,94.5107398568019
+Python,Whole-hand rotation,11_daily_recording\20261204T230339_992561Z,index,762,35.039370078740156
+Python,Whole-hand rotation,11_daily_recording\20261204T231020_158241Z,index,612,82.18954248366013
+Python,Whole-hand rotation,03_coordinate_alignment\20261205T140017_826042Z,middle,5063,45.0128382381987
+Python,Whole-hand rotation,04_relative_orientation\20261205T140746_961349Z,middle,2601,97.00115340253748
+Python,Whole-hand rotation,11_daily_recording\20261204T225422_804748Z,middle,1676,89.02147971360382
+Python,Whole-hand rotation,11_daily_recording\20261204T230339_992561Z,middle,762,35.30183727034121
+Python,Whole-hand rotation,11_daily_recording\20261204T231020_158241Z,middle,612,80.22875816993465
+Python,Whole-hand rotation,03_coordinate_alignment\20261205T140017_826042Z,hand,5063,59.569425241951414
+Python,Whole-hand rotation,04_relative_orientation\20261205T140746_961349Z,hand,2601,99.15417147251058
+Python,Whole-hand rotation,11_daily_recording\20261204T225422_804748Z,hand,1676,98.62768496420048
+Python,Whole-hand rotation,11_daily_recording\20261204T230339_992561Z,hand,762,53.28083989501312
+Python,Whole-hand rotation,11_daily_recording\20261204T231020_158241Z,hand,612,97.22222222222221

@@ -1,0 +1,3 @@
+step,label,reference,event,elapsed_s,note
+1,Open hand during command,STOP expected,start,11.101355100050569,
+1,Open hand during command,STOP expected,aborted,15.82496270001866,interrupted

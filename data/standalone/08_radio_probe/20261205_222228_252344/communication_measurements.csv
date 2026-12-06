@@ -1,0 +1,2 @@
+condition,attempted_packets,sent_packets,received_packets,latency_ms,valid,note
+20m Downstairs,600,600,533,,True,12-byte broadcast diagnostic; denominator 600 attempted/API accepted (sender green manually confirmed); no latency; not deployed command PDR

@@ -1,0 +1,25 @@
+{
+  "test": 1,
+  "seed": 42,
+  "allow_motion": false,
+  "steps": [
+    {
+      "label": "Trial 1: Glove stationary on table",
+      "seconds": 60,
+      "reference": "stationary",
+      "reset": false
+    },
+    {
+      "label": "Trial 2: Glove stationary on table",
+      "seconds": 60,
+      "reference": "stationary",
+      "reset": false
+    },
+    {
+      "label": "Trial 3: Glove stationary on table",
+      "seconds": 60,
+      "reference": "stationary",
+      "reset": false
+    }
+  ]
+}

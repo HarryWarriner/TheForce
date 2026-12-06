@@ -1,0 +1,7 @@
+Baseline: (35, 75); candidate: (35, 80); confirmation: 5 samples (nominal 100 ms); minimum threshold gap: 15 degrees.
+Cost = 1 - mean recall over available classes + 5 * false closed rate.
+False closed rate: confirmed closed among labelled open/partial samples. False gate rate additionally requires current candidate closed; neither is actual motion or an armed command.
+Selection uses development sessions only; validation sessions are not searched. Existing recordings were previously inspected, so validation is retrospective, not blind. Collect fresh sessions for prospective confirmation.
+Metrics are sample-level, pooled across sessions; consecutive samples are dependent. Missing classes are excluded from balanced agreement, and are not validated.
+Label trim: 0 s. No direction, arming, timeout or motor replay. Calibration reset history is reconstructed from events; compare V1 replay agreement printed above.
+The estimator is unchanged. Threshold tuning cannot resolve orientation drift. Do not deploy without independent tests with motors disabled first.

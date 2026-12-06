@@ -1,0 +1,114 @@
+elapsed_s,event,detail
+0.003615,calibration_start,1
+3.0152858,calibration_attempt,"{'stage': 'static', 'accepted': False, 'reason': 'Movement detected — keep open hand still; retrying'}"
+6.0651712,calibration_attempt,"{'stage': 'static', 'accepted': False, 'reason': 'Movement detected — keep open hand still; retrying'}"
+8.9984542,calibration_attempt,"{'stage': 'static', 'accepted': True, 'bias': [[-1.5621666666666656, 1.0115, -2.4357866666666665], [-4.296826666666667, -0.9787933333333333, -1.5465000000000009], [-2.8047466666666656, 1.029326666666667, -2.8598133333333347], [3.274619999999999, 2.9097333333333353, 0.28570666666666666]]}"
+19.092037,calibration_attempt,"{'stage': 'dynamic', 'accepted': True, 'errors': [0.18384828999873548, 0.20556516506338768, 0.1358575458104615], 'matrices': [[[0.4114990088170616, 0.884176263644905, 0.22113548007841652], [-0.7428297783357286, 0.4659469771389338, -0.480725841735997], [-0.5280837870643906, 0.0335521877382953, 0.8485291771870346]], [[0.43094683147588675, 0.9019576496218776, -0.027517752987343158], [-0.8205850999377596, 0.3790170320708973, -0.4277688431387983], [-0.37539968327241724, 0.20692628563995225, 0.9034691971009428]], [[0.06382051863467691, 0.9958248541864625, -0.06526715242533046], [-0.9977287782618214, 0.06225704943204052, -0.02571662544326732], [-0.021545914447377232, 0.0667601646232761, 0.9975363923136333]]], 'valid_samples': 355, 'singular_values': [2707.5419015437865, 1602.9835964634447, 861.9201768857891]}"
+22.050216,calibration_attempt,"{'stage': 'zero', 'accepted': False, 'reason': 'Movement detected — keep open hand still; retrying'}"
+25.1060091,calibration_attempt,"{'stage': 'zero', 'accepted': True, 'bias': [[-1.4285066666666664, 1.394386666666667, -2.5333066666666664], [-4.187239999999999, -1.0377399999999992, -1.4299666666666668], [-2.7839599999999987, 0.9748733333333329, -3.0011866666666664], [3.2101599999999997, 2.8356200000000005, 0.31982666666666665]]}"
+25.1060832,calibration_complete,1
+27.1352228,test_start,1: Trial 1: Hold hand at 0 degrees using angle jig; pitch only; 
+32.1804278,test_end,1: Trial 1: Hold hand at 0 degrees using angle jig; pitch only; 
+36.7005416,test_observation,1: Trial 1: Hold hand at 0 degrees using angle jig; pitch only; pass
+48.3805972,test_start,2: Trial 1: Hold hand at 30 degrees using angle jig; pitch only; 
+53.502235,test_end,2: Trial 1: Hold hand at 30 degrees using angle jig; pitch only; 
+54.6822324,test_observation,2: Trial 1: Hold hand at 30 degrees using angle jig; pitch only; pass
+59.662258,test_start,3: Trial 1: Hold hand at 60 degrees using angle jig; pitch only; 
+64.7329756,test_end,3: Trial 1: Hold hand at 60 degrees using angle jig; pitch only; 
+65.4003854,test_observation,3: Trial 1: Hold hand at 60 degrees using angle jig; pitch only; pass
+68.7552125,test_start,4: Trial 1: Hold hand at 0 degrees using angle jig; pitch only; 
+73.7973242,test_end,4: Trial 1: Hold hand at 0 degrees using angle jig; pitch only; 
+75.5547228,test_observation,4: Trial 1: Hold hand at 0 degrees using angle jig; pitch only; pass
+88.9808995,test_start,5: Trial 1: Hold hand at -30 degrees using angle jig; pitch only; 
+94.0396601,test_end,5: Trial 1: Hold hand at -30 degrees using angle jig; pitch only; 
+94.9083392,test_observation,5: Trial 1: Hold hand at -30 degrees using angle jig; pitch only; pass
+132.1031769,test_start,6: Trial 1: Hold hand at -60 degrees using angle jig; pitch only; 
+137.1336945,test_end,6: Trial 1: Hold hand at -60 degrees using angle jig; pitch only; 
+137.9076977,test_observation,6: Trial 1: Hold hand at -60 degrees using angle jig; pitch only; pass
+144.11207,test_start,7: Trial 1: Hold hand at 0 degrees using angle jig; pitch only; 
+149.223301,test_end,7: Trial 1: Hold hand at 0 degrees using angle jig; pitch only; 
+149.7521745,test_observation,7: Trial 1: Hold hand at 0 degrees using angle jig; pitch only; pass
+151.7796961,test_start,8: Trial 2: Hold hand at 0 degrees using angle jig; pitch only; 
+156.8015285,test_end,8: Trial 2: Hold hand at 0 degrees using angle jig; pitch only; 
+157.6895745,test_observation,8: Trial 2: Hold hand at 0 degrees using angle jig; pitch only; pass
+163.3844903,test_start,9: Trial 2: Hold hand at 30 degrees using angle jig; pitch only; 
+168.4553044,test_end,9: Trial 2: Hold hand at 30 degrees using angle jig; pitch only; 
+169.3378402,test_observation,9: Trial 2: Hold hand at 30 degrees using angle jig; pitch only; pass
+174.3067664,test_start,10: Trial 2: Hold hand at 60 degrees using angle jig; pitch only; 
+179.4027501,test_end,10: Trial 2: Hold hand at 60 degrees using angle jig; pitch only; 
+180.5458985,test_observation,10: Trial 2: Hold hand at 60 degrees using angle jig; pitch only; pass
+188.1997889,test_start,11: Trial 2: Hold hand at 0 degrees using angle jig; pitch only; 
+193.2393816,test_end,11: Trial 2: Hold hand at 0 degrees using angle jig; pitch only; 
+197.6223306,test_observation,11: Trial 2: Hold hand at 0 degrees using angle jig; pitch only; pass
+210.6687912,test_start,12: Trial 2: Hold hand at -30 degrees using angle jig; pitch only; 
+215.6939139,test_end,12: Trial 2: Hold hand at -30 degrees using angle jig; pitch only; 
+216.2014073,test_observation,12: Trial 2: Hold hand at -30 degrees using angle jig; pitch only; pass
+223.1077701,test_start,13: Trial 2: Hold hand at -60 degrees using angle jig; pitch only; 
+228.2401714,test_end,13: Trial 2: Hold hand at -60 degrees using angle jig; pitch only; 
+229.0288433,test_observation,13: Trial 2: Hold hand at -60 degrees using angle jig; pitch only; pass
+234.0768866,test_start,14: Trial 2: Hold hand at 0 degrees using angle jig; pitch only; 
+239.1993163,test_end,14: Trial 2: Hold hand at 0 degrees using angle jig; pitch only; 
+239.7214625,test_observation,14: Trial 2: Hold hand at 0 degrees using angle jig; pitch only; pass
+240.6669102,test_start,15: Trial 3: Hold hand at 0 degrees using angle jig; pitch only; 
+245.8052995,test_end,15: Trial 3: Hold hand at 0 degrees using angle jig; pitch only; 
+246.6277222,test_observation,15: Trial 3: Hold hand at 0 degrees using angle jig; pitch only; pass
+259.3747587,test_start,16: Trial 3: Hold hand at 30 degrees using angle jig; pitch only; 
+264.464522,test_end,16: Trial 3: Hold hand at 30 degrees using angle jig; pitch only; 
+265.2471675,test_observation,16: Trial 3: Hold hand at 30 degrees using angle jig; pitch only; pass
+272.3214204,test_start,17: Trial 3: Hold hand at 60 degrees using angle jig; pitch only; 
+277.4582126,test_end,17: Trial 3: Hold hand at 60 degrees using angle jig; pitch only; 
+278.9059286,test_observation,17: Trial 3: Hold hand at 60 degrees using angle jig; pitch only; pass
+283.365881,test_start,18: Trial 3: Hold hand at 0 degrees using angle jig; pitch only; 
+288.4790793,test_end,18: Trial 3: Hold hand at 0 degrees using angle jig; pitch only; 
+289.5246051,test_observation,18: Trial 3: Hold hand at 0 degrees using angle jig; pitch only; pass
+298.2622485,test_start,19: Trial 3: Hold hand at -30 degrees using angle jig; pitch only; 
+303.3894169,test_end,19: Trial 3: Hold hand at -30 degrees using angle jig; pitch only; 
+304.0382167,test_observation,19: Trial 3: Hold hand at -30 degrees using angle jig; pitch only; pass
+309.1786006,test_start,20: Trial 3: Hold hand at -60 degrees using angle jig; pitch only; 
+314.235147,test_end,20: Trial 3: Hold hand at -60 degrees using angle jig; pitch only; 
+314.7506052,test_observation,20: Trial 3: Hold hand at -60 degrees using angle jig; pitch only; pass
+321.1401029,test_start,21: Trial 3: Hold hand at 0 degrees using angle jig; pitch only; 
+326.1568355,test_end,21: Trial 3: Hold hand at 0 degrees using angle jig; pitch only; 
+326.9731668,test_observation,21: Trial 3: Hold hand at 0 degrees using angle jig; pitch only; pass
+328.7140943,test_start,22: Trial 4: Hold hand at 0 degrees using angle jig; pitch only; 
+333.8054535,test_end,22: Trial 4: Hold hand at 0 degrees using angle jig; pitch only; 
+334.5066517,test_observation,22: Trial 4: Hold hand at 0 degrees using angle jig; pitch only; pass
+340.9430236,test_start,23: Trial 4: Hold hand at 30 degrees using angle jig; pitch only; 
+346.0619293,test_end,23: Trial 4: Hold hand at 30 degrees using angle jig; pitch only; 
+346.5821366,test_observation,23: Trial 4: Hold hand at 30 degrees using angle jig; pitch only; pass
+351.4572613,test_start,24: Trial 4: Hold hand at 60 degrees using angle jig; pitch only; 
+356.4982533,test_end,24: Trial 4: Hold hand at 60 degrees using angle jig; pitch only; 
+357.4023838,test_observation,24: Trial 4: Hold hand at 60 degrees using angle jig; pitch only; pass
+362.0190473,test_start,25: Trial 4: Hold hand at 0 degrees using angle jig; pitch only; 
+367.0248079,test_end,25: Trial 4: Hold hand at 0 degrees using angle jig; pitch only; 
+368.119666,test_observation,25: Trial 4: Hold hand at 0 degrees using angle jig; pitch only; pass
+373.2043839,test_start,26: Trial 4: Hold hand at -30 degrees using angle jig; pitch only; 
+378.2878974,test_end,26: Trial 4: Hold hand at -30 degrees using angle jig; pitch only; 
+379.8911534,test_observation,26: Trial 4: Hold hand at -30 degrees using angle jig; pitch only; pass
+383.9040328,test_start,27: Trial 4: Hold hand at -60 degrees using angle jig; pitch only; 
+388.9784586,test_end,27: Trial 4: Hold hand at -60 degrees using angle jig; pitch only; 
+389.1114041,test_observation,27: Trial 4: Hold hand at -60 degrees using angle jig; pitch only; pass
+393.4854348,test_start,28: Trial 4: Hold hand at 0 degrees using angle jig; pitch only; 
+398.5165237,test_end,28: Trial 4: Hold hand at 0 degrees using angle jig; pitch only; 
+399.4249132,test_observation,28: Trial 4: Hold hand at 0 degrees using angle jig; pitch only; pass
+400.4735686,test_start,29: Trial 5: Hold hand at 0 degrees using angle jig; pitch only; 
+405.551491,test_end,29: Trial 5: Hold hand at 0 degrees using angle jig; pitch only; 
+406.2271178,test_observation,29: Trial 5: Hold hand at 0 degrees using angle jig; pitch only; pass
+411.0202434,test_start,30: Trial 5: Hold hand at 30 degrees using angle jig; pitch only; 
+416.044993,test_end,30: Trial 5: Hold hand at 30 degrees using angle jig; pitch only; 
+416.5944806,test_observation,30: Trial 5: Hold hand at 30 degrees using angle jig; pitch only; pass
+419.5859365,test_start,31: Trial 5: Hold hand at 60 degrees using angle jig; pitch only; 
+424.6180924,test_end,31: Trial 5: Hold hand at 60 degrees using angle jig; pitch only; 
+426.0549059,test_observation,31: Trial 5: Hold hand at 60 degrees using angle jig; pitch only; pass
+427.6813802,test_start,32: Trial 5: Hold hand at 0 degrees using angle jig; pitch only; 
+432.7364444,test_end,32: Trial 5: Hold hand at 0 degrees using angle jig; pitch only; 
+433.2814511,test_observation,32: Trial 5: Hold hand at 0 degrees using angle jig; pitch only; pass
+436.9383093,test_start,33: Trial 5: Hold hand at -30 degrees using angle jig; pitch only; 
+441.9954355,test_end,33: Trial 5: Hold hand at -30 degrees using angle jig; pitch only; 
+442.642995,test_observation,33: Trial 5: Hold hand at -30 degrees using angle jig; pitch only; pass
+445.5639079,test_start,34: Trial 5: Hold hand at -60 degrees using angle jig; pitch only; 
+450.6925867,test_end,34: Trial 5: Hold hand at -60 degrees using angle jig; pitch only; 
+451.3286467,test_observation,34: Trial 5: Hold hand at -60 degrees using angle jig; pitch only; pass
+454.7703152,test_start,35: Trial 5: Hold hand at 0 degrees using angle jig; pitch only; 
+459.8117007,test_end,35: Trial 5: Hold hand at 0 degrees using angle jig; pitch only; 
+463.8125352,test_observation,35: Trial 5: Hold hand at 0 degrees using angle jig; pitch only; pass

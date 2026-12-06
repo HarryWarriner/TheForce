@@ -1,0 +1,129 @@
+elapsed_s,event,detail
+0.0049184,calibration_start,1
+3.0846556,calibration_attempt,"{'stage': 'static', 'accepted': False, 'reason': 'Movement detected — keep open hand still; retrying'}"
+6.1134166,calibration_attempt,"{'stage': 'static', 'accepted': False, 'reason': 'Movement detected — keep open hand still; retrying'}"
+9.1084542,calibration_attempt,"{'stage': 'static', 'accepted': True, 'bias': [[-1.2670533333333336, 0.8187666666666661, -2.396726666666667], [-4.158173333333332, -1.1623999999999994, -1.5070933333333343], [-2.6626066666666675, 0.7302999999999997, -2.8027599999999984], [3.115113333333331, 2.9395800000000007, 0.34038000000000007]]}"
+19.1275617,calibration_attempt,"{'stage': 'dynamic', 'accepted': True, 'errors': [0.20584769285204663, 0.21975431206365598, 0.21817137263029554], 'matrices': [[[0.41627522603054756, 0.8993603130205744, 0.1336636209174025], [-0.8523371725729557, 0.4371727636314112, -0.28705629933727983], [-0.3166011377799458, 0.0055679531615164535, 0.9485424173193497]], [[0.3690626904839613, 0.9290826667481795, -0.024456672726087314], [-0.8510649772042376, 0.32726320819891813, -0.4105937129763464], [-0.37347173262389016, 0.17234903802296875, 0.9114903587111971]], [[0.044319707980523204, 0.9919310831395912, -0.11877916393895993], [-0.9966704439567337, 0.03575692246468931, -0.07327665821352337], [-0.06843821759520385, 0.12163128214966483, 0.9902131293691374]]], 'valid_samples': 425, 'singular_values': [2666.1915042233136, 2530.3239169988533, 1474.2676856317878]}"
+22.0151326,calibration_attempt,"{'stage': 'zero', 'accepted': False, 'reason': 'Movement detected — keep open hand still; retrying'}"
+25.1199584,calibration_attempt,"{'stage': 'zero', 'accepted': True, 'bias': [[-1.4254, 0.8042533333333332, -2.355166666666668], [-4.1813, -1.20004, -1.5156066666666663], [-2.806026666666668, 0.6843999999999999, -2.7434733333333337], [3.213739999999999, 2.879386666666667, 0.3108866666666667]]}"
+25.120086,calibration_complete,1
+31.31288,test_start,1: Trial 1: Open horizontal; 
+36.3194635,test_end,1: Trial 1: Open horizontal; 
+37.9652822,test_observation,1: Trial 1: Open horizontal; pass
+40.1657703,test_start,2: Trial 1: Open tilted upwards; 
+45.2320249,test_end,2: Trial 1: Open tilted upwards; 
+46.1345721,test_observation,2: Trial 1: Open tilted upwards; pass
+54.436607,test_start,3: Trial 1: Open vertical; 
+59.489003,test_end,3: Trial 1: Open vertical; 
+61.1864223,test_observation,3: Trial 1: Open vertical; pass
+65.0243949,test_start,4: Trial 1: Open tilted sideways; 
+70.0541253,test_end,4: Trial 1: Open tilted sideways; 
+71.2145177,test_observation,4: Trial 1: Open tilted sideways; pass
+75.99652,test_start,5: Trial 1: Open horizontal again; 
+81.1234326,test_end,5: Trial 1: Open horizontal again; 
+82.1791599,test_observation,5: Trial 1: Open horizontal again; pass
+87.0727642,test_start,6: Trial 1: Close hand; 
+92.1384471,test_end,6: Trial 1: Close hand; 
+93.9239958,test_observation,6: Trial 1: Close hand; pass
+101.4565155,test_start,7: Trial 1: Tilt closed hand; 
+106.5710216,test_end,7: Trial 1: Tilt closed hand; 
+108.8878629,test_observation,7: Trial 1: Tilt closed hand; pass
+112.5068153,test_start,8: Trial 1: Open hand; 
+117.6238183,test_end,8: Trial 1: Open hand; 
+118.6787623,test_observation,8: Trial 1: Open hand; pass
+123.704337,test_start,9: Trial 2: Open horizontal; 
+128.7571669,test_end,9: Trial 2: Open horizontal; 
+130.314455,test_observation,9: Trial 2: Open horizontal; pass
+133.1465465,test_start,10: Trial 2: Open tilted upwards; 
+138.2292649,test_end,10: Trial 2: Open tilted upwards; 
+139.8392556,test_observation,10: Trial 2: Open tilted upwards; pass
+144.902265,test_start,11: Trial 2: Open vertical; 
+150.0192611,test_end,11: Trial 2: Open vertical; 
+151.0531568,test_observation,11: Trial 2: Open vertical; pass
+154.1863351,test_start,12: Trial 2: Open tilted sideways; 
+159.2772959,test_end,12: Trial 2: Open tilted sideways; 
+159.9470912,test_observation,12: Trial 2: Open tilted sideways; pass
+162.7669336,test_start,13: Trial 2: Open horizontal again; 
+167.8192538,test_end,13: Trial 2: Open horizontal again; 
+168.8899269,test_observation,13: Trial 2: Open horizontal again; pass
+178.5336165,test_start,14: Trial 2: Close hand; 
+183.5553905,test_end,14: Trial 2: Close hand; 
+189.8129523,test_observation,14: Trial 2: Close hand; pass
+193.3986581,test_start,15: Trial 2: Tilt closed hand; 
+198.4883598,test_end,15: Trial 2: Tilt closed hand; 
+199.5332336,test_observation,15: Trial 2: Tilt closed hand; pass
+202.4893684,test_start,16: Trial 2: Open hand; 
+207.5736462,test_end,16: Trial 2: Open hand; 
+209.3948958,test_observation,16: Trial 2: Open hand; pass
+210.9589781,test_start,17: Trial 3: Open horizontal; 
+216.0036677,test_end,17: Trial 3: Open horizontal; 
+218.4747075,test_observation,17: Trial 3: Open horizontal; pass
+220.6731987,test_start,18: Trial 3: Open tilted upwards; 
+225.7595467,test_end,18: Trial 3: Open tilted upwards; 
+226.4079272,test_observation,18: Trial 3: Open tilted upwards; pass
+229.9024239,test_start,19: Trial 3: Open vertical; 
+235.0354916,test_end,19: Trial 3: Open vertical; 
+235.9913297,test_observation,19: Trial 3: Open vertical; pass
+240.31843,test_start,20: Trial 3: Open tilted sideways; 
+245.3906444,test_end,20: Trial 3: Open tilted sideways; 
+246.4774603,test_observation,20: Trial 3: Open tilted sideways; pass
+250.2676173,test_start,21: Trial 3: Open horizontal again; 
+255.2702256,test_end,21: Trial 3: Open horizontal again; 
+256.1854852,test_observation,21: Trial 3: Open horizontal again; pass
+260.7629837,test_start,22: Trial 3: Close hand; 
+265.82029,test_end,22: Trial 3: Close hand; 
+266.7694387,test_observation,22: Trial 3: Close hand; pass
+269.7964728,test_start,23: Trial 3: Tilt closed hand; 
+274.8354015,test_end,23: Trial 3: Tilt closed hand; 
+275.8796967,test_observation,23: Trial 3: Tilt closed hand; pass
+279.4730262,test_start,24: Trial 3: Open hand; 
+284.5896527,test_end,24: Trial 3: Open hand; 
+285.266639,test_observation,24: Trial 3: Open hand; pass
+286.6956144,test_start,25: Trial 4: Open horizontal; 
+291.7477566,test_end,25: Trial 4: Open horizontal; 
+292.7995762,test_observation,25: Trial 4: Open horizontal; pass
+295.6326011,test_start,26: Trial 4: Open tilted upwards; 
+300.6706069,test_end,26: Trial 4: Open tilted upwards; 
+301.1971675,test_observation,26: Trial 4: Open tilted upwards; pass
+305.4044161,test_start,27: Trial 4: Open vertical; 
+310.5025169,test_end,27: Trial 4: Open vertical; 
+311.1580997,test_observation,27: Trial 4: Open vertical; pass
+314.0813828,test_start,28: Trial 4: Open tilted sideways; 
+319.1412815,test_end,28: Trial 4: Open tilted sideways; 
+319.926514,test_observation,28: Trial 4: Open tilted sideways; pass
+321.9922521,test_start,29: Trial 4: Open horizontal again; 
+327.1248729,test_end,29: Trial 4: Open horizontal again; 
+328.2157951,test_observation,29: Trial 4: Open horizontal again; pass
+335.8382547,test_start,30: Trial 4: Close hand; 
+340.957675,test_end,30: Trial 4: Close hand; 
+341.4892474,test_observation,30: Trial 4: Close hand; pass
+344.2699255,test_start,31: Trial 4: Tilt closed hand; 
+349.2940265,test_end,31: Trial 4: Tilt closed hand; 
+350.2218406,test_observation,31: Trial 4: Tilt closed hand; pass
+355.5094789,test_start,32: Trial 4: Open hand; 
+360.6157205,test_end,32: Trial 4: Open hand; 
+361.545362,test_observation,32: Trial 4: Open hand; pass
+362.7132241,test_start,33: Trial 5: Open horizontal; 
+367.801192,test_end,33: Trial 5: Open horizontal; 
+368.6291483,test_observation,33: Trial 5: Open horizontal; pass
+371.8351153,test_start,34: Trial 5: Open tilted upwards; 
+376.9217821,test_end,34: Trial 5: Open tilted upwards; 
+377.8247766,test_observation,34: Trial 5: Open tilted upwards; pass
+380.4891259,test_start,35: Trial 5: Open vertical; 
+385.5084981,test_end,35: Trial 5: Open vertical; 
+386.0145271,test_observation,35: Trial 5: Open vertical; pass
+389.8132418,test_start,36: Trial 5: Open tilted sideways; 
+394.9306896,test_end,36: Trial 5: Open tilted sideways; 
+395.7536347,test_observation,36: Trial 5: Open tilted sideways; pass
+399.1166318,test_start,37: Trial 5: Open horizontal again; 
+404.1579079,test_end,37: Trial 5: Open horizontal again; 
+404.8016623,test_observation,37: Trial 5: Open horizontal again; pass
+408.4638337,test_start,38: Trial 5: Close hand; 
+413.54,test_end,38: Trial 5: Close hand; 
+414.4298865,test_observation,38: Trial 5: Close hand; pass
+415.838078,test_start,39: Trial 5: Tilt closed hand; 
+420.9584676,test_end,39: Trial 5: Tilt closed hand; 
+422.2389227,test_observation,39: Trial 5: Tilt closed hand; pass
+425.0133563,test_start,40: Trial 5: Open hand; 
+430.0781071,test_end,40: Trial 5: Open hand; 
+430.979323,test_observation,40: Trial 5: Open hand; pass

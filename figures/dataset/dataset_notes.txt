@@ -1,0 +1,4 @@
+Dates use metadata UTC where available, otherwise folder date; sessions assigned to start date.
+Duration includes calibration and pauses; not continuous active sensing time. Embedded telemetry is decimated.
+Radio diagnostic packets excluded. Exact identical raw files deduplicated; edited copies may require manual exclusion.
+Action labels and completed test steps are separate counts, not necessarily distinct intervals. Missing invalid-record counts are unknown, not zero.

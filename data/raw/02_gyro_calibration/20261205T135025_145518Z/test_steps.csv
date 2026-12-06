@@ -1,0 +1,6 @@
+step,label,reference,event,elapsed_s,note
+1,"Trial 1: Recalibrate: stationary, rigid rotation, stationary",calibration,start,37.7939664,
+1,"Trial 1: Recalibrate: stationary, rigid rotation, stationary",calibration,end,59.8324711,
+1,"Trial 1: Recalibrate: stationary, rigid rotation, stationary",calibration,observation,65.4621898,pass
+2,Trial 1: Independent stationary hold,zero angular velocity,start,72.1156876,
+2,Trial 1: Independent stationary hold,zero angular velocity,aborted,84.6206987,

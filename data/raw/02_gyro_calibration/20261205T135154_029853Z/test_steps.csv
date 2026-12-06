@@ -1,0 +1,31 @@
+step,label,reference,event,elapsed_s,note
+1,"Trial 1: Recalibrate: stationary, rigid rotation, stationary",calibration,start,26.6806498,
+1,"Trial 1: Recalibrate: stationary, rigid rotation, stationary",calibration,end,45.7539472,
+1,"Trial 1: Recalibrate: stationary, rigid rotation, stationary",calibration,observation,51.8798837,pass
+2,Trial 1: Independent stationary hold,zero angular velocity,start,66.1605822,
+2,Trial 1: Independent stationary hold,zero angular velocity,end,96.2455434,
+2,Trial 1: Independent stationary hold,zero angular velocity,observation,98.3056058,pass
+3,"Trial 2: Recalibrate: stationary, rigid rotation, stationary",calibration,start,104.8439484,
+3,"Trial 2: Recalibrate: stationary, rigid rotation, stationary",calibration,end,126.9575527,
+3,"Trial 2: Recalibrate: stationary, rigid rotation, stationary",calibration,observation,142.429044,pass
+4,Trial 2: Independent stationary hold,zero angular velocity,start,152.5904798,
+4,Trial 2: Independent stationary hold,zero angular velocity,end,182.590761,
+4,Trial 2: Independent stationary hold,zero angular velocity,observation,184.8644368,pass
+5,"Trial 3: Recalibrate: stationary, rigid rotation, stationary",calibration,start,196.1172328,
+5,"Trial 3: Recalibrate: stationary, rigid rotation, stationary",calibration,end,224.1585685,
+5,"Trial 3: Recalibrate: stationary, rigid rotation, stationary",calibration,observation,240.4461712,pass
+6,Trial 3: Independent stationary hold,zero angular velocity,start,248.2748086,
+6,Trial 3: Independent stationary hold,zero angular velocity,end,278.3750022,
+6,Trial 3: Independent stationary hold,zero angular velocity,observation,295.3235065,pass
+7,"Trial 4: Recalibrate: stationary, rigid rotation, stationary",calibration,start,302.688439,
+7,"Trial 4: Recalibrate: stationary, rigid rotation, stationary",calibration,end,333.7341059,
+7,"Trial 4: Recalibrate: stationary, rigid rotation, stationary",calibration,observation,338.0596639,pass
+8,Trial 4: Independent stationary hold,zero angular velocity,start,344.994183,
+8,Trial 4: Independent stationary hold,zero angular velocity,end,375.0311136,
+8,Trial 4: Independent stationary hold,zero angular velocity,observation,378.64337,pass
+9,"Trial 5: Recalibrate: stationary, rigid rotation, stationary",calibration,start,386.6818151,
+9,"Trial 5: Recalibrate: stationary, rigid rotation, stationary",calibration,end,411.7821479,
+9,"Trial 5: Recalibrate: stationary, rigid rotation, stationary",calibration,observation,422.0222988,pass
+10,Trial 5: Independent stationary hold,zero angular velocity,start,433.9206741,
+10,Trial 5: Independent stationary hold,zero angular velocity,end,463.9729832,
+10,Trial 5: Independent stationary hold,zero angular velocity,observation,472.3143826,not assessed

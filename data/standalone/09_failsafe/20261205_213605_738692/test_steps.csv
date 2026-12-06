@@ -1,0 +1,4 @@
+step,label,reference,event,elapsed_s,note
+1,Open hand during command,STOP expected,start,17.73857309995219,
+1,Open hand during command,STOP expected,end,20.11289560003206,
+1,Open hand during command,STOP expected,observation,50.64088870002888,PASS

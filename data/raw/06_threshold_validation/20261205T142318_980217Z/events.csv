@@ -1,0 +1,99 @@
+elapsed_s,event,detail
+0.0037697,calibration_start,1
+3.0403995,calibration_attempt,"{'stage': 'static', 'accepted': False, 'reason': 'Movement detected — keep open hand still; retrying'}"
+6.0037306,calibration_attempt,"{'stage': 'static', 'accepted': True, 'bias': [[-1.352373333333334, 0.9016533333333325, -2.3656066666666673], [-3.8832799999999974, -0.9539666666666663, -1.3937199999999998], [-2.378926666666666, 1.1296133333333334, -2.856013333333334], [3.2149133333333326, 2.9910466666666657, 0.3283066666666667]]}"
+16.011326,calibration_attempt,"{'stage': 'dynamic', 'accepted': True, 'errors': [0.20080098213322792, 0.19630176659816512, 0.19422960260520847], 'matrices': [[[0.4547708566774645, 0.8684045514991393, 0.1976284464656431], [-0.8252022135539553, 0.4943352082725039, -0.2732654544720797], [-0.3349996636752, -0.038810266654053655, 0.941418604309339]], [[0.38545107362463016, 0.9221798352004033, 0.031809140060324786], [-0.8616663737279299, 0.37206179936637174, -0.34511024012453984], [-0.33008867025116106, 0.10561424620767393, 0.938022974542631]], [[0.05943721256134388, 0.9981017881871104, -0.016125699384225763], [-0.99736498032197, 0.06005099567572364, 0.04070594484483708], [0.041597040643467934, 0.01366375995277341, 0.9990410341290588]]], 'valid_samples': 424, 'singular_values': [2512.986255982958, 1642.0614782819528, 1357.463515453]}"
+19.0046911,calibration_attempt,"{'stage': 'zero', 'accepted': False, 'reason': 'Movement detected — keep open hand still; retrying'}"
+22.0462664,calibration_attempt,"{'stage': 'zero', 'accepted': False, 'reason': 'Movement detected — keep open hand still; retrying'}"
+25.0836123,calibration_attempt,"{'stage': 'zero', 'accepted': True, 'bias': [[-1.53988, 0.8400133333333333, -2.3841266666666674], [-3.786426666666667, -0.8495799999999999, -1.6371533333333337], [-2.6285733333333328, 1.1134400000000004, -2.93792], [3.202946666666667, 2.974379999999999, 0.43057333333333314]]}"
+25.0837287,calibration_complete,1
+32.2204196,test_start,1: Trial 1: Open hand at varied orientation; 
+35.3231156,test_end,1: Trial 1: Open hand at varied orientation; 
+37.3476234,test_observation,1: Trial 1: Open hand at varied orientation; pass
+41.0972397,test_start,2: Trial 1: Partially flex fingers; 
+44.2019562,test_end,2: Trial 1: Partially flex fingers; 
+45.0949822,test_observation,2: Trial 1: Partially flex fingers; pass
+48.312565,test_start,3: Trial 1: Close hand at varied orientation; 
+51.3978334,test_end,3: Trial 1: Close hand at varied orientation; 
+52.224725,test_observation,3: Trial 1: Close hand at varied orientation; pass
+55.3658144,test_start,4: Trial 2: Open hand at varied orientation; 
+58.441378,test_end,4: Trial 2: Open hand at varied orientation; 
+59.0868469,test_observation,4: Trial 2: Open hand at varied orientation; pass
+62.2300977,test_start,5: Trial 2: Partially flex fingers; 
+65.253863,test_end,5: Trial 2: Partially flex fingers; 
+66.1408066,test_observation,5: Trial 2: Partially flex fingers; pass
+68.8914337,test_start,6: Trial 2: Close hand at varied orientation; 
+71.9314509,test_end,6: Trial 2: Close hand at varied orientation; 
+72.8030673,test_observation,6: Trial 2: Close hand at varied orientation; pass
+75.619515,test_start,7: Trial 3: Open hand at varied orientation; 
+78.6690136,test_end,7: Trial 3: Open hand at varied orientation; 
+79.3013816,test_observation,7: Trial 3: Open hand at varied orientation; pass
+81.451442,test_start,8: Trial 3: Partially flex fingers; 
+84.4632159,test_end,8: Trial 3: Partially flex fingers; 
+85.1069976,test_observation,8: Trial 3: Partially flex fingers; pass
+95.0447168,test_start,9: Trial 3: Close hand at varied orientation; 
+98.0907094,test_end,9: Trial 3: Close hand at varied orientation; 
+98.9174117,test_observation,9: Trial 3: Close hand at varied orientation; pass
+101.3760745,test_start,10: Trial 4: Open hand at varied orientation; 
+104.480725,test_end,10: Trial 4: Open hand at varied orientation; 
+105.2943201,test_observation,10: Trial 4: Open hand at varied orientation; pass
+107.1620327,test_start,11: Trial 4: Partially flex fingers; 
+110.2946436,test_end,11: Trial 4: Partially flex fingers; 
+111.0989271,test_observation,11: Trial 4: Partially flex fingers; pass
+115.4828935,test_start,12: Trial 4: Close hand at varied orientation; 
+118.4940153,test_end,12: Trial 4: Close hand at varied orientation; 
+119.2824723,test_observation,12: Trial 4: Close hand at varied orientation; pass
+121.5430186,test_start,13: Trial 5: Open hand at varied orientation; 
+124.544052,test_end,13: Trial 5: Open hand at varied orientation; 
+125.3221853,test_observation,13: Trial 5: Open hand at varied orientation; pass
+129.0990184,test_start,14: Trial 5: Partially flex fingers; 
+132.1386657,test_end,14: Trial 5: Partially flex fingers; 
+132.7069744,test_observation,14: Trial 5: Partially flex fingers; pass
+136.6984506,test_start,15: Trial 5: Close hand at varied orientation; 
+139.8120996,test_end,15: Trial 5: Close hand at varied orientation; 
+140.9004601,test_observation,15: Trial 5: Close hand at varied orientation; pass
+144.8886954,test_start,16: Trial 6: Open hand at varied orientation; 
+147.8914904,test_end,16: Trial 6: Open hand at varied orientation; 
+148.5106608,test_observation,16: Trial 6: Open hand at varied orientation; pass
+151.2424559,test_start,17: Trial 6: Partially flex fingers; 
+154.3144612,test_end,17: Trial 6: Partially flex fingers; 
+157.8045506,test_observation,17: Trial 6: Partially flex fingers; pass
+162.3677232,test_start,18: Trial 6: Close hand at varied orientation; 
+165.458499,test_end,18: Trial 6: Close hand at varied orientation; 
+166.1204829,test_observation,18: Trial 6: Close hand at varied orientation; pass
+168.460694,test_start,19: Trial 7: Open hand at varied orientation; 
+171.4753938,test_end,19: Trial 7: Open hand at varied orientation; 
+172.5334835,test_observation,19: Trial 7: Open hand at varied orientation; pass
+174.7599732,test_start,20: Trial 7: Partially flex fingers; 
+177.7939892,test_end,20: Trial 7: Partially flex fingers; 
+179.8407635,test_observation,20: Trial 7: Partially flex fingers; pass
+187.0365147,test_start,21: Trial 7: Close hand at varied orientation; 
+190.1030135,test_end,21: Trial 7: Close hand at varied orientation; 
+192.4122942,test_observation,21: Trial 7: Close hand at varied orientation; not assessed
+196.8565409,test_start,22: Trial 8: Open hand at varied orientation; 
+199.863128,test_end,22: Trial 8: Open hand at varied orientation; 
+201.2944928,test_observation,22: Trial 8: Open hand at varied orientation; pass
+208.4810453,test_start,23: Trial 8: Partially flex fingers; 
+211.5631958,test_end,23: Trial 8: Partially flex fingers; 
+214.4077024,test_observation,23: Trial 8: Partially flex fingers; pass
+221.2714238,test_start,24: Trial 8: Close hand at varied orientation; 
+224.2906064,test_end,24: Trial 8: Close hand at varied orientation; 
+225.2573866,test_observation,24: Trial 8: Close hand at varied orientation; not assessed
+227.9787266,test_start,25: Trial 9: Open hand at varied orientation; 
+231.0609293,test_end,25: Trial 9: Open hand at varied orientation; 
+232.1326001,test_observation,25: Trial 9: Open hand at varied orientation; pass
+234.2102506,test_start,26: Trial 9: Partially flex fingers; 
+237.3399394,test_end,26: Trial 9: Partially flex fingers; 
+238.6366008,test_observation,26: Trial 9: Partially flex fingers; pass
+245.5336941,test_start,27: Trial 9: Close hand at varied orientation; 
+248.5599802,test_end,27: Trial 9: Close hand at varied orientation; 
+250.131891,test_observation,27: Trial 9: Close hand at varied orientation; pass
+252.581309,test_start,28: Trial 10: Open hand at varied orientation; 
+255.5933832,test_end,28: Trial 10: Open hand at varied orientation; 
+256.2889719,test_observation,28: Trial 10: Open hand at varied orientation; pass
+260.1677656,test_start,29: Trial 10: Partially flex fingers; 
+263.2153738,test_end,29: Trial 10: Partially flex fingers; 
+263.8973455,test_observation,29: Trial 10: Partially flex fingers; pass
+271.2553818,test_start,30: Trial 10: Close hand at varied orientation; 
+274.3742793,test_end,30: Trial 10: Close hand at varied orientation; 
+275.155045,test_observation,30: Trial 10: Close hand at varied orientation; pass

@@ -1,0 +1,26 @@
+elapsed_s,message
+0.4224581001326442,# STATUS: READY - DISARMED | Hand: OPEN (current OPEN) | Cmd: x STOP | Index: 3.9 deg | Middle: 6.2 deg | Roll: -0.6 | Pitch: -0.0 | Radio: INITIALISED | Open hand and tap to arm
+0.9223881000652909,# STATUS: READY - DISARMED | Hand: OPEN (current OPEN) | Cmd: x STOP | Index: 3.5 deg | Middle: 6.4 deg | Roll: -0.7 | Pitch: -0.1 | Radio: INITIALISED | Open hand and tap to arm
+1.4225000001024455,# STATUS: READY - DISARMED | Hand: OPEN (current OPEN) | Cmd: x STOP | Index: 3.7 deg | Middle: 6.4 deg | Roll: -0.7 | Pitch: -0.1 | Radio: INITIALISED | Open hand and tap to arm
+1.9224127000197768,# STATUS: READY - DISARMED | Hand: OPEN (current OPEN) | Cmd: x STOP | Index: 3.8 deg | Middle: 6.4 deg | Roll: -0.7 | Pitch: -0.1 | Radio: INITIALISED | Open hand and tap to arm
+2.4224016000516713,# STATUS: READY - DISARMED | Hand: OPEN (current OPEN) | Cmd: x STOP | Index: 3.7 deg | Middle: 6.4 deg | Roll: -0.7 | Pitch: -0.1 | Radio: INITIALISED | Open hand and tap to arm
+2.9225908000953496,# STATUS: READY - DISARMED | Hand: OPEN (current OPEN) | Cmd: x STOP | Index: 3.7 deg | Middle: 6.3 deg | Roll: -0.7 | Pitch: -0.1 | Radio: INITIALISED | Open hand and tap to arm
+3.0220036001410335,# STATUS: READY - DISARMED | Hand: OPEN (current OPEN) | Cmd: x STOP | Index: 3.7 deg | Middle: 6.3 deg | Roll: -0.7 | Pitch: -0.2 | Radio: INITIALISED | Raw telemetry ON
+60.306453899946064,# STATUS: READY - DISARMED | Hand: UNKNOWN (current UNKNOWN) | Cmd: x STOP | Index: 36.6 deg | Middle: 24.6 deg | Roll: 6.6 | Pitch: 1.1 | Radio: INITIALISED | Raw telemetry ON
+63.107176900142804,# STATUS: READY - DISARMED | Hand: OPEN (current OPEN) | Cmd: x STOP | Index: 29.6 deg | Middle: 32.7 deg | Roll: 8.1 | Pitch: 14.2 | Radio: INITIALISED | Raw telemetry ON
+64.12314580008388,# STATUS: READY - DISARMED | Hand: UNKNOWN (current UNKNOWN) | Cmd: x STOP | Index: 35.0 deg | Middle: 37.3 deg | Roll: 4.3 | Pitch: 15.3 | Radio: INITIALISED | Raw telemetry ON
+64.80708980001509,# STATUS: READY - DISARMED | Hand: OPEN (current OPEN) | Cmd: x STOP | Index: 35.0 deg | Middle: 32.3 deg | Roll: -2.6 | Pitch: 11.2 | Radio: INITIALISED | Raw telemetry ON
+64.92771070008166,# STATUS: READY - DISARMED | Hand: UNKNOWN (current UNKNOWN) | Cmd: x STOP | Index: 36.1 deg | Middle: 31.4 deg | Roll: -3.2 | Pitch: 10.7 | Radio: INITIALISED | Raw telemetry ON
+82.22285290015861,# STATUS: READY - DISARMED | Hand: OPEN (current OPEN) | Cmd: x STOP | Index: 30.1 deg | Middle: 31.0 deg | Roll: 2.6 | Pitch: -6.0 | Radio: INITIALISED | Raw telemetry ON
+82.50710229994729,# STATUS: READY - DISARMED | Hand: UNKNOWN (current UNKNOWN) | Cmd: x STOP | Index: 52.4 deg | Middle: 37.7 deg | Roll: 3.4 | Pitch: -4.4 | Radio: INITIALISED | Raw telemetry ON
+90.58815410011448,# STATUS: READY - DISARMED | Hand: CLOSED (current CLOSED) | Cmd: x STOP | Index: 106.1 deg | Middle: 93.9 deg | Roll: 13.5 | Pitch: 63.0 | Radio: INITIALISED | Raw telemetry ON
+103.32352400012314,# STATUS: READY - DISARMED | Hand: UNKNOWN (current UNKNOWN) | Cmd: x STOP | Index: 81.9 deg | Middle: 69.3 deg | Roll: -39.2 | Pitch: 11.2 | Radio: INITIALISED | Raw telemetry ON
+104.02363310009241,# STATUS: READY - DISARMED | Hand: CLOSED (current CLOSED) | Cmd: x STOP | Index: 100.8 deg | Middle: 92.3 deg | Roll: -40.6 | Pitch: 11.0 | Radio: INITIALISED | Raw telemetry ON
+122.44385990011506,# STATUS: READY - DISARMED | Hand: UNKNOWN (current UNKNOWN) | Cmd: x STOP | Index: 91.2 deg | Middle: 72.4 deg | Roll: 95.7 | Pitch: 78.3 | Radio: INITIALISED | Raw telemetry ON
+126.12719330005348,# STATUS: READY - DISARMED | Hand: OPEN (current OPEN) | Cmd: x STOP | Index: 31.3 deg | Middle: 23.7 deg | Roll: 4.8 | Pitch: 11.9 | Radio: INITIALISED | Raw telemetry ON
+165.22448410000652,# STATUS: READY - DISARMED | Hand: UNKNOWN (current UNKNOWN) | Cmd: x STOP | Index: 71.8 deg | Middle: 58.8 deg | Roll: 0.1 | Pitch: 12.3 | Radio: INITIALISED | Raw telemetry ON
+165.36419240012765,# STATUS: READY - DISARMED | Hand: CLOSED (current CLOSED) | Cmd: x STOP | Index: 114.1 deg | Middle: 100.9 deg | Roll: 1.8 | Pitch: 15.4 | Radio: INITIALISED | Raw telemetry ON
+198.13374319998547,# STATUS: READY - DISARMED | Hand: UNKNOWN (current UNKNOWN) | Cmd: x STOP | Index: 69.1 deg | Middle: 54.0 deg | Roll: 7.1 | Pitch: 20.5 | Radio: INITIALISED | Raw telemetry ON
+198.46367139997892,# STATUS: READY - DISARMED | Hand: OPEN (current OPEN) | Cmd: x STOP | Index: 30.2 deg | Middle: 21.0 deg | Roll: -4.4 | Pitch: 21.7 | Radio: INITIALISED | Raw telemetry ON
+234.87403770000674,# STATUS: READY - DISARMED | Hand: UNKNOWN (current UNKNOWN) | Cmd: x STOP | Index: 40.0 deg | Middle: 31.5 deg | Roll: -21.9 | Pitch: 35.8 | Radio: INITIALISED | Raw telemetry ON
+235.51452850014903,# STATUS: READY - DISARMED | Hand: CLOSED (current CLOSED) | Cmd: x STOP | Index: 106.4 deg | Middle: 89.2 deg | Roll: 67.2 | Pitch: 70.9 | Radio: INITIALISED | Raw telemetry ON

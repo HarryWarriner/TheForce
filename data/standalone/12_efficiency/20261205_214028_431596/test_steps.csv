@@ -1,0 +1,13 @@
+step,label,reference,event,elapsed_s,note
+1,stationary processing; remain disarmed,stationary,start,21.42785850004293,
+1,stationary processing; remain disarmed,stationary,end,51.42827230016701,
+2,dynamic processing; remain disarmed,dynamic,start,90.08423850010149,
+2,dynamic processing; remain disarmed,dynamic,end,120.08441220014356,
+3,stationary processing; remain disarmed,stationary,start,130.66034920001402,
+3,stationary processing; remain disarmed,stationary,end,160.66064610006288,
+4,dynamic processing; remain disarmed,dynamic,start,165.05597029998899,
+4,dynamic processing; remain disarmed,dynamic,end,195.05626910016872,
+5,stationary processing; remain disarmed,stationary,start,202.6313132001087,
+5,stationary processing; remain disarmed,stationary,end,232.63159230002202,
+6,dynamic processing; remain disarmed,dynamic,start,238.7115049001295,
+6,dynamic processing; remain disarmed,dynamic,end,268.71190909994766,

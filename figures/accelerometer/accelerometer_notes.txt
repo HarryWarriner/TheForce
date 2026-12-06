@@ -1,0 +1,5 @@
+Excerpt Stationary: 12_efficiency\20261205_214028_431596, stationary processing; remain disarmed, 21.450–51.411 s
+Excerpt Dynamic: 12_efficiency\20261205_214028_431596, dynamic processing; remain disarmed, 90.092–120.052 s
+Strict gates: 0.85 < norm < 1.15 g. Hand correction needs hand gate; each relative finger correction needs both hand and finger gates. Rates inferred from recorded rounded samples, not instrumentation of actual correction calls.
+Run phase only. All-run rows overlap labelled rows; do not sum them. Stationary/dynamic are explicit activity labels, not inferred from open/closed state. Entire labelled interval included; samples are correlated. Embedded telemetry may be decimated; rates apply to recorded samples only.
+Magnitude gating does not prove gravity-only acceleration. Python and embedded results kept separate; no raw recordings modified.
