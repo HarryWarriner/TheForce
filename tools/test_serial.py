@@ -9,8 +9,8 @@ ser = serial.Serial(PORT, BAUD, timeout=1)
 
 time.sleep(2)
 
-print(f"Connected to {PORT}")
-print("Waiting for ESP32 data...\n")
+print(f"Port: {PORT}")
+print("Waiting for data\n")
 
 try:
     while True:
