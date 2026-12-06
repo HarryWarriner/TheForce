@@ -1,8 +1,0 @@
-Sample-level agreement; not independent trials. Host timestamps are not device acquisition times. Calibration fit is not independent validation.
-Calibration: independent stationary holds needed for before/after validation.
-Alignment: fit errors available, independent rigid-hand validation not yet available.
-Fusion: labelled pitch-jig test 05 needed; no absolute accuracy inferred from daily recordings.
-Command accuracy: no armed labelled intervals with serial writes; disarmed STOP excluded.
-Communication: matching transmitter/receiver packet counts required for PDR. Serial writes are not wireless delivery.
-Fail-safe: no test 09 observations or independent stop measurements.
-Trajectory: independent video-derived displacement measurements required.

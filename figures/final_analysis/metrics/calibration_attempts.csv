@@ -1,0 +1,139 @@
+session,test,calibration,stage,accepted,reason
+coordinate_alignment\20261205T140017_826042Z,coordinate_alignment,1,static,False,Movement detected — keep open hand still; retrying
+coordinate_alignment\20261205T140017_826042Z,coordinate_alignment,1,static,False,Movement detected — keep open hand still; retrying
+coordinate_alignment\20261205T140017_826042Z,coordinate_alignment,1,static,True,
+coordinate_alignment\20261205T140017_826042Z,coordinate_alignment,1,dynamic,True,
+coordinate_alignment\20261205T140017_826042Z,coordinate_alignment,1,zero,False,Movement detected — keep open hand still; retrying
+coordinate_alignment\20261205T140017_826042Z,coordinate_alignment,1,zero,True,
+coordinate_alignment\20261205T140017_826042Z,coordinate_alignment,2,static,True,
+coordinate_alignment\20261205T140017_826042Z,coordinate_alignment,2,dynamic,True,
+coordinate_alignment\20261205T140017_826042Z,coordinate_alignment,2,zero,False,Movement detected — keep open hand still; retrying
+coordinate_alignment\20261205T140017_826042Z,coordinate_alignment,2,zero,True,
+coordinate_alignment\20261205T140017_826042Z,coordinate_alignment,3,static,False,Movement detected — keep open hand still; retrying
+coordinate_alignment\20261205T140017_826042Z,coordinate_alignment,3,static,True,
+coordinate_alignment\20261205T140017_826042Z,coordinate_alignment,3,dynamic,True,
+coordinate_alignment\20261205T140017_826042Z,coordinate_alignment,3,zero,False,Movement detected — keep open hand still; retrying
+coordinate_alignment\20261205T140017_826042Z,coordinate_alignment,3,zero,True,
+coordinate_alignment\20261205T140017_826042Z,coordinate_alignment,4,static,True,
+coordinate_alignment\20261205T140017_826042Z,coordinate_alignment,4,dynamic,True,
+coordinate_alignment\20261205T140017_826042Z,coordinate_alignment,4,zero,False,Movement detected — keep open hand still; retrying
+coordinate_alignment\20261205T140017_826042Z,coordinate_alignment,4,zero,True,
+coordinate_alignment\20261205T140017_826042Z,coordinate_alignment,5,static,False,Movement detected — keep open hand still; retrying
+coordinate_alignment\20261205T140017_826042Z,coordinate_alignment,5,static,True,
+coordinate_alignment\20261205T140017_826042Z,coordinate_alignment,5,dynamic,True,
+coordinate_alignment\20261205T140017_826042Z,coordinate_alignment,5,zero,False,Movement detected — keep open hand still; retrying
+coordinate_alignment\20261205T140017_826042Z,coordinate_alignment,5,zero,True,
+coordinate_alignment\20261205T140017_826042Z,coordinate_alignment,6,static,False,Movement detected — keep open hand still; retrying
+coordinate_alignment\20261205T140017_826042Z,coordinate_alignment,6,static,True,
+coordinate_alignment\20261205T140017_826042Z,coordinate_alignment,6,dynamic,True,
+coordinate_alignment\20261205T140017_826042Z,coordinate_alignment,6,zero,False,Movement detected — keep open hand still; retrying
+coordinate_alignment\20261205T140017_826042Z,coordinate_alignment,6,zero,False,Movement detected — keep open hand still; retrying
+coordinate_alignment\20261205T140017_826042Z,coordinate_alignment,6,zero,True,
+coordinate_alignment\20261205T140017_826042Z,coordinate_alignment,7,static,False,Movement detected — keep open hand still; retrying
+coordinate_alignment\20261205T140017_826042Z,coordinate_alignment,7,static,True,
+coordinate_alignment\20261205T140017_826042Z,coordinate_alignment,7,dynamic,True,
+coordinate_alignment\20261205T140017_826042Z,coordinate_alignment,7,zero,False,Movement detected — keep open hand still; retrying
+coordinate_alignment\20261205T140017_826042Z,coordinate_alignment,7,zero,False,Movement detected — keep open hand still; retrying
+coordinate_alignment\20261205T140017_826042Z,coordinate_alignment,7,zero,True,
+daily_recordings\20261204T225422_804748Z,daily_recordings,1,static,False,Movement detected — keep open hand still; retrying
+daily_recordings\20261204T225422_804748Z,daily_recordings,1,static,False,Movement detected — keep open hand still; retrying
+daily_recordings\20261204T225422_804748Z,daily_recordings,1,static,False,Movement detected — keep open hand still; retrying
+daily_recordings\20261204T225422_804748Z,daily_recordings,1,static,True,
+daily_recordings\20261204T225422_804748Z,daily_recordings,1,dynamic,True,
+daily_recordings\20261204T225422_804748Z,daily_recordings,1,zero,False,Movement detected — keep open hand still; retrying
+daily_recordings\20261204T225422_804748Z,daily_recordings,1,zero,True,
+daily_recordings\20261204T230339_992561Z,daily_recordings,1,static,False,Movement detected — keep open hand still; retrying
+daily_recordings\20261204T230339_992561Z,daily_recordings,1,static,False,Movement detected — keep open hand still; retrying
+daily_recordings\20261204T230339_992561Z,daily_recordings,1,static,True,
+daily_recordings\20261204T230339_992561Z,daily_recordings,1,dynamic,True,
+daily_recordings\20261204T230339_992561Z,daily_recordings,1,zero,False,Movement detected — keep open hand still; retrying
+daily_recordings\20261204T230339_992561Z,daily_recordings,1,zero,True,
+daily_recordings\20261204T231020_158241Z,daily_recordings,1,static,False,Movement detected — keep open hand still; retrying
+daily_recordings\20261204T231020_158241Z,daily_recordings,1,static,False,Movement detected — keep open hand still; retrying
+daily_recordings\20261204T231020_158241Z,daily_recordings,1,static,True,
+daily_recordings\20261204T231020_158241Z,daily_recordings,1,dynamic,True,
+daily_recordings\20261204T231020_158241Z,daily_recordings,1,zero,False,Movement detected — keep open hand still; retrying
+daily_recordings\20261204T231020_158241Z,daily_recordings,1,zero,True,
+daily_recordings\20261205T165539_975811Z,daily_recordings,1,static,True,
+daily_recordings\20261205T165721_165913Z,daily_recordings,1,static,False,Movement detected — keep open hand still; retrying
+daily_recordings\20261205T165721_165913Z,daily_recordings,1,static,False,Movement detected — keep open hand still; retrying
+daily_recordings\20261205T165812_647426Z,daily_recordings,1,static,True,
+daily_recordings\20261205T165812_647426Z,daily_recordings,1,dynamic,True,
+daily_recordings\20261205T165812_647426Z,daily_recordings,1,zero,False,Movement detected — keep open hand still; retrying
+daily_recordings\20261205T165812_647426Z,daily_recordings,1,zero,True,
+gyro_calibration\20261205T135025_145518Z,gyro_calibration,1,static,False,Movement detected — keep open hand still; retrying
+gyro_calibration\20261205T135025_145518Z,gyro_calibration,1,static,False,Movement detected — keep open hand still; retrying
+gyro_calibration\20261205T135025_145518Z,gyro_calibration,1,static,True,
+gyro_calibration\20261205T135025_145518Z,gyro_calibration,1,dynamic,True,
+gyro_calibration\20261205T135025_145518Z,gyro_calibration,1,zero,False,Movement detected — keep open hand still; retrying
+gyro_calibration\20261205T135025_145518Z,gyro_calibration,1,zero,True,
+gyro_calibration\20261205T135025_145518Z,gyro_calibration,2,static,False,Movement detected — keep open hand still; retrying
+gyro_calibration\20261205T135025_145518Z,gyro_calibration,2,static,True,
+gyro_calibration\20261205T135025_145518Z,gyro_calibration,2,dynamic,True,
+gyro_calibration\20261205T135025_145518Z,gyro_calibration,2,zero,False,Movement detected — keep open hand still; retrying
+gyro_calibration\20261205T135025_145518Z,gyro_calibration,2,zero,True,
+gyro_calibration\20261205T135154_029853Z,gyro_calibration,1,static,False,Movement detected — keep open hand still; retrying
+gyro_calibration\20261205T135154_029853Z,gyro_calibration,1,static,True,
+gyro_calibration\20261205T135154_029853Z,gyro_calibration,1,dynamic,True,
+gyro_calibration\20261205T135154_029853Z,gyro_calibration,1,zero,False,Movement detected — keep open hand still; retrying
+gyro_calibration\20261205T135154_029853Z,gyro_calibration,1,zero,True,
+gyro_calibration\20261205T135154_029853Z,gyro_calibration,2,static,True,
+gyro_calibration\20261205T135154_029853Z,gyro_calibration,2,dynamic,True,
+gyro_calibration\20261205T135154_029853Z,gyro_calibration,2,zero,False,Movement detected — keep open hand still; retrying
+gyro_calibration\20261205T135154_029853Z,gyro_calibration,2,zero,True,
+gyro_calibration\20261205T135154_029853Z,gyro_calibration,3,static,False,Movement detected — keep open hand still; retrying
+gyro_calibration\20261205T135154_029853Z,gyro_calibration,3,static,True,
+gyro_calibration\20261205T135154_029853Z,gyro_calibration,3,dynamic,True,
+gyro_calibration\20261205T135154_029853Z,gyro_calibration,3,zero,False,Movement detected — keep open hand still; retrying
+gyro_calibration\20261205T135154_029853Z,gyro_calibration,3,zero,True,
+gyro_calibration\20261205T135154_029853Z,gyro_calibration,4,static,False,Movement detected — keep open hand still; retrying
+gyro_calibration\20261205T135154_029853Z,gyro_calibration,4,static,False,Movement detected — keep open hand still; retrying
+gyro_calibration\20261205T135154_029853Z,gyro_calibration,4,static,False,Movement detected — keep open hand still; retrying
+gyro_calibration\20261205T135154_029853Z,gyro_calibration,4,static,True,
+gyro_calibration\20261205T135154_029853Z,gyro_calibration,4,dynamic,True,
+gyro_calibration\20261205T135154_029853Z,gyro_calibration,4,zero,False,Movement detected — keep open hand still; retrying
+gyro_calibration\20261205T135154_029853Z,gyro_calibration,4,zero,True,
+gyro_calibration\20261205T135154_029853Z,gyro_calibration,5,static,False,Movement detected — keep open hand still; retrying
+gyro_calibration\20261205T135154_029853Z,gyro_calibration,5,static,True,
+gyro_calibration\20261205T135154_029853Z,gyro_calibration,5,dynamic,True,
+gyro_calibration\20261205T135154_029853Z,gyro_calibration,5,zero,False,Movement detected — keep open hand still; retrying
+gyro_calibration\20261205T135154_029853Z,gyro_calibration,5,zero,False,Movement detected — keep open hand still; retrying
+gyro_calibration\20261205T135154_029853Z,gyro_calibration,5,zero,False,Movement detected — keep open hand still; retrying
+gyro_calibration\20261205T135154_029853Z,gyro_calibration,5,zero,False,Movement detected — keep open hand still; retrying
+gyro_calibration\20261205T135154_029853Z,gyro_calibration,5,zero,True,
+gyro_calibration\20261205T135154_029853Z,gyro_calibration,6,static,False,Movement detected — keep open hand still; retrying
+gyro_calibration\20261205T135154_029853Z,gyro_calibration,6,static,True,
+gyro_calibration\20261205T135154_029853Z,gyro_calibration,6,dynamic,True,
+gyro_calibration\20261205T135154_029853Z,gyro_calibration,6,zero,False,Movement detected — keep open hand still; retrying
+gyro_calibration\20261205T135154_029853Z,gyro_calibration,6,zero,False,Movement detected — keep open hand still; retrying
+gyro_calibration\20261205T135154_029853Z,gyro_calibration,6,zero,True,
+relative_orientation\20261205T140746_961349Z,relative_orientation,1,static,False,Movement detected — keep open hand still; retrying
+relative_orientation\20261205T140746_961349Z,relative_orientation,1,static,False,Movement detected — keep open hand still; retrying
+relative_orientation\20261205T140746_961349Z,relative_orientation,1,static,True,
+relative_orientation\20261205T140746_961349Z,relative_orientation,1,dynamic,True,
+relative_orientation\20261205T140746_961349Z,relative_orientation,1,zero,False,Movement detected — keep open hand still; retrying
+relative_orientation\20261205T140746_961349Z,relative_orientation,1,zero,True,
+sensor_fusion\20261205T141514_999147Z,sensor_fusion,1,static,False,Movement detected — keep open hand still; retrying
+sensor_fusion\20261205T141514_999147Z,sensor_fusion,1,static,False,Movement detected — keep open hand still; retrying
+sensor_fusion\20261205T141514_999147Z,sensor_fusion,1,static,True,
+sensor_fusion\20261205T141514_999147Z,sensor_fusion,1,dynamic,True,
+sensor_fusion\20261205T141514_999147Z,sensor_fusion,1,zero,False,Movement detected — keep open hand still; retrying
+sensor_fusion\20261205T141514_999147Z,sensor_fusion,1,zero,True,
+stationary\20261205T130216_712428Z,stationary,1,static,True,
+stationary\20261205T130216_712428Z,stationary,1,dynamic,False,Not enough motion — retry dynamic calibration
+stationary\20261205T130216_712428Z,stationary,1,dynamic,False,Not enough motion — retry dynamic calibration
+stationary\20261205T130216_712428Z,stationary,1,dynamic,False,
+stationary\20261205T130216_712428Z,stationary,1,dynamic,False,
+stationary\20261205T130216_712428Z,stationary,1,dynamic,False,
+stationary\20261205T130216_712428Z,stationary,1,dynamic,False,
+stationary\20261205T130333_908916Z,stationary,1,static,True,
+stationary\20261205T130333_908916Z,stationary,1,dynamic,True,
+stationary\20261205T130333_908916Z,stationary,1,zero,False,Movement detected — keep open hand still; retrying
+stationary\20261205T130333_908916Z,stationary,1,zero,False,Movement detected — keep open hand still; retrying
+stationary\20261205T130333_908916Z,stationary,1,zero,True,
+threshold_validation\20261205T142318_980217Z,threshold_validation,1,static,False,Movement detected — keep open hand still; retrying
+threshold_validation\20261205T142318_980217Z,threshold_validation,1,static,True,
+threshold_validation\20261205T142318_980217Z,threshold_validation,1,dynamic,True,
+threshold_validation\20261205T142318_980217Z,threshold_validation,1,zero,False,Movement detected — keep open hand still; retrying
+threshold_validation\20261205T142318_980217Z,threshold_validation,1,zero,False,Movement detected — keep open hand still; retrying
+threshold_validation\20261205T142318_980217Z,threshold_validation,1,zero,True,

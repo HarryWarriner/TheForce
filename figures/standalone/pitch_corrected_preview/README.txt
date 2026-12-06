@@ -1,1 +1,0 @@
-Retrospective hypothetical remapping of generated commands only: w/s, q/z, e/c exchanged. a,d,x unchanged. Intended labels and source recordings unchanged. 89 completed trials, majority of armed samples per trial, matching original analysis. Not evidence of corrected firmware performance.

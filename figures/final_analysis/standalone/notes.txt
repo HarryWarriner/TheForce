@@ -1,0 +1,6 @@
+Directional cohorts grouped by directory nesting only; check firmware versions and interrupted sessions within each cohort. Active is not necessarily a single version.
+Commands are sampled embedded outputs, not transmitted or received packet counts. Ties/unarmed-only trials are not correct.
+Candidate hand state derived from rounded angles; firmware confirmed state is not in the telemetry.
+Device timestamps mark completed acquisition; adjacent sequence timing excludes dropped telemetry. Processing time excludes IMU acquisition and serial output. Missing sequences may be telemetry loss, not missed acquisition.
+Host timestamps used to label trials; serial buffering limits transition-latency measurement.
+Physical stop times and trajectories require independent measurements. No PDR from ordinary serial logs.

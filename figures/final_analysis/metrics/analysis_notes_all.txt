@@ -1,0 +1,4 @@
+Command accuracy: no armed labelled intervals with serial writes; disarmed STOP excluded.
+Communication: matching transmitter/receiver packet counts required for PDR. Serial writes are not wireless delivery.
+Fail-safe: no test 09 observations or independent stop measurements.
+Trajectory: independent video-derived displacement measurements required.
