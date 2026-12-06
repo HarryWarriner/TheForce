@@ -6,6 +6,7 @@ Run:
 """
 
 from pathlib import Path
+import argparse
 import re
 
 import numpy as np
@@ -40,7 +41,12 @@ def normalise_condition(condition):
 
 def main():
 
-    df = pd.read_csv(CSV)
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--csv", type=Path, default=CSV)
+    parser.add_argument("--out", type=Path, default=OUT)
+    args = parser.parse_args()
+    args.out.mkdir(parents=True, exist_ok=True)
+    df = pd.read_csv(args.csv)
 
     # Exclude invalid trials.
     if "valid" in df.columns:
@@ -124,102 +130,21 @@ def main():
 
     y = np.arange(len(summary))
 
-    fig, ax = plt.subplots(figsize=(7.1, 3.8))
-
-    # Mean packet delivery.
-    ax.barh(
-        y,
-        summary["mean"],
-        height=0.55,
-        color="#23649a",
-        label="Mean delivery"
-    )
-
-    for i, condition in enumerate(conditions):
-
-        values = df.loc[
-            df["condition_key"] == condition,
-            "pdr_percent"
-        ].to_numpy()
-
-        # Slight vertical separation for individual trials.
-        offsets = (
-            np.linspace(-0.14, 0.14, len(values))
-            if len(values) > 1
-            else np.array([0])
-        )
-
-        ax.scatter(
-            values,
-            i + offsets,
-            s=24,
-            facecolors="white",
-            edgecolors="#18384f",
-            linewidths=0.9,
-            zorder=4,
-            label="Individual trial" if i == 0 else None
-        )
-
-        # Percentage annotation.
-        ax.text(
-            summary.iloc[i]["mean"] + 1.2,
-            i,
-            f'{summary.iloc[i]["mean"]:.2f}%',
-            va="center",
-            ha="left",
-            fontsize=10
-        )
-
-    labels = [
-        f"{names.get(c, c.title())}"
-        f"  (n={int(summary.loc[c, 'count'])})"
-        for c in conditions
-    ]
-
-    ax.set_yticks(y)
-    ax.set_yticklabels(labels)
-    ax.invert_yaxis()
-
-    ax.set_xlim(0, 112)
-    ax.set_xticks(np.arange(0, 101, 20))
-
-    ax.set_xlabel("Packet delivery ratio (%)")
-
-    ax.axvline(
-        100,
-        color="grey",
-        linestyle="--",
-        linewidth=0.8,
-        alpha=0.6
-    )
-
-    ax.grid(axis="x", alpha=0.15)
-    ax.set_axisbelow(True)
-
-    ax.legend(
-        loc="lower center",
-        bbox_to_anchor=(0.5, 1.01),
-        ncol=2,
-        frameon=False
-    )
-
-    ax.tick_params(axis="y", length=0)
-
-    fig.tight_layout()
-
-    for ext in ["pdf", "png"]:
-        path = OUT / f"communication_reliability_improved.{ext}"
-
-        fig.savefig(
-            path,
-            dpi=300,
-            bbox_inches="tight",
-            pad_inches=0.05
-        )
-
-        print(f"Saved: {path}")
-
+    # Single-column main-report figure. Detailed trial values remain in CSV.
+    fig, ax = plt.subplots(figsize=(3.45, 2.65))
+    ax.barh(y, summary['mean'], height=.62, color='#23649a')
+    for i, v in enumerate(summary['mean']):
+        ax.text(v-3, i, f'{v:.1f}%', color='white', ha='right', va='center', fontsize=9, fontweight='bold')
+    labels = [names.get(c,c.title()).replace(' — ', ' ') for c in conditions]
+    ax.set_yticks(y, labels, fontsize=8.5)
+    ax.invert_yaxis(); ax.set_xlim(0,100); ax.set_xticks([0,50,100])
+    ax.set_xlabel('Mean packet delivery (%)', fontsize=9)
+    ax.tick_params(axis='y', length=0); ax.grid(axis='x',alpha=.15); ax.set_axisbelow(True)
+    fig.tight_layout(pad=.5)
+    for ext in ['pdf','png']:
+        fig.savefig(args.out / f'communication_reliability_improved.{ext}', dpi=300, bbox_inches='tight', pad_inches=.04)
     plt.close(fig)
+    summary.to_csv(args.out/'communication_plot_summary.csv')
 
     print("\nCommunication summary:")
     print(summary.round(2))

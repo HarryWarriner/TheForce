@@ -111,6 +111,16 @@ def sensor_noise(ss,o):
     o.table('sensor_statistics',rows)
     if not rows: o.note('Sensor noise: no explicitly stationary intervals; not treating open-hand holds as stationary.')
 
+def before_after_plot(d, sensors, columns, ylabel, o, name):
+    means=d.groupby('sensor')[columns].mean().reindex(sensors)
+    fig,ax=plt.subplots(figsize=(3.45,2.25)); x=np.arange(len(means))
+    for j,(col,label,color) in enumerate(zip(columns,['Before','After'],['#23649a','#c56b24'])):
+        ax.bar(x+(j-.5)*.34,means[col],.34,label=label,color=color)
+    ax.set_xticks(x,[v.title() for v in sensors],fontsize=9)
+    ax.set_ylabel(ylabel,fontsize=9); ax.legend(frameon=False,ncol=2,loc='upper center',fontsize=9)
+    ax.set_ylim(0,means.max().max()*1.28); ax.grid(axis='y',alpha=.15); ax.set_axisbelow(True)
+    ax.spines[['top','right']].set_visible(False); o.plot(name,fig)
+
 def calibration_analysis(ss,o):
     bias=[]; attempts=[]; rows=[]
     for s in ss:
@@ -128,7 +138,7 @@ def calibration_analysis(ss,o):
     if len(b):
         fig,ax=plt.subplots(figsize=(6,3)); b.groupby('sensor')[['gx','gy','gz']].mean().plot.bar(ax=ax); ax.set_ylabel('Mean estimated bias (deg/s)'); o.plot('gyro_bias',fig)
     if len(d):
-        fig,ax=plt.subplots(figsize=(6,3)); d.groupby('sensor')[['before_rmse_dps','after_rmse_dps']].mean().plot.bar(ax=ax); ax.set_ylabel('Independent hold RMSE (deg/s)'); o.plot('calibration_comparison',fig)
+        before_after_plot(d, SENSORS, ['before_rmse_dps','after_rmse_dps'], 'Gyro RMSE (°/s)', o, 'calibration_comparison')
     else: o.note('Calibration: independent stationary holds needed for before/after validation.')
 
 def alignment_analysis(ss,o):
@@ -151,7 +161,7 @@ def alignment_analysis(ss,o):
     if len(d):
         fig,ax=plt.subplots(figsize=(6,3)); d.groupby('sensor').fit_nrmse.mean().plot.bar(ax=ax); ax.axhline(.3,ls='--',label='Index/middle acceptance'); ax.legend(); ax.set_ylabel('Calibration fit NRMSE'); o.plot('mounting_alignment_fit',fig)
     if len(v):
-        fig,ax=plt.subplots(figsize=(6,3)); v.groupby('sensor')[['before_nrmse','after_nrmse']].mean().plot.bar(ax=ax); ax.set_ylabel('Independent motion NRMSE'); o.plot('mounting_alignment_validation',fig)
+        before_after_plot(v, SENSORS[:3], ['before_nrmse','after_nrmse'], 'Alignment NRMSE', o, 'mounting_alignment_validation')
     else: o.note('Alignment: fit errors available, independent rigid-hand validation not yet available.')
 
 def orientation_analysis(ss,o):

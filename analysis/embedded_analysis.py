@@ -41,10 +41,28 @@ def main():
         for r in read(s/'failsafe_measurements.csv').to_dict('records'): fails.append(dict(session=session,**r))
     for name,rows in [('command_accuracy',trials),('embedded_efficiency',efficiency),('daily_candidate_accuracy',daily),('trajectory_metrics',traj),('failsafe_metrics',fails)]: pd.DataFrame(rows).to_csv(out/(name+'.csv'),index=False)
     if trials:
-        d=pd.DataFrame(trials); keys=list(D); cols=keys+['ambiguous','missing/unarmed']; m=pd.crosstab(d.expected,d.predicted).reindex(index=keys,columns=cols,fill_value=0); m.to_csv(out/'command_confusion_counts.csv'); fig,ax=plt.subplots(figsize=(8,5)); im=ax.imshow(m,cmap='Blues'); ax.set_xticks(range(len(cols)),cols,rotation=45,ha='right'); ax.set_yticks(range(len(keys)),keys); ax.set(xlabel='Generated command (trial majority)',ylabel='Intended command');
-        for i in range(len(keys)):
-            for j in range(len(cols)): ax.text(j,i,str(m.iloc[i,j]),ha='center',va='center',color='white' if m.iloc[i,j]>m.to_numpy().max()/2 else 'black',fontsize=8)
-        save(fig,out,'command_confusion_matrix'); print('Trial agreement:',d.correct.mean(),'N:',len(d))
+        d=pd.DataFrame(trials)
+        # Do not silently pool original and revised firmware. Direct Test 07
+        # sessions form one cohort; nested baseline directories form another.
+        d['cohort']=d.session.map(lambda v: 'active' if len(Path(v).parts)==2 else '/'.join(Path(v).parts[:-2]))
+        d.to_csv(out/'command_accuracy.csv',index=False)
+        for cohort,g in d.groupby('cohort'):
+            suffix='' if cohort=='active' else '_'+cohort.replace('/','_').replace('\\','_')
+            keys=list(D); cols=keys+['ambiguous','missing/unarmed']
+            m=pd.crosstab(g.expected,g.predicted).reindex(index=keys,columns=cols,fill_value=0)
+            m.to_csv(out/('command_confusion_counts'+suffix+'.csv'))
+            plot=m.loc[:,[k for k in cols if k in keys or m[k].sum()>0]]
+            short=['F','B','L','R','FL','FR','BL','BR','Stop']; names=dict(zip(keys,short)); names.update({'ambiguous':'Tie','missing/unarmed':'None'})
+            fig,ax=plt.subplots(figsize=(3.45,3.2)); ax.imshow(plot,cmap='Blues',vmin=0)
+            ax.set_xticks(range(len(plot.columns)),[names[k] for k in plot.columns],fontsize=8)
+            ax.set_yticks(range(len(keys)),short,fontsize=8); ax.set(xlabel='Generated',ylabel='Intended')
+            for i in range(len(keys)):
+                for j in range(len(plot.columns)):
+                    v=plot.iloc[i,j]
+                    if v: ax.text(j,i,str(v),ha='center',va='center',color='white' if v>plot.to_numpy().max()/2 else 'black',fontsize=9)
+            ax.set_title(f'{int(g.correct.sum())}/{len(g)} correct ({100*g.correct.mean():.1f}%)',fontsize=10)
+            save(fig,out,'command_confusion_matrix'+suffix); print(cohort,'Trial agreement:',g.correct.mean(),'N:',len(g))
+        notes.append('Directional cohorts grouped by directory nesting only; check firmware versions and interrupted sessions within each cohort. Active is not necessarily a single version.')
     if efficiency:
         d=pd.DataFrame(efficiency); fig,ax=plt.subplots(figsize=(6,3)); d.groupby('condition')[['mean_ms','p95_ms','max_ms']].mean().plot.bar(ax=ax); ax.set_ylabel('Embedded processing (ms)'); save(fig,out,'embedded_processing_time')
     if traj:

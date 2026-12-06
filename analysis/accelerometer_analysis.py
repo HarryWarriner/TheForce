@@ -94,11 +94,13 @@ def main():
         match=[r for r in intervals if r[0]==v and r[3]==c];
         if match: chosen.append(match[0])
     if chosen:
-        fig,axs=plt.subplots(len(chosen),1,figsize=(6.5,2.1*len(chosen)),squeeze=False)
+        fig,axs=plt.subplots(len(chosen),1,figsize=(3.45,1.55*len(chosen)),squeeze=False)
         for ax,(_,session,label,c,q) in zip(axs[:,0],chosen):
-            t=q.elapsed_s-q.elapsed_s.iloc[0]; ax.axhspan(LOW,HIGH,alpha=.12,color='grey',label='Acceptance band'); ax.axhline(LOW,ls='--',lw=.8,color='grey'); ax.axhline(HIGH,ls='--',lw=.8,color='grey'); ax.plot(t,q.hand,lw=.8,label='Hand IMU'); ax.set(ylabel='Magnitude (g)',title=f'{c} — {v}'); ax.legend(loc='upper right',fontsize=8); ax.grid(alpha=.12)
+            t=q.elapsed_s-q.elapsed_s.iloc[0]; ax.axhspan(LOW,HIGH,alpha=.12,color='grey',label='_nolegend_'); ax.axhline(LOW,ls='--',lw=.8,color='grey'); ax.axhline(HIGH,ls='--',lw=.8,color='grey'); ax.plot(t,q.hand,lw=.9,color='#23649a'); ax.set(ylabel='Magnitude (g)',title=c); ax.grid(alpha=.12)
             notes.append(f'Excerpt {c}: {session}, {label}, {q.elapsed_s.iloc[0]:.3f}–{q.elapsed_s.iloc[-1]:.3f} s')
-        axs[-1,0].set_xlabel('Host elapsed time within interval (s)'); save(fig,a.out,'accelerometer_magnitude')
+        lo=min(LOW,min(q.hand.min() for _,_,_,_,q in chosen)); hi=max(HIGH,max(q.hand.max() for _,_,_,_,q in chosen)); pad=.05*(hi-lo);
+        for ax in axs[:,0]: ax.set_ylim(lo-pad,hi+pad)
+        axs[-1,0].set_xlabel('Interval time (s)'); save(fig,a.out,'accelerometer_magnitude')
     notes += ['Strict gates: 0.85 < norm < 1.15 g. Hand correction needs hand gate; each relative finger correction needs both hand and finger gates. Rates inferred from recorded rounded samples, not instrumentation of actual correction calls.','Run phase only. All-run rows overlap labelled rows; do not sum them. Stationary/dynamic are explicit activity labels, not inferred from open/closed state. Entire labelled interval included; samples are correlated. Embedded telemetry may be decimated; rates apply to recorded samples only.','Magnitude gating does not prove gravity-only acceleration. Python and embedded results kept separate; no raw recordings modified.']
     (a.out/'accelerometer_notes.txt').write_text('\n'.join(notes)+'\n',encoding='utf-8'); print(ga.to_string(index=False)); print('Saved:',a.out)
 if __name__=='__main__': main()

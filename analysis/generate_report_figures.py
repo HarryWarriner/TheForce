@@ -109,22 +109,22 @@ def alignment(ss,out):
 def orientation(s,out,start,end,name):
     p=s.proc; p=p[(p.elapsed_s>=start)&(p.elapsed_s<=end)]
     if p.empty: return
-    fig,axs=plt.subplots(2,1,figsize=(7.1,3.7),sharex=True)
+    fig,axs=plt.subplots(2,1,figsize=(3.45,3.0),sharex=True)
     for ax,cols,names in [(axs[0],['index_relative_deg','middle_relative_deg'],['Index','Middle']),(axs[1],['roll_deg','pitch_deg'],['Roll','Pitch'])]:
-        for col,n,c in zip(cols,names,[BLUE,ORANGE]): ax.plot(p.elapsed_s-start,p[col],label=n,color=c,lw=.9)
-        ax.legend(loc='upper right',ncol=2); ax.grid(axis='y',alpha=.15)
-        for i,l in enumerate(s.labels):
+        for col,n,c in zip(cols,names,[BLUE,ORANGE]): ax.plot(p.elapsed_s-start,p[col],label=n,color=c,lw=1)
+        ax.legend(loc='lower left',bbox_to_anchor=(0,1.01),ncol=2,frameon=False,borderaxespad=0,fontsize=9)
+        ax.grid(axis='y',alpha=.15)
+        for l in s.labels:
             a=max(start,l['start']); b=min(end,l['end'])
-            if b<=a: continue
-            ax.axvspan(a-start,b-start,color=BLUE,alpha=.06 if i%2==0 else .12)
-            if ax==axs[0]: ax.text((a+b)/2-start,1.025,l['label'],ha='center',va='bottom',fontsize=8,transform=ax.get_xaxis_transform(),rotation=25 if b-a<8 else 0)
+            if b<=a or l['hand'] not in core.STATES: continue
+            if l['hand']=='HAND_CLOSED': ax.axvspan(a-start,b-start,color=ORANGE,alpha=.14)
     for k,ls in [('OPEN_THRESHOLD','--'),('CLOSED_THRESHOLD',':')]:
-        v=s.cfg.get(k,35 if k.startswith('OPEN') else 75); axs[0].axhline(v,color='grey',ls=ls,lw=.8); axs[0].text(.01,v,f'{v:g}°',transform=axs[0].get_yaxis_transform(),va='bottom',fontsize=8)
-    axs[0].set(ylabel='Relative angle (°)',ylim=(0,180)); axs[1].set(ylabel='Hand angle (°)',xlabel='Host elapsed time within excerpt (s)',xlim=(0,end-start)); save(fig,out,name)
+        v=s.cfg.get(k,35 if k.startswith('OPEN') else 75); axs[0].axhline(v,color='grey',ls=ls,lw=.8)
+    axs[0].set(ylabel='Finger angle (°)',ylim=(0,180)); axs[1].set(ylabel='Hand angle (°)',xlabel='Excerpt time (s)',xlim=(0,end-start)); save(fig,out,name)
+    print('Excerpt:',s.id,start,end,'(orange shading = labelled closed hand)')
 
 
 def excerpts(ss,out,args):
-    # Explicit selection is preferred; otherwise first open-tilt interval is used.
     if args.session is not None:
         if not 1<=args.session<=len(ss): raise ValueError('--session must be a listed session number')
         s=ss[args.session-1]
@@ -132,12 +132,16 @@ def excerpts(ss,out,args):
         start=args.start if args.start is not None else float(s.proc.elapsed_s.min()); end=args.end if args.end is not None else start+60
         if end<=start: raise ValueError('--end must exceed --start')
         orientation(s,out,start,end,'relative_orientation'); return
+    # Prefer the first complete controlled open/closed sequence, not a long daily log.
     for s in ss:
-        if s.proc.empty: continue
-        for l in s.labels:
-            if 'open' in l['label'].lower() and 'tilt' in l['label'].lower():
-                start=max(float(s.proc.elapsed_s.min()),l['start']-10); end=min(float(s.proc.elapsed_s.max()),l['end']+10)
-                orientation(s,out,start,end,'relative_orientation'); print('Excerpt:',s.id,start,end); return
+        if s.kind not in ('04_relative_orientation', 'relative_orientation') or s.proc.empty:
+            continue    
+        labs=sorted([l for l in s.labels if l['hand'] in core.STATES],key=lambda l:l['start'])
+        for i in range(len(labs)-7):
+            group=labs[i:i+8]
+            if group[0]['hand']=='HAND_OPEN' and group[-1]['hand']=='HAND_OPEN' and any(l['hand']=='HAND_CLOSED' for l in group):
+                orientation(s,out,group[0]['start'],group[-1]['end'],'relative_orientation'); return
+    print('No complete controlled relative-orientation sequence found; use --session --start --end.')
 
 
 def drift(ss,out):
