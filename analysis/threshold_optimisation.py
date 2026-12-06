@@ -132,8 +132,8 @@ def main():
     if len(ss)<2: parser.error('Need at least two labelled recording sessions')
     if args.validation:
         val=[s for s in ss if any(x in s['id'] for x in args.validation)]
-    elif any(s['kind']=='06_threshold_validation' for s in ss) and any(s['kind']=='11_daily_recording' for s in ss):
-        val=[s for s in ss if s['kind']=='11_daily_recording']
+    elif any(s['kind']=='06_threshold_validation' for s in ss) and any(s['kind']=='daily_recordings' for s in ss):
+        val=[s for s in ss if s['kind']=='daily_recordings']
     else:
         val=ss[-1:]
     dev=[s for s in ss if s['id'] not in {v['id'] for v in val}]

@@ -303,7 +303,10 @@ def efficiency_analysis(ss,o):
 TASKS={f.__name__:f for f in [dataset_summary,sampling_analysis,sensor_noise,calibration_analysis,alignment_analysis,orientation_analysis,threshold_analysis,command_accuracy,fusion_comparison,communication_analysis,failsafe_analysis,trajectory_analysis,efficiency_analysis]}
 
 def run(task=None):
-    p=argparse.ArgumentParser(description='TheForce offline analysis'); p.add_argument('--data',type=Path,default=ROOT/'data/raw'); p.add_argument('--out',type=Path,default=ROOT/'data/processed'); p.add_argument('--figures',type=Path,default=ROOT/'figures/report'); args=p.parse_args()
+    p=argparse.ArgumentParser(description='TheForce offline analysis'); p.add_argument('--data',type=Path,default=ROOT/'data/raw'); p.add_argument('--out',type=Path,default=ROOT/'data/processed'); p.add_argument('--figures',type=Path,default=ROOT/'figures/report')
+    p.add_argument('--task', choices=['all', *TASKS], default=task or 'all', help='Analysis to run (default: all)')
+    args=p.parse_args()
+    task = None if args.task == 'all' else args.task
     root=args.data.resolve(); paths=sessions(root)
     if not paths: p.error(f'No session CSV files found in {root}')
     ss=[Session(x,root) for x in paths]; o=Output(args.out,args.figures); failures=[]
