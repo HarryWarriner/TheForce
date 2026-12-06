@@ -41,7 +41,7 @@ If later data are present, use a separate input snapshot (`--data`) containing o
 ## Embedded analysis
 
 ```powershell
-python -m testing_standalone.analyse --root data/standalone --out figures/standalone
+python -m analysis.embedded_analysis --root data/standalone --out figures/standalone
 python -m analysis.plot_communication
 ```
 
