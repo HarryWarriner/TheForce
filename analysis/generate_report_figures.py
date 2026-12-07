@@ -108,7 +108,7 @@ def alignment(ss,out):
 
 def orientation(s,out,start,end,name):
     p=s.proc; p=p[(p.elapsed_s>=start)&(p.elapsed_s<=end)]
-    if p.empty: return
+    if p.empty: return False
     fig,axs=plt.subplots(2,1,figsize=(3.45,3.0),sharex=True)
     for ax,cols,names in [(axs[0],['index_relative_deg','middle_relative_deg'],['Index','Middle']),(axs[1],['roll_deg','pitch_deg'],['Roll','Pitch'])]:
         for col,n,c in zip(cols,names,[BLUE,ORANGE]): ax.plot(p.elapsed_s-start,p[col],label=n,color=c,lw=1)
@@ -122,6 +122,8 @@ def orientation(s,out,start,end,name):
         v=s.cfg.get(k,35 if k.startswith('OPEN') else 75); axs[0].axhline(v,color='grey',ls=ls,lw=.8)
     axs[0].set(ylabel='Finger angle (°)',ylim=(0,180)); axs[1].set(ylabel='Hand angle (°)',xlabel='Excerpt time (s)',xlim=(0,end-start)); save(fig,out,name)
     print('Excerpt:',s.id,start,end,'(orange shading = labelled closed hand)')
+    (out/'relative_orientation_excerpt.txt').write_text(f'Session: {s.id}\nStart: {start:.3f} s\nEnd: {end:.3f} s\nShading: labelled closed-hand intervals.\n',encoding='utf-8')
+    return True
 
 
 def excerpts(ss,out,args):
@@ -132,16 +134,20 @@ def excerpts(ss,out,args):
         start=args.start if args.start is not None else float(s.proc.elapsed_s.min()); end=args.end if args.end is not None else start+60
         if end<=start: raise ValueError('--end must exceed --start')
         orientation(s,out,start,end,'relative_orientation'); return
-    # Prefer the first complete controlled open/closed sequence, not a long daily log.
+    # Accept both the original and reorganised Test 04 directory names.
+    expected=['HAND_OPEN']*5+['HAND_CLOSED']*2+['HAND_OPEN']
     for s in ss:
-        if s.kind not in ('04_relative_orientation', 'relative_orientation') or s.proc.empty:
-            continue    
-        labs=sorted([l for l in s.labels if l['hand'] in core.STATES],key=lambda l:l['start'])
+        if s.kind.lower() not in ('04_relative_orientation','relative_orientation') or s.proc.empty: continue
+        labs=sorted([l for l in s.labels if l['hand'] in core.STATES and l['end']>l['start']],key=lambda l:l['start'])
         for i in range(len(labs)-7):
             group=labs[i:i+8]
-            if group[0]['hand']=='HAND_OPEN' and group[-1]['hand']=='HAND_OPEN' and any(l['hand']=='HAND_CLOSED' for l in group):
-                orientation(s,out,group[0]['start'],group[-1]['end'],'relative_orientation'); return
-    print('No complete controlled relative-orientation sequence found; use --session --start --end.')
+            if [l['hand'] for l in group]!=expected: continue
+            if not all(not core.cut(s.proc,l).empty for l in group): continue
+            if orientation(s,out,group[0]['start'],group[-1]['end'],'relative_orientation'): return
+    # Do not silently substitute a daily recording or invent a sequence.
+    msg='No complete eight-interval Test 04 sequence found; inspect test_steps.csv or use --session --start --end.'
+    print(msg)
+    (out/'relative_orientation_excerpt.txt').write_text(msg+'\n',encoding='utf-8')
 
 
 def drift(ss,out):

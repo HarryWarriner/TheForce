@@ -1,0 +1,9 @@
+version,condition,estimator,samples,accepted,rejected,acceptance_pct
+Embedded,Stationary,thumb,2250,2250,0,100.0
+Embedded,Stationary,index,2250,2250,0,100.0
+Embedded,Stationary,middle,2250,2250,0,100.0
+Embedded,Stationary,hand,2250,2250,0,100.0
+Embedded,Dynamic,thumb,2248,1380,868,61.387900355871885
+Embedded,Dynamic,index,2248,1220,1028,54.270462633451956
+Embedded,Dynamic,middle,2248,1067,1181,47.4644128113879
+Embedded,Dynamic,hand,2248,1694,554,75.355871886121

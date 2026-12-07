@@ -1,0 +1,4 @@
+Session: relative_orientation\20261205T140746_961349Z
+Start: 31.313 s
+End: 117.624 s
+Shading: labelled closed-hand intervals.

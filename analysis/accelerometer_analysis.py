@@ -79,8 +79,26 @@ def main():
                 bysession.append(dict(version=v,condition=c,session=session,estimator=s,samples=len(h),acceptance_pct=100*h[s+'_correction'].mean()))
     st=pd.DataFrame(stats); ga=pd.DataFrame(gates)
     st.to_csv(a.out/'accelerometer_statistics.csv',index=False); ga.to_csv(a.out/'gravity_correction_metrics.csv',index=False); pd.DataFrame(bysession).to_csv(a.out/'gravity_correction_by_session.csv',index=False)
-    # Prefer embedded stationary/dynamic conditions if both exist, otherwise Python.
-    candidates=[v for v in ['Embedded','Python'] if all(((ga.version==v)&(ga.condition==c)).any() for c in ['Stationary','Dynamic'])]
+    # Keep pooled outputs for exploratory analysis, but isolate controlled Test 12.
+    controlled = [r for r in intervals if r[0]=='Embedded' and
+                  Path(r[1]).parts[0].lower() in ('12_efficiency','efficiency') and
+                  r[3] in ('Stationary','Dynamic')]
+    sessions = sorted({r[1] for r in controlled})
+    complete = [session for session in sessions if all(
+        any(r[1]==session and r[3]==c for r in controlled)
+        for c in ('Stationary','Dynamic'))]
+    controlled_stats=[]; controlled_gates=[]
+    for c in ('Stationary','Dynamic'):
+        pieces=[r[4] for r in controlled if r[3]==c]
+        if not pieces: continue
+        g=pd.concat(pieces,ignore_index=True)
+        for sensor in SENSORS:
+            x=g[sensor]; n=int(g[sensor+'_correction'].sum())
+            controlled_stats.append(dict(version='Embedded',condition=c,sensor=sensor,samples=len(x),mean_g=x.mean(),std_g=x.std(ddof=0),min_g=x.min(),max_g=x.max(),p95_g=x.quantile(.95),outside_pct=100*(~g[sensor+'_gate']).mean()))
+            controlled_gates.append(dict(version='Embedded',condition=c,estimator=sensor,samples=len(g),accepted=n,rejected=len(g)-n,acceptance_pct=100*n/len(g)))
+    pd.DataFrame(controlled_stats).to_csv(a.out/'accelerometer_statistics_test12.csv',index=False)
+    pd.DataFrame(controlled_gates).to_csv(a.out/'gravity_correction_metrics_test12.csv',index=False)
+    notes.append('Test 12 CSVs contain only explicitly labelled stationary/dynamic embedded efficiency intervals; pooled CSVs remain separate.')
     for v in data.version.unique():
         g=ga[ga.version==v]; cs=[c for c in ['Stationary','Dynamic','Whole-hand rotation','Directional trial','Pitch reference','All run samples'] if c in set(g.condition)]
         fig,ax=plt.subplots(figsize=(6.8,3.2)); x=np.arange(len(cs)); width=.19
@@ -88,19 +106,28 @@ def main():
             h=g[g.estimator==s].set_index('condition').reindex(cs); ax.bar(x+(i-1.5)*width,h.acceptance_pct,width,label=s.title())
         ax.set_xticks(x,[c.replace(' ','\n',1) for c in cs],fontsize=8); ax.set(ylabel='Gravity-gate acceptance (%)',ylim=(0,110)); ax.legend(ncol=4,loc='upper center',frameon=False); ax.grid(axis='y',alpha=.15); ax.set_axisbelow(True)
         save(fig,a.out,'gravity_correction_acceptance_'+v.lower())
-    v=candidates[0] if candidates else data.version.iloc[0]
+    # Both excerpts must originate from the same controlled experiment session.
     chosen=[]
-    for c in ['Stationary','Dynamic']:
-        match=[r for r in intervals if r[0]==v and r[3]==c];
-        if match: chosen.append(match[0])
-    if chosen:
-        fig,axs=plt.subplots(len(chosen),1,figsize=(3.45,1.55*len(chosen)),squeeze=False)
-        for ax,(_,session,label,c,q) in zip(axs[:,0],chosen):
-            t=q.elapsed_s-q.elapsed_s.iloc[0]; ax.axhspan(LOW,HIGH,alpha=.12,color='grey',label='_nolegend_'); ax.axhline(LOW,ls='--',lw=.8,color='grey'); ax.axhline(HIGH,ls='--',lw=.8,color='grey'); ax.plot(t,q.hand,lw=.9,color='#23649a'); ax.set(ylabel='Magnitude (g)',title=c); ax.grid(alpha=.12)
-            notes.append(f'Excerpt {c}: {session}, {label}, {q.elapsed_s.iloc[0]:.3f}–{q.elapsed_s.iloc[-1]:.3f} s')
-        lo=min(LOW,min(q.hand.min() for _,_,_,_,q in chosen)); hi=max(HIGH,max(q.hand.max() for _,_,_,_,q in chosen)); pad=.05*(hi-lo);
-        for ax in axs[:,0]: ax.set_ylim(lo-pad,hi+pad)
-        axs[-1,0].set_xlabel('Interval time (s)'); save(fig,a.out,'accelerometer_magnitude')
+    if complete:
+        session=complete[0]
+        for c in ('Stationary','Dynamic'):
+            match=sorted((r for r in controlled if r[1]==session and r[3]==c),key=lambda r:r[4].elapsed_s.iloc[0])
+            chosen.append(match[0])
+        fig,axs=plt.subplots(2,1,figsize=(3.45,3.05),sharex=True,sharey=True)
+        for ax,(_,session,label,c,q) in zip(axs,chosen):
+            t=q.elapsed_s-q.elapsed_s.iloc[0]
+            ax.axhspan(LOW,HIGH,alpha=.12,color='grey')
+            ax.axhline(LOW,ls='--',lw=.8,color='grey'); ax.axhline(HIGH,ls='--',lw=.8,color='grey')
+            ax.plot(t,q.hand,lw=.8,color='#23649a'); ax.set_title(c,loc='left',fontsize=10)
+            ax.grid(axis='y',alpha=.15); ax.tick_params(labelsize=9)
+            notes.append(f'Test 12 excerpt {c}: {session}, {label}, {q.elapsed_s.iloc[0]:.3f}–{q.elapsed_s.iloc[-1]:.3f} s')
+        lo=min(LOW,min(q.hand.min() for _,_,_,_,q in chosen)); hi=max(HIGH,max(q.hand.max() for _,_,_,_,q in chosen)); pad=.05*(hi-lo)
+        axs[0].set_ylim(lo-pad,hi+pad); axs[-1].set_xlabel('Interval time (s)',fontsize=10)
+        fig.supylabel('Hand acceleration magnitude (g)',fontsize=10)
+        save(fig,a.out,'accelerometer_magnitude')
+    else:
+        msg='Figure 5 not generated: no embedded Test 12 session with both stationary and dynamic labelled run samples. No daily recording substituted.'
+        notes.append(msg); print(msg)
     notes += ['Strict gates: 0.85 < norm < 1.15 g. Hand correction needs hand gate; each relative finger correction needs both hand and finger gates. Rates inferred from recorded rounded samples, not instrumentation of actual correction calls.','Run phase only. All-run rows overlap labelled rows; do not sum them. Stationary/dynamic are explicit activity labels, not inferred from open/closed state. Entire labelled interval included; samples are correlated. Embedded telemetry may be decimated; rates apply to recorded samples only.','Magnitude gating does not prove gravity-only acceleration. Python and embedded results kept separate; no raw recordings modified.']
     (a.out/'accelerometer_notes.txt').write_text('\n'.join(notes)+'\n',encoding='utf-8'); print(ga.to_string(index=False)); print('Saved:',a.out)
 if __name__=='__main__': main()
