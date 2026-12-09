@@ -1,0 +1,44 @@
+elapsed_s,event,detail
+3.005024600075558,display_thresholds,"open=35, closed=80, activation=20, release=12, max_roll=150, max_pitch=75"
+4.134288500063121,session_ready,
+13.390563699882478,action_countdown,Stationary
+15.403361599892378,action_start,1: Stationary
+24.808488900074735,action_end,1: Stationary (space_pressed)
+28.637826699996367,action_countdown,Left
+30.780266999965534,action_start,2: Left
+41.41555849998258,action_end,2: Left (space_pressed)
+48.470082900021225,action_countdown,Right
+50.48290820000693,action_start,3: Right
+64.35966850002296,action_end,3: Right (space_pressed)
+66.7445578998886,action_countdown,Forward left
+68.89453030005097,action_start,4: Forward left
+79.60405259998515,action_end,4: Forward left (space_pressed)
+81.90000610006973,action_countdown,Forward right
+83.92984210001305,action_start,5: Forward right
+95.32289800001308,action_end,5: Forward right (space_pressed)
+141.7022514999844,action_countdown,Open hand tilt
+143.7459324998781,action_start,6: Open hand tilt
+152.9696523998864,action_end,6: Open hand tilt (space_pressed)
+156.43012470006943,action_countdown,Backward right
+158.4889300998766,action_start,7: Backward right
+169.2945568000432,action_end,7: Backward right (space_pressed)
+172.45998520008288,action_countdown,Backward left
+174.48459280002862,action_start,8: Backward left
+185.12962829996832,action_end,8: Backward left (space_pressed)
+188.78426530002616,action_countdown,Forward right
+190.8057947999332,action_start,9: Forward right
+203.52456429996528,action_end,9: Forward right (space_pressed)
+223.5230105998926,action_countdown,Closed neutral
+225.5353150998708,action_start,10: Closed neutral
+253.20360510004684,action_end,10: Closed neutral (space_pressed)
+255.469304200029,action_countdown,Stationary
+256.9099043000024,action_cancelled,Stationary (space_pressed)
+259.28054039995186,action_countdown,Stationary
+261.40793420001864,action_start,11: Stationary
+280.2415312998928,action_end,11: Stationary (space_pressed)
+283.5792497000657,action_countdown,Forward
+285.69574959995225,action_start,12: Forward
+297.8751012000721,action_end,12: Forward (space_pressed)
+300.452407799894,action_countdown,Forward left
+302.6008266999852,action_start,13: Forward left
+304.1382714000065,action_end,13: Forward left (session_limit)

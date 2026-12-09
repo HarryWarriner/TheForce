@@ -1,0 +1,14 @@
+elapsed_s,message
+0.051181199960410595,"# STATUS: STATIC RETRY | 0/150 samples | Static rejected; stay still, press button to retry | Fault: NONE | Calibration restarted"
+0.5512624999973923,"# STATUS: STATIC RETRY | 0/150 samples | Static rejected; stay still, press button to retry | Fault: NONE | Calibration restarted"
+1.0511623998172581,"# STATUS: STATIC RETRY | 0/150 samples | Static rejected; stay still, press button to retry | Fault: NONE | Calibration restarted"
+1.5512341000139713,"# STATUS: STATIC RETRY | 0/150 samples | Static rejected; stay still, press button to retry | Fault: NONE | Calibration restarted"
+1.9876650997903198,# STATUS: STATIC CALIBRATION | 0/150 samples | Keep open hand still | Fault: NONE | Calibration restarted
+2.4877657999750227,# STATUS: STATIC CALIBRATION | 25/150 samples | Keep open hand still | Fault: NONE | Calibration restarted
+2.98784889979288,# STATUS: STATIC CALIBRATION | 50/150 samples | Keep open hand still | Fault: NONE | Calibration restarted
+3.0138763999566436,# STATUS: STATIC CALIBRATION | 51/150 samples | Keep open hand still | Fault: NONE | Raw telemetry ON
+4.998303500004113,# STATUS: WAITING FOR DYNAMIC | 0/500 samples | Keep fingers straight; press button then rotate around multiple axes for 10 s | Fault: NONE | Raw telemetry ON
+9.314252499956638,# STATUS: DYNAMIC CALIBRATION | 1/500 samples | Rotate rigid open hand around multiple axes | Fault: NONE | Raw telemetry ON
+11.507973399944603,# STATUS: SENSOR FAULT | 0/150 samples | Keep open hand still | Fault: IMU 2 (MIDDLE): BYTES_RECEIVED_EXPECTED_14 (0) | Press button to recover
+34.02320719999261,# STATUS: STATIC CALIBRATION | 1/150 samples | Keep open hand still | Fault: NONE | Calibration restarted
+34.23027949989773,# STATUS: SENSOR FAULT | 0/150 samples | Keep open hand still | Fault: IMU 2 (MIDDLE): BYTES_RECEIVED_EXPECTED_14 (0) | Press button to recover

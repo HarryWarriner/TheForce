@@ -1,0 +1,2 @@
+elapsed_s,event,detail
+3.0055245999246836,display_thresholds,"open=35, closed=80, activation=20, release=12, max_roll=150, max_pitch=75"

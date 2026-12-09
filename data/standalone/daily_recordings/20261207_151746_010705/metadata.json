@@ -1,0 +1,16 @@
+{
+  "start_utc": "2026-12-07T15:17:46.010688+00:00",
+  "duration_s": 50.52151079988107,
+  "valid_packets": 270,
+  "invalid_records": 0,
+  "source": "embedded telemetry",
+  "port": "COM10",
+  "receiver_port": null,
+  "config": {
+    "DT": 0.02,
+    "OPEN_THRESHOLD": 35,
+    "CLOSED_THRESHOLD": 80,
+    "gyro_range_dps": 1000
+  },
+  "reader_error": "GetOverlappedResult failed (PermissionError(13, 'Access is denied.', None, 5))"
+}

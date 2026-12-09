@@ -1,0 +1,12 @@
+elapsed_s,event,detail
+3.007191199809313,display_thresholds,"open=35, closed=80, activation=20, release=12, max_roll=150, max_pitch=75"
+3.73494919994846,session_ready,
+33.943831499898806,action_countdown,Stationary
+36.00642909994349,action_start,1: Stationary
+45.245226699858904,action_end,1: Stationary (space_pressed)
+48.2295998998452,action_countdown,Open hand
+50.31911399983801,action_start,2: Open hand
+63.061062099877745,action_end,2: Open hand (space_pressed)
+65.45249249995686,action_countdown,Right
+67.61174689978361,action_start,3: Right
+72.67576089990325,action_end,3: Right (space_pressed)

@@ -1,0 +1,33 @@
+elapsed_s,event,detail
+3.0054093000944704,display_thresholds,"open=35, closed=80, activation=20, release=12, max_roll=150, max_pitch=75"
+4.095837200060487,session_ready,
+53.62526120012626,action_countdown,Stationary
+55.729268700117245,action_start,1: Stationary
+71.09551760018803,action_end,1: Stationary (space_pressed)
+74.76776950014755,action_countdown,Right
+76.77802920015529,action_start,2: Right
+88.5926815001294,action_end,2: Right (space_pressed)
+105.9286966000218,action_countdown,Open hand tilt
+108.02148910006508,action_start,3: Open hand tilt
+116.60924010002054,action_end,3: Open hand tilt (space_pressed)
+119.3630606001243,action_countdown,Backward
+121.38953280006535,action_start,4: Backward
+139.03255260013975,action_end,4: Backward (space_pressed)
+143.3785529001616,action_countdown,Left
+145.3997728000395,action_start,5: Left
+157.69839969999157,action_end,5: Left (space_pressed)
+162.53585440013558,action_countdown,Forward right
+164.60691580013372,action_start,6: Forward right
+175.1039780001156,action_end,6: Forward right (space_pressed)
+196.61113740014844,action_countdown,Left
+198.6747399000451,action_start,7: Left
+205.30317720002495,action_end,7: Left (space_pressed)
+207.5404552000109,action_countdown,Stationary
+209.57571310014464,action_start,8: Stationary
+217.98466860014014,action_end,8: Stationary (space_pressed)
+230.66298989998177,action_countdown,Stationary
+232.70311270002276,action_start,9: Stationary
+243.2332876001019,action_end,9: Stationary (space_pressed)
+279.1096747000702,action_countdown,Wrist rotation
+281.14084230014123,action_start,10: Wrist rotation
+286.99463680014014,action_end,10: Wrist rotation (recalibration)

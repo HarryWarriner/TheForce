@@ -1,0 +1,3 @@
+elapsed_s,event,detail
+3.0051757998298854,display_thresholds,"open=35, closed=80, activation=20, release=12, max_roll=150, max_pitch=75"
+4.25438699987717,session_ready,

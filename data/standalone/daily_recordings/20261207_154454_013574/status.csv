@@ -1,0 +1,100 @@
+elapsed_s,message
+0.39391530002467334,# STATUS: READY - DISARMED | Hand: UNKNOWN (current UNKNOWN) | Cmd: x STOP | Index: 30.4 deg | Middle: 36.5 deg | Roll: -1.1 | Pitch: -6.8 | Radio: INITIALISED | Open hand and tap to arm
+0.7533385001588613,# STATUS: READY - DISARMED | Hand: OPEN (current OPEN) | Cmd: x STOP | Index: 29.1 deg | Middle: 33.0 deg | Roll: -4.7 | Pitch: 8.3 | Radio: INITIALISED | Open hand and tap to arm
+1.2535791001282632,# STATUS: READY - DISARMED | Hand: OPEN (current OPEN) | Cmd: x STOP | Index: 29.9 deg | Middle: 33.2 deg | Roll: -10.5 | Pitch: 13.5 | Radio: INITIALISED | Open hand and tap to arm
+1.453975300071761,# STATUS: READY - DISARMED | Hand: UNKNOWN (current UNKNOWN) | Cmd: x STOP | Index: 32.6 deg | Middle: 37.6 deg | Roll: -11.1 | Pitch: 16.7 | Radio: INITIALISED | Open hand and tap to arm
+1.9538472001440823,# STATUS: READY - DISARMED | Hand: UNKNOWN (current UNKNOWN) | Cmd: x STOP | Index: 36.7 deg | Middle: 40.4 deg | Roll: -9.7 | Pitch: 16.8 | Radio: INITIALISED | Open hand and tap to arm
+2.453886999981478,# STATUS: READY - DISARMED | Hand: UNKNOWN (current UNKNOWN) | Cmd: x STOP | Index: 37.3 deg | Middle: 40.0 deg | Roll: -8.5 | Pitch: 16.6 | Radio: INITIALISED | Open hand and tap to arm
+2.9539783999789506,# STATUS: READY - DISARMED | Hand: UNKNOWN (current UNKNOWN) | Cmd: x STOP | Index: 37.7 deg | Middle: 40.7 deg | Roll: -8.6 | Pitch: 16.1 | Radio: INITIALISED | Open hand and tap to arm
+3.021866000024602,# STATUS: READY - DISARMED | Hand: UNKNOWN (current UNKNOWN) | Cmd: x STOP | Index: 37.8 deg | Middle: 40.7 deg | Roll: -8.6 | Pitch: 16.0 | Radio: INITIALISED | Raw telemetry ON
+24.68032620009035,# STATUS: READY - DISARMED | Hand: OPEN (current OPEN) | Cmd: x STOP | Index: 20.9 deg | Middle: 30.5 deg | Roll: -8.1 | Pitch: 19.7 | Radio: INITIALISED | Raw telemetry ON
+31.974006399977952,# STATUS: READY - DISARMED | Hand: UNKNOWN (current UNKNOWN) | Cmd: x STOP | Index: 34.4 deg | Middle: 37.7 deg | Roll: -10.8 | Pitch: 7.9 | Radio: INITIALISED | Raw telemetry ON
+40.79309869999997,# STATUS: READY - DISARMED | Hand: OPEN (current OPEN) | Cmd: x STOP | Index: 26.7 deg | Middle: 34.6 deg | Roll: -11.6 | Pitch: -6.4 | Radio: INITIALISED | Raw telemetry ON
+44.41362670017406,# STATUS: READY - DISARMED | Hand: UNKNOWN (current UNKNOWN) | Cmd: x STOP | Index: 30.2 deg | Middle: 35.2 deg | Roll: -7.4 | Pitch: 5.6 | Radio: INITIALISED | Raw telemetry ON
+52.152789500076324,# STATUS: READY - DISARMED | Hand: OPEN (current OPEN) | Cmd: x STOP | Index: 15.2 deg | Middle: 34.1 deg | Roll: -2.3 | Pitch: 0.1 | Radio: INITIALISED | Raw telemetry ON
+53.59957980015315,# STATUS: READY - DISARMED | Hand: UNKNOWN (current UNKNOWN) | Cmd: x STOP | Index: 12.6 deg | Middle: 35.5 deg | Roll: 1.0 | Pitch: 5.1 | Radio: INITIALISED | Raw telemetry ON
+53.81333940010518,# STATUS: READY - DISARMED | Hand: OPEN (current OPEN) | Cmd: x STOP | Index: 14.2 deg | Middle: 34.6 deg | Roll: 0.1 | Pitch: 1.6 | Radio: INITIALISED | Raw telemetry ON
+54.41780719999224,# STATUS: READY - DISARMED | Hand: UNKNOWN (current UNKNOWN) | Cmd: x STOP | Index: 13.8 deg | Middle: 35.2 deg | Roll: -0.2 | Pitch: 1.8 | Radio: INITIALISED | Raw telemetry ON
+73.85776800010353,# STATUS: READY - DISARMED | Hand: UNKNOWN (current UNKNOWN) | Cmd: x STOP | Index: 15.0 deg | Middle: 47.1 deg | Roll: -3.0 | Pitch: 4.1 | Radio: INITIALISED | Open hand before arming
+83.63426479999907,# STATUS: STATIC CALIBRATION | 1/150 samples | Keep open hand still | Fault: NONE | Calibration restarted
+86.62473549996503,# STATUS: WAITING FOR DYNAMIC | 0/500 samples | Keep fingers straight; press button then rotate around multiple axes for 10 s | Fault: NONE | Calibration restarted
+89.53054299997166,# STATUS: DYNAMIC CALIBRATION | 0/500 samples | Rotate rigid open hand around multiple axes | Fault: NONE | Calibration restarted
+99.58464740007184,# STATUS: WAITING FOR ZERO | 0/150 samples | Return to open hand; press button then stay still 3 s | Fault: NONE | Calibration restarted
+101.27298320014961,# STATUS: ZERO CALIBRATION | 1/150 samples | Keep open hand still | Fault: NONE | Calibration restarted
+104.25777420005761,"# STATUS: WAITING FOR ZERO | 0/150 samples | Static rejected; stay still, press button to retry | Fault: NONE | Calibration restarted"
+106.12029390013777,# STATUS: ZERO CALIBRATION | 0/150 samples | Keep open hand still | Fault: NONE | Calibration restarted
+109.11375709995627,"# STATUS: WAITING FOR ZERO | 0/150 samples | Static rejected; stay still, press button to retry | Fault: NONE | Calibration restarted"
+111.83347479999065,# STATUS: ZERO CALIBRATION | 0/150 samples | Keep open hand still | Fault: NONE | Calibration restarted
+114.84200419997796,# STATUS: READY - DISARMED | Hand: UNKNOWN (current UNKNOWN) | Cmd: x STOP | Index: 0.0 deg | Middle: 0.0 deg | Roll: 0.0 | Pitch: 0.0 | Radio: INITIALISED | Open hand and tap to arm
+114.93798030004837,# STATUS: READY - DISARMED | Hand: OPEN (current OPEN) | Cmd: x STOP | Index: 0.3 deg | Middle: 0.9 deg | Roll: -0.0 | Pitch: -0.0 | Radio: INITIALISED | Open hand and tap to arm
+117.13984040007927,# STATUS: ARMED - STOPPED | Hand: OPEN (current OPEN) | Cmd: x STOP | Index: 2.3 deg | Middle: 6.3 deg | Roll: -0.0 | Pitch: 0.1 | Radio: INITIALISED | Armed
+118.55650770012289,# STATUS: ARMED - STOPPED | Hand: UNKNOWN (current UNKNOWN) | Cmd: x STOP | Index: 62.7 deg | Middle: 51.5 deg | Roll: 1.2 | Pitch: 4.8 | Radio: INITIALISED | Armed
+118.80277110007592,# STATUS: ARMED - MOVING COMMAND | Hand: CLOSED (current CLOSED) | Cmd: w FORWARD | Index: 95.0 deg | Middle: 92.3 deg | Roll: 17.1 | Pitch: -24.7 | Radio: INITIALISED | Armed
+118.9795248999726,# STATUS: ARMED - MOVING COMMAND | Hand: CLOSED (current CLOSED) | Cmd: q FORWARD LEFT | Index: 101.0 deg | Middle: 100.5 deg | Roll: 21.0 | Pitch: -41.6 | Radio: INITIALISED | Armed
+120.23819990013726,# STATUS: ARMED - MOVING COMMAND | Hand: CLOSED (current CLOSED) | Cmd: w FORWARD | Index: 100.0 deg | Middle: 104.5 deg | Roll: 11.7 | Pitch: -44.5 | Radio: INITIALISED | Armed
+120.3767286001239,# STATUS: ARMED - STOPPED | Hand: CLOSED (current UNKNOWN) | Cmd: x STOP | Index: 72.4 deg | Middle: 82.6 deg | Roll: 17.0 | Pitch: -23.1 | Radio: INITIALISED | Armed
+120.43187450012192,"# STATUS: SENSOR FAULT | 0/150 samples | Keep open hand still | Fault: IMU 2 GYRO_SATURATION raw=(-32768,-614,-4843) | Press button to recover"
+135.75859840004705,# STATUS: STATIC CALIBRATION | 1/150 samples | Keep open hand still | Fault: NONE | Calibration restarted
+138.7449189000763,"# STATUS: STATIC RETRY | 0/150 samples | Static rejected; stay still, press button to retry | Fault: NONE | Calibration restarted"
+145.0015472001396,# STATUS: STATIC CALIBRATION | 1/150 samples | Keep open hand still | Fault: NONE | Calibration restarted
+147.98132380004972,"# STATUS: STATIC RETRY | 0/150 samples | Static rejected; stay still, press button to retry | Fault: NONE | Calibration restarted"
+149.88901090016589,# STATUS: STATIC CALIBRATION | 0/150 samples | Keep open hand still | Fault: NONE | Calibration restarted
+152.88857960002497,# STATUS: WAITING FOR DYNAMIC | 0/500 samples | Keep fingers straight; press button then rotate around multiple axes for 10 s | Fault: NONE | Calibration restarted
+156.51640660013072,# STATUS: DYNAMIC CALIBRATION | 0/500 samples | Rotate rigid open hand around multiple axes | Fault: NONE | Calibration restarted
+166.57012910000049,# STATUS: WAITING FOR ZERO | 0/150 samples | Return to open hand; press button then stay still 3 s | Fault: NONE | Calibration restarted
+170.81906530004926,# STATUS: ZERO CALIBRATION | 0/150 samples | Keep open hand still | Fault: NONE | Calibration restarted
+173.82810660009272,# STATUS: READY - DISARMED | Hand: UNKNOWN (current UNKNOWN) | Cmd: x STOP | Index: 0.0 deg | Middle: 0.0 deg | Roll: 0.0 | Pitch: 0.0 | Radio: INITIALISED | Open hand and tap to arm
+173.92349339998327,# STATUS: READY - DISARMED | Hand: OPEN (current OPEN) | Cmd: x STOP | Index: 0.1 deg | Middle: 0.1 deg | Roll: -0.0 | Pitch: 0.0 | Radio: INITIALISED | Open hand and tap to arm
+175.5646128000226,# STATUS: ARMED - STOPPED | Hand: OPEN (current OPEN) | Cmd: x STOP | Index: 0.6 deg | Middle: 1.0 deg | Roll: -0.1 | Pitch: 0.1 | Radio: INITIALISED | Armed
+176.46156370011158,# STATUS: ARMED - STOPPED | Hand: UNKNOWN (current UNKNOWN) | Cmd: x STOP | Index: 52.9 deg | Middle: 56.1 deg | Roll: 2.5 | Pitch: 5.9 | Radio: INITIALISED | Armed
+176.7471239999868,# STATUS: ARMED - MOVING COMMAND | Hand: CLOSED (current CLOSED) | Cmd: w FORWARD | Index: 86.4 deg | Middle: 99.0 deg | Roll: 14.4 | Pitch: -32.7 | Radio: INITIALISED | Armed
+177.00609549996443,# STATUS: ARMED - MOVING COMMAND | Hand: CLOSED (current CLOSED) | Cmd: q FORWARD LEFT | Index: 92.8 deg | Middle: 104.3 deg | Roll: 20.4 | Pitch: -49.6 | Radio: INITIALISED | Armed
+178.40843620011583,# STATUS: ARMED - STOPPED | Hand: CLOSED (current UNKNOWN) | Cmd: x STOP | Index: 77.0 deg | Middle: 88.2 deg | Roll: 13.7 | Pitch: -31.3 | Radio: INITIALISED | Armed
+178.49318150011823,# STATUS: ARMED - STOPPED | Hand: UNKNOWN (current UNKNOWN) | Cmd: x STOP | Index: 63.3 deg | Middle: 73.3 deg | Roll: 8.0 | Pitch: -9.6 | Radio: INITIALISED | Armed
+178.70152050000615,# STATUS: ARMED - STOPPED | Hand: OPEN (current OPEN) | Cmd: x STOP | Index: 22.5 deg | Middle: 22.6 deg | Roll: 1.9 | Pitch: 4.9 | Radio: INITIALISED | Armed
+182.2676664001774,# STATUS: READY - DISARMED | Hand: OPEN (current OPEN) | Cmd: x STOP | Index: 7.1 deg | Middle: 8.4 deg | Roll: -0.1 | Pitch: 1.2 | Radio: INITIALISED | Button disarmed
+216.2328423000872,# STATUS: ARMED - STOPPED | Hand: OPEN (current OPEN) | Cmd: x STOP | Index: 7.8 deg | Middle: 5.6 deg | Roll: 1.5 | Pitch: 0.5 | Radio: INITIALISED | Armed
+220.5670535999816,# STATUS: ARMED - STOPPED | Hand: UNKNOWN (current UNKNOWN) | Cmd: x STOP | Index: 50.7 deg | Middle: 55.4 deg | Roll: 8.7 | Pitch: 4.1 | Radio: INITIALISED | Armed
+220.84734670002945,# STATUS: ARMED - STOPPED | Hand: CLOSED (current CLOSED) | Cmd: x STOP | Index: 91.8 deg | Middle: 96.4 deg | Roll: 7.9 | Pitch: -5.9 | Radio: INITIALISED | Armed
+221.06392480013892,# STATUS: ARMED - MOVING COMMAND | Hand: CLOSED (current CLOSED) | Cmd: w FORWARD | Index: 103.7 deg | Middle: 107.7 deg | Roll: 5.3 | Pitch: -20.6 | Radio: INITIALISED | Armed
+222.5247550001368,# STATUS: ARMED - MOVING COMMAND | Hand: CLOSED (current CLOSED) | Cmd: e FORWARD RIGHT | Index: 107.9 deg | Middle: 111.0 deg | Roll: -21.7 | Pitch: -43.7 | Radio: INITIALISED | Armed
+224.2526877000928,# STATUS: ARMED - MOVING COMMAND | Hand: CLOSED (current CLOSED) | Cmd: w FORWARD | Index: 110.1 deg | Middle: 111.9 deg | Roll: -11.0 | Pitch: -15.5 | Radio: INITIALISED | Armed
+224.40838690008968,# STATUS: ARMED - STOPPED | Hand: CLOSED (current CLOSED) | Cmd: x STOP | Index: 111.3 deg | Middle: 114.1 deg | Roll: 11.3 | Pitch: -11.8 | Radio: INITIALISED | Armed
+224.5038805999793,# STATUS: ARMED - MOVING COMMAND | Hand: CLOSED (current CLOSED) | Cmd: a LEFT | Index: 111.5 deg | Middle: 114.5 deg | Roll: 20.3 | Pitch: -9.6 | Radio: INITIALISED | Armed
+225.3247321001254,# STATUS: ARMED - MOVING COMMAND | Hand: CLOSED (current CLOSED) | Cmd: z BACKWARD LEFT | Index: 108.1 deg | Middle: 113.9 deg | Roll: 23.3 | Pitch: 21.5 | Radio: INITIALISED | Armed
+225.5842703001108,# STATUS: ARMED - MOVING COMMAND | Hand: CLOSED (current CLOSED) | Cmd: s BACKWARD | Index: 100.7 deg | Middle: 109.2 deg | Roll: 11.5 | Pitch: 36.5 | Radio: INITIALISED | Armed
+228.98796209995635,# STATUS: ARMED - STOPPED | Hand: CLOSED (current CLOSED) | Cmd: x STOP | Index: 100.2 deg | Middle: 108.2 deg | Roll: -16.3 | Pitch: 11.9 | Radio: INITIALISED | Armed
+229.06845630006865,# STATUS: ARMED - MOVING COMMAND | Hand: CLOSED (current CLOSED) | Cmd: d RIGHT | Index: 100.5 deg | Middle: 107.6 deg | Roll: -21.2 | Pitch: 5.4 | Radio: INITIALISED | Armed
+230.51236760010943,# STATUS: ARMED - MOVING COMMAND | Hand: CLOSED (current CLOSED) | Cmd: e FORWARD RIGHT | Index: 103.9 deg | Middle: 110.3 deg | Roll: -26.6 | Pitch: -20.8 | Radio: INITIALISED | Armed
+230.71376179996878,# STATUS: ARMED - MOVING COMMAND | Hand: CLOSED (current CLOSED) | Cmd: w FORWARD | Index: 104.9 deg | Middle: 112.1 deg | Roll: -9.5 | Pitch: -36.3 | Radio: INITIALISED | Armed
+232.32477229996584,# STATUS: ARMED - MOVING COMMAND | Hand: CLOSED (current CLOSED) | Cmd: q FORWARD LEFT | Index: 108.0 deg | Middle: 114.0 deg | Roll: 20.7 | Pitch: -31.6 | Radio: INITIALISED | Armed
+232.6245131001342,# STATUS: ARMED - MOVING COMMAND | Hand: CLOSED (current CLOSED) | Cmd: a LEFT | Index: 105.5 deg | Middle: 111.9 deg | Roll: 36.1 | Pitch: -10.9 | Radio: INITIALISED | Armed
+235.00334190018475,# STATUS: ARMED - STOPPED | Hand: CLOSED (current CLOSED) | Cmd: x STOP | Index: 102.0 deg | Middle: 110.0 deg | Roll: 11.9 | Pitch: -5.6 | Radio: INITIALISED | Armed
+235.21302999998443,# STATUS: ARMED - MOVING COMMAND | Hand: CLOSED (current CLOSED) | Cmd: d RIGHT | Index: 100.6 deg | Middle: 106.1 deg | Roll: -20.4 | Pitch: -13.8 | Radio: INITIALISED | Armed
+236.94492350006476,# STATUS: ARMED - MOVING COMMAND | Hand: CLOSED (current CLOSED) | Cmd: e FORWARD RIGHT | Index: 105.6 deg | Middle: 109.2 deg | Roll: -29.8 | Pitch: -21.5 | Radio: INITIALISED | Armed
+237.12444340018556,# STATUS: ARMED - MOVING COMMAND | Hand: CLOSED (current CLOSED) | Cmd: w FORWARD | Index: 107.5 deg | Middle: 111.7 deg | Roll: -10.3 | Pitch: -36.4 | Radio: INITIALISED | Armed
+238.66329289996065,# STATUS: ARMED - STOPPED | Hand: CLOSED (current CLOSED) | Cmd: x STOP | Index: 101.7 deg | Middle: 107.5 deg | Roll: 8.0 | Pitch: -11.2 | Radio: INITIALISED | Armed
+238.8449764000252,# STATUS: ARMED - MOVING COMMAND | Hand: CLOSED (current CLOSED) | Cmd: s BACKWARD | Index: 102.2 deg | Middle: 109.2 deg | Roll: 6.8 | Pitch: 21.4 | Radio: INITIALISED | Armed
+241.70522660017014,# STATUS: ARMED - MOVING COMMAND | Hand: CLOSED (current CLOSED) | Cmd: c BACKWARD RIGHT | Index: 103.0 deg | Middle: 110.0 deg | Roll: -20.5 | Pitch: 28.9 | Radio: INITIALISED | Armed
+242.20440899999812,# STATUS: ARMED - MOVING COMMAND | Hand: CLOSED (current CLOSED) | Cmd: s BACKWARD | Index: 106.1 deg | Middle: 110.9 deg | Roll: -10.7 | Pitch: 15.4 | Radio: INITIALISED | Armed
+242.2477411001455,# STATUS: ARMED - STOPPED | Hand: CLOSED (current CLOSED) | Cmd: x STOP | Index: 105.6 deg | Middle: 110.4 deg | Roll: -6.7 | Pitch: 8.1 | Radio: INITIALISED | Armed
+242.40834660013206,# STATUS: ARMED - MOVING COMMAND | Hand: CLOSED (current CLOSED) | Cmd: w FORWARD | Index: 105.8 deg | Middle: 112.8 deg | Roll: 9.8 | Pitch: -21.4 | Radio: INITIALISED | Armed
+244.6566508000251,# STATUS: ARMED - MOVING COMMAND | Hand: CLOSED (current CLOSED) | Cmd: q FORWARD LEFT | Index: 107.0 deg | Middle: 113.7 deg | Roll: 20.3 | Pitch: -41.0 | Radio: INITIALISED | Armed
+245.77804530016147,# STATUS: ARMED - MOVING COMMAND | Hand: CLOSED (current CLOSED) | Cmd: a LEFT | Index: 106.9 deg | Middle: 115.0 deg | Roll: 42.7 | Pitch: -11.6 | Radio: INITIALISED | Armed
+246.13358190003783,# STATUS: ARMED - MOVING COMMAND | Hand: CLOSED (current CLOSED) | Cmd: z BACKWARD LEFT | Index: 107.4 deg | Middle: 115.1 deg | Roll: 13.8 | Pitch: 20.7 | Radio: INITIALISED | Armed
+246.14678369998,# STATUS: ARMED - MOVING COMMAND | Hand: CLOSED (current CLOSED) | Cmd: s BACKWARD | Index: 107.0 deg | Middle: 114.3 deg | Roll: 11.9 | Pitch: 21.8 | Radio: INITIALISED | Armed
+248.1649210001342,# STATUS: ARMED - MOVING COMMAND | Hand: CLOSED (current CLOSED) | Cmd: c BACKWARD RIGHT | Index: 103.9 deg | Middle: 106.5 deg | Roll: -20.2 | Pitch: 13.0 | Radio: INITIALISED | Armed
+248.18750200001523,# STATUS: ARMED - MOVING COMMAND | Hand: CLOSED (current CLOSED) | Cmd: d RIGHT | Index: 103.9 deg | Middle: 106.3 deg | Roll: -22.4 | Pitch: 10.5 | Radio: INITIALISED | Armed
+250.31355189997703,# STATUS: ARMED - MOVING COMMAND | Hand: CLOSED (current CLOSED) | Cmd: e FORWARD RIGHT | Index: 105.6 deg | Middle: 104.6 deg | Roll: -43.9 | Pitch: -21.2 | Radio: INITIALISED | Armed
+250.51350490003824,# STATUS: ARMED - MOVING COMMAND | Hand: CLOSED (current CLOSED) | Cmd: w FORWARD | Index: 107.3 deg | Middle: 110.9 deg | Roll: -10.4 | Pitch: -47.2 | Radio: INITIALISED | Armed
+252.74793300009333,# STATUS: ARMED - STOPPED | Hand: CLOSED (current CLOSED) | Cmd: x STOP | Index: 94.9 deg | Middle: 95.7 deg | Roll: 10.0 | Pitch: -8.9 | Radio: INITIALISED | Armed
+253.00372020015493,# STATUS: ARMED - MOVING COMMAND | Hand: CLOSED (current CLOSED) | Cmd: a LEFT | Index: 98.4 deg | Middle: 101.6 deg | Roll: 20.9 | Pitch: 15.6 | Radio: INITIALISED | Armed
+255.09472920000553,# STATUS: ARMED - MOVING COMMAND | Hand: CLOSED (current CLOSED) | Cmd: z BACKWARD LEFT | Index: 103.7 deg | Middle: 107.8 deg | Roll: 24.6 | Pitch: 21.9 | Radio: INITIALISED | Armed
+255.33323290012777,# STATUS: ARMED - MOVING COMMAND | Hand: CLOSED (current CLOSED) | Cmd: s BACKWARD | Index: 102.3 deg | Middle: 104.4 deg | Roll: 11.4 | Pitch: 45.2 | Radio: INITIALISED | Armed
+257.14345510001294,# STATUS: ARMED - STOPPED | Hand: CLOSED (current UNKNOWN) | Cmd: x STOP | Index: 83.1 deg | Middle: 78.3 deg | Roll: -4.8 | Pitch: 49.6 | Radio: INITIALISED | Armed
+257.3076698000077,# STATUS: ARMED - STOPPED | Hand: OPEN (current OPEN) | Cmd: x STOP | Index: 3.7 deg | Middle: 10.7 deg | Roll: 1.1 | Pitch: 37.0 | Radio: INITIALISED | Armed
+264.18805510015227,# STATUS: ARMED - STOPPED | Hand: UNKNOWN (current UNKNOWN) | Cmd: x STOP | Index: 77.0 deg | Middle: 61.3 deg | Roll: 5.9 | Pitch: -1.2 | Radio: INITIALISED | Armed
+264.324280800065,# STATUS: ARMED - MOVING COMMAND | Hand: CLOSED (current CLOSED) | Cmd: w FORWARD | Index: 104.7 deg | Middle: 100.7 deg | Roll: 8.2 | Pitch: -25.2 | Radio: INITIALISED | Armed
+264.9736045000609,# STATUS: ARMED - MOVING COMMAND | Hand: CLOSED (current CLOSED) | Cmd: q FORWARD LEFT | Index: 116.4 deg | Middle: 116.9 deg | Roll: 20.2 | Pitch: -53.7 | Radio: INITIALISED | Armed
+265.73271570005454,# STATUS: ARMED - STOPPED | Hand: CLOSED (current UNKNOWN) | Cmd: x STOP | Index: 74.6 deg | Middle: 79.4 deg | Roll: 13.7 | Pitch: -17.7 | Radio: INITIALISED | Armed
+265.7404642000329,"# STATUS: SENSOR FAULT | 0/150 samples | Keep open hand still | Fault: IMU 1 GYRO_SATURATION raw=(-32768,-96,-3455) | Press button to recover"

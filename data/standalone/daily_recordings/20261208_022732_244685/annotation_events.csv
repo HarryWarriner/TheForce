@@ -1,0 +1,86 @@
+elapsed_s,event,detail
+3.0052354000508785,display_thresholds,"open=35, closed=80, activation=20, release=12, max_roll=150, max_pitch=75"
+4.270850799977779,session_ready,
+26.36542319995351,action_countdown,Stationary
+28.41306469985284,action_start,1: Stationary
+37.67355089983903,action_end,1: Stationary (space_pressed)
+46.824834999861196,action_countdown,Open hand
+48.92956159985624,action_start,2: Open hand
+60.09406009991653,action_end,2: Open hand (action_changed)
+60.09412909997627,action_countdown,Open hand
+62.10553599987179,action_start,3: Open hand
+64.7865716998931,action_end,3: Open hand (space_pressed)
+68.5008837999776,action_countdown,Closed neutral
+70.5937336999923,action_start,4: Closed neutral
+82.20026219985448,action_end,4: Closed neutral (space_pressed)
+90.08447590004653,action_countdown,Partial hand
+92.1198485000059,action_start,5: Partial hand
+101.45336799998768,action_end,5: Partial hand (space_pressed)
+103.1590459998697,action_countdown,Forward
+105.2519640000537,action_start,6: Forward
+115.86503469990566,action_end,6: Forward (space_pressed)
+118.49512779992074,action_countdown,Backward
+120.57718149991706,action_start,7: Backward
+131.37704269983806,action_end,7: Backward (space_pressed)
+132.84373069996946,action_countdown,Left
+134.97127530002035,action_start,8: Left
+145.8680286000017,action_end,8: Left (space_pressed)
+147.706111199921,action_countdown,Right
+149.8449540999718,action_start,9: Right
+162.43804070004262,action_end,9: Right (space_pressed)
+164.39836160000414,action_countdown,Forward left
+166.49652659986168,action_start,10: Forward left
+177.37748000002466,action_end,10: Forward left (space_pressed)
+179.42562979995273,action_countdown,Forward right
+181.49508669995703,action_start,11: Forward right
+191.8568174999673,action_end,11: Forward right (space_pressed)
+194.00296889990568,action_countdown,Backward left
+196.01635619997978,action_start,12: Backward left
+207.74658260005526,action_end,12: Backward left (space_pressed)
+209.2798802999314,action_countdown,Backward right
+211.356358199846,action_start,13: Backward right
+222.85167149989866,action_end,13: Backward right (space_pressed)
+226.16302659991197,action_countdown,Open hand tilt
+228.26960800006054,action_start,14: Open hand tilt
+239.632879300043,action_end,14: Open hand tilt (space_pressed)
+242.6435032999143,action_countdown,Stationary
+244.7620975000318,action_start,15: Stationary
+250.7265399999451,action_end,15: Stationary (space_pressed)
+253.0158189998474,action_countdown,Open hand
+255.18173099984415,action_start,16: Open hand
+268.29508259985596,action_end,16: Open hand (space_pressed)
+270.45701660006307,action_countdown,Closed neutral
+272.6099316999316,action_start,17: Closed neutral
+283.5995409998577,action_end,17: Closed neutral (space_pressed)
+285.3932983998675,action_countdown,Partial hand
+287.39569879998453,action_start,18: Partial hand
+296.8119971000124,action_end,18: Partial hand (space_pressed)
+299.3240171999205,action_countdown,Forward
+301.3841919999104,action_start,19: Forward
+311.8669044000562,action_end,19: Forward (space_pressed)
+313.67703869985417,action_countdown,Backward
+315.7502539998386,action_start,20: Backward
+326.4242404999677,action_end,20: Backward (space_pressed)
+327.91409390000626,action_countdown,Left
+329.92016569990665,action_start,21: Left
+340.77597890002653,action_end,21: Left (space_pressed)
+342.4486187999137,action_countdown,Right
+344.54390439996496,action_start,22: Right
+355.29456910002045,action_end,22: Right (space_pressed)
+356.81404859991744,action_countdown,Forward left
+358.95561950001866,action_start,23: Forward left
+367.9655810999684,action_end,23: Forward left (space_pressed)
+369.9807349999901,action_countdown,Forward right
+372.0996472998522,action_start,24: Forward right
+383.1442450999748,action_end,24: Forward right (space_pressed)
+385.0763345998712,action_countdown,Backward left
+387.2199764000252,action_start,25: Backward left
+398.2155724999029,action_end,25: Backward left (space_pressed)
+399.70754439989105,action_countdown,Backward right
+401.8387808999978,action_start,26: Backward right
+412.45545229990967,action_end,26: Backward right (space_pressed)
+413.95689060003497,action_countdown,Open hand tilt
+414.92137909983285,action_cancelled,Open hand tilt (space_pressed)
+416.60754180001095,action_countdown,Open hand tilt
+418.72673780005425,action_start,27: Open hand tilt
+429.5772786999587,action_end,27: Open hand tilt (space_pressed)

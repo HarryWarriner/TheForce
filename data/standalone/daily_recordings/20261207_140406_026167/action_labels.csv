@@ -1,0 +1,3 @@
+label_id,start_s,end_s,duration_s,action,expected_hand,intended_command,end_reason
+1,11.336447500158101,17.314816399943084,5.978368899784982,Open hand,HAND_OPEN,x,space_pressed
+2,27.53152720001526,35.602180500049144,8.070653300033882,Forward,HAND_CLOSED,w,space_pressed
