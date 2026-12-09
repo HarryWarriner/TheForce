@@ -13,7 +13,7 @@ Goes through three stages of calibration:
 - Zero calibration - establishes the initial hand orientation.
 
 ## Sensor Fusion
-Combines accelerometer and gyroscope measurements to compensate for their individual weaknesses.
+Combines accelerometer and gyroscope measurements to compensate for their individual weaknesses (Sensor Fusion).
 
     Gyroscope + Bias Compensation
                     +
