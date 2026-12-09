@@ -16,7 +16,7 @@ const int SERVO_BAUD = 1000000;
 
 const uint8_t MOTOR_IDS[3] = {1, 2, 3};
 
-const int MOTOR_SPEED = 1500;
+const int MOTOR_SPEED = 3000;
 const int MOTOR_ACCELERATION = 30;
 
 // Change individual signs if a motor
@@ -25,16 +25,14 @@ const int MOTOR_ACCELERATION = 30;
 const int MOTOR_SIGN[3] = {
     1,
     1,
-    1
-};
+    1};
 
 // Rolling directions of the omni wheels.
 
 const float WHEEL_ANGLES[3] = {
     90.0f,
     210.0f,
-    330.0f
-};
+    330.0f};
 
 const uint32_t TIMEOUT_MS = 300;
 
@@ -72,19 +70,19 @@ bool validCommand(char command)
 {
     switch (command)
     {
-        case 'w':
-        case 's':
-        case 'a':
-        case 'd':
-        case 'q':
-        case 'e':
-        case 'z':
-        case 'c':
-        case 'x':
-            return true;
+    case 'w':
+    case 's':
+    case 'a':
+    case 'd':
+    case 'q':
+    case 'e':
+    case 'z':
+    case 'c':
+    case 'x':
+        return true;
 
-        default:
-            return false;
+    default:
+        return false;
     }
 }
 
@@ -105,8 +103,7 @@ void onReceive(
     memcpy(
         &incoming,
         data,
-        sizeof(incoming)
-    );
+        sizeof(incoming));
 
     char command = incoming.command;
 
@@ -134,16 +131,14 @@ void setMotorSpeed(int motor, int speed)
     speed = constrain(
         speed,
         -MOTOR_SPEED,
-        MOTOR_SPEED
-    );
+        MOTOR_SPEED);
 
     speed *= MOTOR_SIGN[motor];
 
     servo.WriteSpe(
         MOTOR_IDS[motor],
         speed,
-        MOTOR_ACCELERATION
-    );
+        MOTOR_ACCELERATION);
 }
 
 void stopMotors()
@@ -167,8 +162,7 @@ void drive(float vx, float vy)
     // vy: positive = forward
 
     float magnitude = sqrt(
-        vx * vx + vy * vy
-    );
+        vx * vx + vy * vy);
 
     // Prevent diagonal commands from
     // requesting a greater linear speed.
@@ -187,15 +181,13 @@ void drive(float vx, float vy)
             WHEEL_ANGLES[i] * DEG_TO_RAD;
 
         wheelSpeeds[i] =
-            vx * cos(angle)
-            + vy * sin(angle);
+            vx * cos(angle) + vy * sin(angle);
     }
 
     for (int i = 0; i < 3; i++)
     {
         int speed = roundf(
-            wheelSpeeds[i] * MOTOR_SPEED
-        );
+            wheelSpeeds[i] * MOTOR_SPEED);
 
         setMotorSpeed(i, speed);
     }
@@ -215,51 +207,51 @@ void executeCommand(char command)
 
     switch (command)
     {
-        case 'w':
-            drive(0, 1);
-            Serial.println("FORWARD");
-            break;
+    case 'w':
+        drive(0, 1);
+        Serial.println("FORWARD");
+        break;
 
-        case 's':
-            drive(0, -1);
-            Serial.println("BACKWARD");
-            break;
+    case 's':
+        drive(0, -1);
+        Serial.println("BACKWARD");
+        break;
 
-        case 'a':
-            drive(-1, 0);
-            Serial.println("LEFT");
-            break;
+    case 'a':
+        drive(-1, 0);
+        Serial.println("LEFT");
+        break;
 
-        case 'd':
-            drive(1, 0);
-            Serial.println("RIGHT");
-            break;
+    case 'd':
+        drive(1, 0);
+        Serial.println("RIGHT");
+        break;
 
-        case 'q':
-            drive(-1, 1);
-            Serial.println("FORWARD LEFT");
-            break;
+    case 'q':
+        drive(-1, 1);
+        Serial.println("FORWARD LEFT");
+        break;
 
-        case 'e':
-            drive(1, 1);
-            Serial.println("FORWARD RIGHT");
-            break;
+    case 'e':
+        drive(1, 1);
+        Serial.println("FORWARD RIGHT");
+        break;
 
-        case 'z':
-            drive(-1, -1);
-            Serial.println("BACKWARD LEFT");
-            break;
+    case 'z':
+        drive(-1, -1);
+        Serial.println("BACKWARD LEFT");
+        break;
 
-        case 'c':
-            drive(1, -1);
-            Serial.println("BACKWARD RIGHT");
-            break;
+    case 'c':
+        drive(1, -1);
+        Serial.println("BACKWARD RIGHT");
+        break;
 
-        case 'x':
-        default:
-            stopMotors();
-            Serial.println("STOP");
-            break;
+    case 'x':
+    default:
+        stopMotors();
+        Serial.println("STOP");
+        break;
     }
 }
 
@@ -273,8 +265,7 @@ bool initialiseMotors()
         SERVO_BAUD,
         SERIAL_8N1,
         RX_PIN,
-        TX_PIN
-    );
+        TX_PIN);
 
     servo.pSerial = &Serial2;
 
@@ -362,8 +353,7 @@ void setup()
     if (!motorsReady)
     {
         Serial.println(
-            "Motor initialisation failed"
-        );
+            "Motor initialisation failed");
 
         stopMotors();
         return;
@@ -372,8 +362,7 @@ void setup()
     if (!initialiseESPNow())
     {
         Serial.println(
-            "ESP-NOW initialisation failed"
-        );
+            "ESP-NOW initialisation failed");
 
         motorsReady = false;
         stopMotors();

@@ -39,8 +39,7 @@ const uint8_t SENSOR_CHANNELS[4] = {
 
 uint8_t robotAddress[] = {
     0xFF, 0xFF, 0xFF,
-    0xFF, 0xFF, 0xFF
-};
+    0xFF, 0xFF, 0xFF};
 
 // ==========================================
 // DATA STRUCTURES
@@ -136,9 +135,7 @@ int16_t readInt16()
     uint8_t lowByte = Wire.read();
 
     return static_cast<int16_t>(
-        (static_cast<uint16_t>(highByte) << 8)
-        | lowByte
-    );
+        (static_cast<uint16_t>(highByte) << 8) | lowByte);
 }
 
 // ==========================================
@@ -159,8 +156,7 @@ bool readIMU(uint8_t channel, IMUData &data)
     uint8_t received =
         Wire.requestFrom(
             static_cast<uint8_t>(MPU_ADDRESS),
-            static_cast<uint8_t>(14)
-        );
+            static_cast<uint8_t>(14));
 
     if (received != 14)
     {
@@ -263,8 +259,7 @@ bool initialiseESPNow()
     memcpy(
         peerInfo.peer_addr,
         robotAddress,
-        6
-    );
+        6);
 
     peerInfo.channel = 1;
     peerInfo.encrypt = false;
@@ -284,8 +279,7 @@ void sendCommand(char command)
     esp_now_send(
         robotAddress,
         reinterpret_cast<uint8_t *>(&message),
-        sizeof(message)
-    );
+        sizeof(message));
 
     lastCommandSent = millis();
 }
@@ -294,19 +288,19 @@ bool validCommand(char command)
 {
     switch (command)
     {
-        case 'w':
-        case 's':
-        case 'a':
-        case 'd':
-        case 'q':
-        case 'e':
-        case 'z':
-        case 'c':
-        case 'x':
-            return true;
+    case 'w':
+    case 's':
+    case 'a':
+    case 'd':
+    case 'q':
+    case 'e':
+    case 'z':
+    case 'c':
+    case 'x':
+        return true;
 
-        default:
-            return false;
+    default:
+        return false;
     }
 }
 
