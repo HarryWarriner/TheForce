@@ -224,3 +224,6 @@ Archive/
 /tools/old/
 *.zip
 old_figures
+
+data/standalone/daily_recordings/hidden
+figures/dataset
