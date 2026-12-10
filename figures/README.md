@@ -1,11 +1,11 @@
-# Figures and numerical results
+# Figures
 
-| Directory | Purpose |
-|---|---|
-| `report/` | Development sensing and control figures; associated metrics and threshold search |
-| `accelerometer/` | Acceleration magnitude and gravity correction eligibility |
-| `standalone/` | Embedded command, radio, fail-safe and efficiency results |
-| `dataset/` | Consolidated temporal coverage and session totals |
+This is where the outputted analysis goes
 
-PDF is preferred for LaTeX; PNG supports previews. CSV files and notes alongside figures provide numerical context. Older report versions and ZIP exports can be archived outside the repository once unique evidence is preserved.
+<b>/report_results</b> contains the final figures and results generated for the report.
 
+To reproduce these results:
+```
+python -m analysis.reproduce_report --out figures/reproduced
+```
+No physical hardware is required for offline analysis. Existing reproduction folders are preserved by creating a new numbered output directory.

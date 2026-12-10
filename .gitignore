@@ -225,5 +225,6 @@ Archive/
 *.zip
 old_figures
 
-data/standalone/daily_recordings/hidden
-figures/dataset
+# Independently reproduced results
+/figures/reproduced/
+/figures/reproduced_*/
