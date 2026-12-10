@@ -7,18 +7,18 @@
 *Control through movement. No joystick. No computer required during operation.*
 
 **Imperial College London · Dyson School of Design Engineering**  
-Sensing and Internet of Things · 2026–27
+Sensing and Internet of Things · 2026
 
 ![ESP32](https://img.shields.io/badge/ESP32-Embedded%20Control-333333?style=flat-square)
 ![ESP-NOW](https://img.shields.io/badge/ESP--NOW-Wireless-23649a?style=flat-square)
 ![IMU](https://img.shields.io/badge/MPU6050-4%20IMUs-c56b24?style=flat-square)
 ![Python](https://img.shields.io/badge/Python-Experimental%20Analysis-3776AB?style=flat-square)
 
-<!-- HERO PHOTO: uncomment after adding your image.
-<img src="docs/media/hero.jpg" alt="TheForce glove and omnidirectional robot" width="100%">
--->
+<img src="tools/readMeAssets/Physical%20Proto.jpg"
+     alt="The Force wearable glove and omnidirectional robot"
+     width="100%">
 
-**[Overview](#overview) · [Demonstration](#demonstration) · [System architecture](#system-architecture) · [Experiments](#experimental-evaluation) · [Reproduce results](#reproducing-the-results)**
+**[Overview](#overview) · [Demonstration](#demonstration) · [Hardware](#hardware) · [System architecture](#system-architecture) · [Experiments](#experimental-evaluation) · [Reproduce results](#reproducing-the-results)**
 
 </div>
 
@@ -46,30 +46,58 @@ The final system operates independently of a computer, with sensing, signal proc
 [![Watch the project demonstration](docs/media/video_thumbnail.jpg)](VIDEO_URL)
 -->
 
-*Project demonstration video — to be added.*
+*Video to be added*
 
 ## Hardware
 
-| Wearable controller | Omnidirectional robot |
-| :---: | :---: |
-| <!-- <img src="docs/media/glove.jpg" alt="Wearable glove" width="420"> --> | <!-- <img src="docs/media/robot.jpg" alt="Omnidirectional robot" width="420"> --> |
-| ESP32-S3, four MPU6050 IMUs and TCA9548A I²C multiplexer | ESP32, three omni wheels and serial bus servo motors |
-| Measures finger and wrist orientation | Receives commands and controls wheel speeds |
+<table>
+  <tr>
+    <th width="50%">Wearable controller</th>
+    <th width="50%">Omnidirectional robot</th>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="tools/readMeAssets/Hand%20Labeled.png"
+           alt="Annotated wearable glove"
+           width="100%">
+    </td>
+    <td align="center">
+      <img src="tools/readMeAssets/Robot%20labeled.png"
+           alt="Annotated omnidirectional robot"
+           width="100%">
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      ESP32-S3, four MPU6050 IMUs and TCA9548A I²C multiplexer
+    </td>
+    <td align="center">
+      ESP32, three omni wheels and serial bus servo motors
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      Measures finger and wrist orientation
+    </td>
+    <td align="center">
+      Receives commands and controls wheel speeds
+    </td>
+  </tr>
+</table>
 
 ## System architecture
 
-```mermaid
-flowchart LR
-    A[Four IMUs] --> B[I2C multiplexer]
-    B --> C[Glove ESP32-S3]
-    C --> D[Signal processing and orientation]
-    D --> E[Threshold-based control]
-    E -->|ESP-NOW| F[Robot ESP32]
-    F --> G[Wheel speed mapping]
-    G --> H[Three omni wheels]
-```
+<div align="center">
+  <img src="tools/readMeAssets/System%20Architecture.png"
+       alt="System architecture showing sensing, signal processing,
+       wireless communication and robot actuation"
+       width="85%">
+</div>
 
-The glove processes acceleration and angular velocity measurements, estimates orientation and uses threshold-based control to determine the intended movement. The robot converts the received command into individual wheel speeds.
+The glove processes acceleration and angular velocity measurements,
+estimates orientation and uses threshold-based control to determine
+the intended movement. The robot converts the received command
+into individual wheel speeds.
 
 ## Control interface
 
