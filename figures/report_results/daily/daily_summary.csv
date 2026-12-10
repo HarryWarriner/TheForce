@@ -1,0 +1,3 @@
+source,state_type,samples,correct,false_closed,nonclosed,agreement_pct,false_closed_pct
+Embedded,candidate_derived,39491,37835,0,10366,95.80663948747817,0.0
+Python,confirmed,15541,13435,101,6877,86.44874847178431,1.4686636614802966

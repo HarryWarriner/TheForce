@@ -1,7 +1,0 @@
-session,action,expected_hand,samples,candidate_agreement,false_closed_samples
-daily_recordings\20261206_160049_487003,Stationary,,381,0.0,0
-daily_recordings\20261206_160049_487003,Closed neutral,HAND_CLOSED,501,0.9021956087824351,0
-daily_recordings\20261206_160049_487003,Closed neutral,HAND_CLOSED,456,0.9649122807017544,0
-daily_recordings\20261206_160049_487003,Open hand tilt,HAND_OPEN,335,0.0,0
-daily_recordings\20261206_160049_487003,Forward,HAND_CLOSED,149,0.8657718120805369,0
-daily_recordings\20261206_160049_487003,Forward left,HAND_CLOSED,292,0.9383561643835616,0

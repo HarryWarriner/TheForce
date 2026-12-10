@@ -1,0 +1,2 @@
+Skipped 20261207_151746_010705: missing telemetry or labels
+Label windows are half-open; overlapping samples counted once. Unlabelled/countdown samples excluded. Stationary labels without intended commands excluded. All recorded commands retained, including unarmed stops. Dominant command uses unique mode per interval; ties incorrect. Samples are temporally correlated. Command agreement is not physical trajectory accuracy.

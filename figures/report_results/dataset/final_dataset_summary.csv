@@ -1,0 +1,4 @@
+source,duration_s,valid_packets,inertial_values,run_samples,invalid_records,invalid_csv_rows,action_labels,completed_test_steps,sessions,collection_days,unknown_invalid_sessions
+Embedded,4773.890101899626,115513.0,2772312.0,111074.0,3297.0,0.0,115.0,41.0,21,6,0
+Python,3291.6511206,162471.0,3899304.0,130907.0,67.0,0.0,29.0,130.0,15,3,0
+Total,8065.541222499625,277984.0,6671616.0,241981.0,3364.0,0.0,144.0,171.0,36,7,0

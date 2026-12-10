@@ -1,0 +1,42 @@
+elapsed_s,event,detail
+3.004872899968177,display_thresholds,"open=35, closed=80, activation=20, release=12, max_roll=150, max_pitch=75"
+3.7142701998818666,session_ready,
+10.507407899945974,action_countdown,Stationary
+12.529424499953166,action_start,1: Stationary
+43.25259259995073,action_end,1: Stationary (space_pressed)
+45.427876399829984,action_countdown,Open hand
+47.555345699889585,action_start,2: Open hand
+80.61975119984709,action_end,2: Open hand (space_pressed)
+83.6282761998009,action_countdown,Closed neutral
+85.66375269996934,action_start,3: Closed neutral
+115.84820079989731,action_end,3: Closed neutral (space_pressed)
+119.87789309979416,action_countdown,Partial hand
+121.95156889990903,action_start,4: Partial hand
+160.91518969996832,action_end,4: Partial hand (space_pressed)
+165.97228889982216,action_countdown,Forward
+167.99176369979978,action_start,5: Forward
+209.7755261999555,action_end,5: Forward (space_pressed)
+213.00183680001646,action_countdown,Backward
+215.1569595998153,action_start,6: Backward
+255.28672420000657,action_end,6: Backward (space_pressed)
+257.90855749999173,action_countdown,Left
+260.0683246999979,action_start,7: Left
+284.675898199901,action_end,7: Left (space_pressed)
+287.1739137999248,action_countdown,Right
+289.3070492998231,action_start,8: Right
+315.75686129997484,action_end,8: Right (space_pressed)
+348.91558699985035,action_countdown,Forward left
+350.95623759995215,action_start,9: Forward left
+379.4798097999301,action_end,9: Forward left (space_pressed)
+380.7914385998156,action_countdown,Forward right
+382.81255959998816,action_start,10: Forward right
+401.92593989986926,action_end,10: Forward right (space_pressed)
+404.38592529995367,action_countdown,Backward left
+406.5045219999738,action_start,11: Backward left
+430.669470799854,action_end,11: Backward left (space_pressed)
+433.33033199980855,action_countdown,Backward right
+435.3745660998393,action_start,12: Backward right
+459.74419509992003,action_end,12: Backward right (space_pressed)
+461.49621000001207,action_countdown,Open hand tilt
+463.5551810998004,action_start,13: Open hand tilt
+479.32144759991206,action_end,13: Open hand tilt (space_pressed)

@@ -1,0 +1,6 @@
+metric,samples,correct,agreement_pct
+hand_configuration,39491,37835,95.80663948747817
+all_commands,39491,35399,89.63814540021777
+movement_only,24550,21753,88.60692464358452
+stop_only,14941,13646,91.33257479419048
+dominant_command_per_interval,98,88,89.79591836734694

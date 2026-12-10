@@ -1,0 +1,321 @@
+version,condition,session,estimator,samples,acceptance_pct
+Embedded,All run samples,communication\20261205_210710_569190,thumb,6518,77.30899048787971
+Embedded,All run samples,control_accuracy\20261206_013500_466662,thumb,1037,94.79267116682739
+Embedded,All run samples,control_accuracy\20261206_013627_550875,thumb,7359,94.06169316483218
+Embedded,All run samples,daily_recordings\20261206_155716_523100,thumb,847,95.27744982290437
+Embedded,All run samples,daily_recordings\20261206_160049_487003,thumb,5050,96.85148514851485
+Embedded,All run samples,daily_recordings\20261206_224524_291958,thumb,7079,88.88261053821161
+Embedded,All run samples,daily_recordings\20261207_140406_026167,thumb,988,86.33603238866397
+Embedded,All run samples,daily_recordings\20261207_140831_277311,thumb,6600,95.42424242424242
+Embedded,All run samples,daily_recordings\20261207_152329_114935,thumb,5789,84.5396441527034
+Embedded,All run samples,daily_recordings\20261207_152754_393267,thumb,2847,83.5265191429575
+Embedded,All run samples,daily_recordings\20261207_154454_013574,thumb,4424,95.07233273056059
+Embedded,All run samples,daily_recordings\20261207_212337_184986,thumb,4871,87.2716074727982
+Embedded,All run samples,daily_recordings\20261208_022732_244685,thumb,10703,90.25506867233486
+Embedded,All run samples,daily_recordings\20261208_201316_527600,thumb,11986,94.79392624728851
+Embedded,All run samples,daily_recordings\20261209_232337_906969,thumb,13460,95.69093610698366
+Embedded,All run samples,daily_recordings\20261210_000358_851180,thumb,11315,91.86036235086169
+Embedded,All run samples,efficiency\20261205_214028_431596,thumb,6638,84.13678818921362
+Embedded,All run samples,failsafe\20261205_213329_310642,thumb,395,98.9873417721519
+Embedded,All run samples,failsafe\20261205_213352_016527,thumb,1843,88.93109061313076
+Embedded,All run samples,failsafe\20261205_213605_738692,thumb,1325,95.69811320754718
+Embedded,All run samples,communication\20261205_210710_569190,index,6518,69.2850567658791
+Embedded,All run samples,control_accuracy\20261206_013500_466662,index,1037,89.48891031822566
+Embedded,All run samples,control_accuracy\20261206_013627_550875,index,7359,86.62861801875255
+Embedded,All run samples,daily_recordings\20261206_155716_523100,index,847,93.74262101534829
+Embedded,All run samples,daily_recordings\20261206_160049_487003,index,5050,93.54455445544555
+Embedded,All run samples,daily_recordings\20261206_224524_291958,index,7079,85.3227857041955
+Embedded,All run samples,daily_recordings\20261207_140406_026167,index,988,86.23481781376519
+Embedded,All run samples,daily_recordings\20261207_140831_277311,index,6600,94.06060606060606
+Embedded,All run samples,daily_recordings\20261207_152329_114935,index,5789,81.74123337363966
+Embedded,All run samples,daily_recordings\20261207_152754_393267,index,2847,82.1917808219178
+Embedded,All run samples,daily_recordings\20261207_154454_013574,index,4424,92.87974683544303
+Embedded,All run samples,daily_recordings\20261207_212337_184986,index,4871,82.36501745021556
+Embedded,All run samples,daily_recordings\20261208_022732_244685,index,10703,88.52658133233673
+Embedded,All run samples,daily_recordings\20261208_201316_527600,index,11986,93.16702819956616
+Embedded,All run samples,daily_recordings\20261209_232337_906969,index,13460,94.70282317979198
+Embedded,All run samples,daily_recordings\20261210_000358_851180,index,11315,90.50817498895272
+Embedded,All run samples,efficiency\20261205_214028_431596,index,6638,81.16902681530581
+Embedded,All run samples,failsafe\20261205_213329_310642,index,395,97.9746835443038
+Embedded,All run samples,failsafe\20261205_213352_016527,index,1843,83.07107976125882
+Embedded,All run samples,failsafe\20261205_213605_738692,index,1325,90.71698113207547
+Embedded,All run samples,communication\20261205_210710_569190,middle,6518,60.171831850260816
+Embedded,All run samples,control_accuracy\20261206_013500_466662,middle,1037,86.21022179363548
+Embedded,All run samples,control_accuracy\20261206_013627_550875,middle,7359,78.93735561896997
+Embedded,All run samples,daily_recordings\20261206_155716_523100,middle,847,91.49940968122786
+Embedded,All run samples,daily_recordings\20261206_160049_487003,middle,5050,89.08910891089108
+Embedded,All run samples,daily_recordings\20261206_224524_291958,middle,7079,83.45811555304421
+Embedded,All run samples,daily_recordings\20261207_140406_026167,middle,988,80.16194331983806
+Embedded,All run samples,daily_recordings\20261207_140831_277311,middle,6600,88.6969696969697
+Embedded,All run samples,daily_recordings\20261207_152329_114935,middle,5789,77.76818103299361
+Embedded,All run samples,daily_recordings\20261207_152754_393267,middle,2847,81.17316473480857
+Embedded,All run samples,daily_recordings\20261207_154454_013574,middle,4424,89.624773960217
+Embedded,All run samples,daily_recordings\20261207_212337_184986,middle,4871,79.38821597207965
+Embedded,All run samples,daily_recordings\20261208_022732_244685,middle,10703,86.06932635709614
+Embedded,All run samples,daily_recordings\20261208_201316_527600,middle,11986,88.89537794093108
+Embedded,All run samples,daily_recordings\20261209_232337_906969,middle,13460,91.51560178306092
+Embedded,All run samples,daily_recordings\20261210_000358_851180,middle,11315,87.52098983650022
+Embedded,All run samples,efficiency\20261205_214028_431596,middle,6638,78.12594154865924
+Embedded,All run samples,failsafe\20261205_213329_310642,middle,395,94.9367088607595
+Embedded,All run samples,failsafe\20261205_213352_016527,middle,1843,79.97829625610417
+Embedded,All run samples,failsafe\20261205_213605_738692,middle,1325,87.9245283018868
+Embedded,All run samples,communication\20261205_210710_569190,hand,6518,85.39429272783062
+Embedded,All run samples,control_accuracy\20261206_013500_466662,hand,1037,97.97492767598843
+Embedded,All run samples,control_accuracy\20261206_013627_550875,hand,7359,98.15192281559995
+Embedded,All run samples,daily_recordings\20261206_155716_523100,hand,847,96.81227863046044
+Embedded,All run samples,daily_recordings\20261206_160049_487003,hand,5050,98.95049504950495
+Embedded,All run samples,daily_recordings\20261206_224524_291958,hand,7079,93.75618025144794
+Embedded,All run samples,daily_recordings\20261207_140406_026167,hand,988,94.83805668016194
+Embedded,All run samples,daily_recordings\20261207_140831_277311,hand,6600,97.60606060606061
+Embedded,All run samples,daily_recordings\20261207_152329_114935,hand,5789,91.7084125064778
+Embedded,All run samples,daily_recordings\20261207_152754_393267,hand,2847,90.2353354408149
+Embedded,All run samples,daily_recordings\20261207_154454_013574,hand,4424,96.8128390596745
+Embedded,All run samples,daily_recordings\20261207_212337_184986,hand,4871,91.95237117634983
+Embedded,All run samples,daily_recordings\20261208_022732_244685,hand,10703,94.90796972811361
+Embedded,All run samples,daily_recordings\20261208_201316_527600,hand,11986,97.41364925746706
+Embedded,All run samples,daily_recordings\20261209_232337_906969,hand,13460,97.08766716196136
+Embedded,All run samples,daily_recordings\20261210_000358_851180,hand,11315,94.37030490499338
+Embedded,All run samples,efficiency\20261205_214028_431596,hand,6638,89.90659837300392
+Embedded,All run samples,failsafe\20261205_213329_310642,hand,395,99.24050632911391
+Embedded,All run samples,failsafe\20261205_213352_016527,hand,1843,94.41128594682583
+Embedded,All run samples,failsafe\20261205_213605_738692,hand,1325,97.81132075471697
+Embedded,Directional trial,control_accuracy\20261206_013500_466662,thumb,197,88.83248730964468
+Embedded,Directional trial,control_accuracy\20261206_013627_550875,thumb,2378,94.3650126156434
+Embedded,Directional trial,daily_recordings\20261206_160049_487003,thumb,441,97.95918367346938
+Embedded,Directional trial,daily_recordings\20261206_224524_291958,thumb,1471,99.72807613868116
+Embedded,Directional trial,daily_recordings\20261207_140406_026167,thumb,202,100.0
+Embedded,Directional trial,daily_recordings\20261207_140831_277311,thumb,2359,98.98261975413311
+Embedded,Directional trial,daily_recordings\20261207_152754_393267,thumb,127,100.0
+Embedded,Directional trial,daily_recordings\20261208_022732_244685,thumb,4342,99.65453707968678
+Embedded,Directional trial,daily_recordings\20261208_201316_527600,thumb,4452,99.88769092542678
+Embedded,Directional trial,daily_recordings\20261209_232337_906969,thumb,5437,99.92643001655324
+Embedded,Directional trial,daily_recordings\20261210_000358_851180,thumb,5719,99.6502885119776
+Embedded,Directional trial,control_accuracy\20261206_013500_466662,index,197,73.09644670050761
+Embedded,Directional trial,control_accuracy\20261206_013627_550875,index,2378,89.48696383515559
+Embedded,Directional trial,daily_recordings\20261206_160049_487003,index,441,96.5986394557823
+Embedded,Directional trial,daily_recordings\20261206_224524_291958,index,1471,99.32019034670292
+Embedded,Directional trial,daily_recordings\20261207_140406_026167,index,202,99.5049504950495
+Embedded,Directional trial,daily_recordings\20261207_140831_277311,index,2359,98.60110216193301
+Embedded,Directional trial,daily_recordings\20261207_152754_393267,index,127,97.63779527559055
+Embedded,Directional trial,daily_recordings\20261208_022732_244685,index,4342,99.26301243666514
+Embedded,Directional trial,daily_recordings\20261208_201316_527600,index,4452,99.7978436657682
+Embedded,Directional trial,daily_recordings\20261209_232337_906969,index,5437,99.8528600331065
+Embedded,Directional trial,daily_recordings\20261210_000358_851180,index,5719,99.37051932155971
+Embedded,Directional trial,control_accuracy\20261206_013500_466662,middle,197,60.913705583756354
+Embedded,Directional trial,control_accuracy\20261206_013627_550875,middle,2378,81.66526492851135
+Embedded,Directional trial,daily_recordings\20261206_160049_487003,middle,441,88.66213151927438
+Embedded,Directional trial,daily_recordings\20261206_224524_291958,middle,1471,96.39700883752549
+Embedded,Directional trial,daily_recordings\20261207_140406_026167,middle,202,85.64356435643565
+Embedded,Directional trial,daily_recordings\20261207_140831_277311,middle,2359,92.3696481559983
+Embedded,Directional trial,daily_recordings\20261207_152754_393267,middle,127,96.8503937007874
+Embedded,Directional trial,daily_recordings\20261208_022732_244685,middle,4342,96.52233993551359
+Embedded,Directional trial,daily_recordings\20261208_201316_527600,middle,4452,96.38364779874213
+Embedded,Directional trial,daily_recordings\20261209_232337_906969,middle,5437,96.79970572006621
+Embedded,Directional trial,daily_recordings\20261210_000358_851180,middle,5719,95.99580346214374
+Embedded,Directional trial,control_accuracy\20261206_013500_466662,hand,197,94.9238578680203
+Embedded,Directional trial,control_accuracy\20261206_013627_550875,hand,2378,98.73843566021867
+Embedded,Directional trial,daily_recordings\20261206_160049_487003,hand,441,99.54648526077098
+Embedded,Directional trial,daily_recordings\20261206_224524_291958,hand,1471,99.8640380693406
+Embedded,Directional trial,daily_recordings\20261207_140406_026167,hand,202,100.0
+Embedded,Directional trial,daily_recordings\20261207_140831_277311,hand,2359,99.44891903348876
+Embedded,Directional trial,daily_recordings\20261207_152754_393267,hand,127,100.0
+Embedded,Directional trial,daily_recordings\20261208_022732_244685,hand,4342,99.86181483187471
+Embedded,Directional trial,daily_recordings\20261208_201316_527600,hand,4452,99.95507637017072
+Embedded,Directional trial,daily_recordings\20261209_232337_906969,hand,5437,99.92643001655324
+Embedded,Directional trial,daily_recordings\20261210_000358_851180,hand,5719,99.8251442559888
+Embedded,Dynamic,daily_recordings\20261206_224524_291958,thumb,140,80.0
+Embedded,Dynamic,daily_recordings\20261208_201316_527600,thumb,165,97.57575757575758
+Embedded,Dynamic,daily_recordings\20261209_232337_906969,thumb,470,98.72340425531915
+Embedded,Dynamic,efficiency\20261205_214028_431596,thumb,2248,61.387900355871885
+Embedded,Dynamic,daily_recordings\20261206_224524_291958,index,140,65.0
+Embedded,Dynamic,daily_recordings\20261208_201316_527600,index,165,96.36363636363636
+Embedded,Dynamic,daily_recordings\20261209_232337_906969,index,470,95.95744680851064
+Embedded,Dynamic,efficiency\20261205_214028_431596,index,2248,54.270462633451956
+Embedded,Dynamic,daily_recordings\20261206_224524_291958,middle,140,62.142857142857146
+Embedded,Dynamic,daily_recordings\20261208_201316_527600,middle,165,81.81818181818183
+Embedded,Dynamic,daily_recordings\20261209_232337_906969,middle,470,84.8936170212766
+Embedded,Dynamic,efficiency\20261205_214028_431596,middle,2248,47.4644128113879
+Embedded,Dynamic,daily_recordings\20261206_224524_291958,hand,140,95.71428571428572
+Embedded,Dynamic,daily_recordings\20261208_201316_527600,hand,165,98.7878787878788
+Embedded,Dynamic,daily_recordings\20261209_232337_906969,hand,470,99.57446808510639
+Embedded,Dynamic,efficiency\20261205_214028_431596,hand,2248,75.355871886121
+Embedded,Other labelled,communication\20261205_210710_569190,thumb,2923,68.8333903523777
+Embedded,Other labelled,control_accuracy\20261206_013627_550875,thumb,300,99.66666666666667
+Embedded,Other labelled,daily_recordings\20261206_160049_487003,thumb,957,97.80564263322884
+Embedded,Other labelled,daily_recordings\20261207_140406_026167,thumb,149,67.11409395973155
+Embedded,Other labelled,daily_recordings\20261207_140831_277311,thumb,692,100.0
+Embedded,Other labelled,daily_recordings\20261207_152329_114935,thumb,1166,90.30874785591767
+Embedded,Other labelled,daily_recordings\20261207_152754_393267,thumb,318,36.79245283018868
+Embedded,Other labelled,daily_recordings\20261208_022732_244685,thumb,1707,84.41710603397775
+Embedded,Other labelled,daily_recordings\20261208_201316_527600,thumb,1398,98.85550786838341
+Embedded,Other labelled,daily_recordings\20261209_232337_906969,thumb,3382,95.06209343583679
+Embedded,Other labelled,daily_recordings\20261210_000358_851180,thumb,2557,76.5350019554165
+Embedded,Other labelled,failsafe\20261205_213352_016527,thumb,59,100.0
+Embedded,Other labelled,failsafe\20261205_213605_738692,thumb,59,100.0
+Embedded,Other labelled,communication\20261205_210710_569190,index,2923,59.254190899760516
+Embedded,Other labelled,control_accuracy\20261206_013627_550875,index,300,100.0
+Embedded,Other labelled,daily_recordings\20261206_160049_487003,index,957,95.5067920585162
+Embedded,Other labelled,daily_recordings\20261207_140406_026167,index,149,74.49664429530202
+Embedded,Other labelled,daily_recordings\20261207_140831_277311,index,692,99.85549132947978
+Embedded,Other labelled,daily_recordings\20261207_152329_114935,index,1166,90.99485420240137
+Embedded,Other labelled,daily_recordings\20261207_152754_393267,index,318,37.10691823899371
+Embedded,Other labelled,daily_recordings\20261208_022732_244685,index,1707,82.65963678968951
+Embedded,Other labelled,daily_recordings\20261208_201316_527600,index,1398,98.42632331902719
+Embedded,Other labelled,daily_recordings\20261209_232337_906969,index,3382,94.47072738024838
+Embedded,Other labelled,daily_recordings\20261210_000358_851180,index,2557,74.423152131404
+Embedded,Other labelled,failsafe\20261205_213352_016527,index,59,100.0
+Embedded,Other labelled,failsafe\20261205_213605_738692,index,59,88.13559322033898
+Embedded,Other labelled,communication\20261205_210710_569190,middle,2923,47.96442011631885
+Embedded,Other labelled,control_accuracy\20261206_013627_550875,middle,300,95.66666666666667
+Embedded,Other labelled,daily_recordings\20261206_160049_487003,middle,957,90.9090909090909
+Embedded,Other labelled,daily_recordings\20261207_140406_026167,middle,149,76.51006711409396
+Embedded,Other labelled,daily_recordings\20261207_140831_277311,middle,692,86.9942196531792
+Embedded,Other labelled,daily_recordings\20261207_152329_114935,middle,1166,85.67753001715266
+Embedded,Other labelled,daily_recordings\20261207_152754_393267,middle,318,36.16352201257861
+Embedded,Other labelled,daily_recordings\20261208_022732_244685,middle,1707,82.01523140011716
+Embedded,Other labelled,daily_recordings\20261208_201316_527600,middle,1398,91.63090128755364
+Embedded,Other labelled,daily_recordings\20261209_232337_906969,middle,3382,92.22353636901242
+Embedded,Other labelled,daily_recordings\20261210_000358_851180,middle,2557,71.68556902620257
+Embedded,Other labelled,failsafe\20261205_213352_016527,middle,59,86.4406779661017
+Embedded,Other labelled,failsafe\20261205_213605_738692,middle,59,76.27118644067797
+Embedded,Other labelled,communication\20261205_210710_569190,hand,2923,79.13102976394116
+Embedded,Other labelled,control_accuracy\20261206_013627_550875,hand,300,100.0
+Embedded,Other labelled,daily_recordings\20261206_160049_487003,hand,957,99.58202716823406
+Embedded,Other labelled,daily_recordings\20261207_140406_026167,hand,149,95.9731543624161
+Embedded,Other labelled,daily_recordings\20261207_140831_277311,hand,692,100.0
+Embedded,Other labelled,daily_recordings\20261207_152329_114935,hand,1166,95.02572898799315
+Embedded,Other labelled,daily_recordings\20261207_152754_393267,hand,318,53.459119496855344
+Embedded,Other labelled,daily_recordings\20261208_022732_244685,hand,1707,89.92384299941418
+Embedded,Other labelled,daily_recordings\20261208_201316_527600,hand,1398,99.64234620886981
+Embedded,Other labelled,daily_recordings\20261209_232337_906969,hand,3382,96.42223536369012
+Embedded,Other labelled,daily_recordings\20261210_000358_851180,hand,2557,82.94876808760266
+Embedded,Other labelled,failsafe\20261205_213352_016527,hand,59,100.0
+Embedded,Other labelled,failsafe\20261205_213605_738692,hand,59,100.0
+Embedded,Stationary,daily_recordings\20261206_160049_487003,thumb,381,99.73753280839895
+Embedded,Stationary,daily_recordings\20261206_224524_291958,thumb,857,100.0
+Embedded,Stationary,daily_recordings\20261207_140831_277311,thumb,706,100.0
+Embedded,Stationary,daily_recordings\20261207_152754_393267,thumb,231,100.0
+Embedded,Stationary,daily_recordings\20261208_022732_244685,thumb,380,100.0
+Embedded,Stationary,daily_recordings\20261208_201316_527600,thumb,601,100.0
+Embedded,Stationary,daily_recordings\20261209_232337_906969,thumb,1030,100.0
+Embedded,Stationary,daily_recordings\20261210_000358_851180,thumb,769,100.0
+Embedded,Stationary,efficiency\20261205_214028_431596,thumb,2250,100.0
+Embedded,Stationary,daily_recordings\20261206_160049_487003,index,381,99.73753280839895
+Embedded,Stationary,daily_recordings\20261206_224524_291958,index,857,99.76662777129522
+Embedded,Stationary,daily_recordings\20261207_140831_277311,index,706,100.0
+Embedded,Stationary,daily_recordings\20261207_152754_393267,index,231,100.0
+Embedded,Stationary,daily_recordings\20261208_022732_244685,index,380,99.73684210526315
+Embedded,Stationary,daily_recordings\20261208_201316_527600,index,601,100.0
+Embedded,Stationary,daily_recordings\20261209_232337_906969,index,1030,100.0
+Embedded,Stationary,daily_recordings\20261210_000358_851180,index,769,100.0
+Embedded,Stationary,efficiency\20261205_214028_431596,index,2250,100.0
+Embedded,Stationary,daily_recordings\20261206_160049_487003,middle,381,99.73753280839895
+Embedded,Stationary,daily_recordings\20261206_224524_291958,middle,857,99.76662777129522
+Embedded,Stationary,daily_recordings\20261207_140831_277311,middle,706,100.0
+Embedded,Stationary,daily_recordings\20261207_152754_393267,middle,231,100.0
+Embedded,Stationary,daily_recordings\20261208_022732_244685,middle,380,99.47368421052632
+Embedded,Stationary,daily_recordings\20261208_201316_527600,middle,601,100.0
+Embedded,Stationary,daily_recordings\20261209_232337_906969,middle,1030,100.0
+Embedded,Stationary,daily_recordings\20261210_000358_851180,middle,769,100.0
+Embedded,Stationary,efficiency\20261205_214028_431596,middle,2250,100.0
+Embedded,Stationary,daily_recordings\20261206_160049_487003,hand,381,99.73753280839895
+Embedded,Stationary,daily_recordings\20261206_224524_291958,hand,857,100.0
+Embedded,Stationary,daily_recordings\20261207_140831_277311,hand,706,100.0
+Embedded,Stationary,daily_recordings\20261207_152754_393267,hand,231,100.0
+Embedded,Stationary,daily_recordings\20261208_022732_244685,hand,380,100.0
+Embedded,Stationary,daily_recordings\20261208_201316_527600,hand,601,100.0
+Embedded,Stationary,daily_recordings\20261209_232337_906969,hand,1030,100.0
+Embedded,Stationary,daily_recordings\20261210_000358_851180,hand,769,100.0
+Embedded,Stationary,efficiency\20261205_214028_431596,hand,2250,100.0
+Embedded,Whole-hand rotation,daily_recordings\20261206_160049_487003,thumb,335,97.31343283582089
+Embedded,Whole-hand rotation,daily_recordings\20261206_224524_291958,thumb,215,99.53488372093024
+Embedded,Whole-hand rotation,daily_recordings\20261207_140831_277311,thumb,231,100.0
+Embedded,Whole-hand rotation,daily_recordings\20261208_022732_244685,thumb,555,88.28828828828829
+Embedded,Whole-hand rotation,daily_recordings\20261208_201316_527600,thumb,252,98.4126984126984
+Embedded,Whole-hand rotation,daily_recordings\20261209_232337_906969,thumb,633,98.73617693522907
+Embedded,Whole-hand rotation,daily_recordings\20261210_000358_851180,thumb,394,93.65482233502537
+Embedded,Whole-hand rotation,daily_recordings\20261206_160049_487003,index,335,97.01492537313433
+Embedded,Whole-hand rotation,daily_recordings\20261206_224524_291958,index,215,99.53488372093024
+Embedded,Whole-hand rotation,daily_recordings\20261207_140831_277311,index,231,98.7012987012987
+Embedded,Whole-hand rotation,daily_recordings\20261208_022732_244685,index,555,86.3063063063063
+Embedded,Whole-hand rotation,daily_recordings\20261208_201316_527600,index,252,96.42857142857143
+Embedded,Whole-hand rotation,daily_recordings\20261209_232337_906969,index,633,98.42022116903634
+Embedded,Whole-hand rotation,daily_recordings\20261210_000358_851180,index,394,92.89340101522842
+Embedded,Whole-hand rotation,daily_recordings\20261206_160049_487003,middle,335,93.73134328358209
+Embedded,Whole-hand rotation,daily_recordings\20261206_224524_291958,middle,215,100.0
+Embedded,Whole-hand rotation,daily_recordings\20261207_140831_277311,middle,231,97.40259740259741
+Embedded,Whole-hand rotation,daily_recordings\20261208_022732_244685,middle,555,82.16216216216216
+Embedded,Whole-hand rotation,daily_recordings\20261208_201316_527600,middle,252,89.68253968253968
+Embedded,Whole-hand rotation,daily_recordings\20261209_232337_906969,middle,633,94.94470774091627
+Embedded,Whole-hand rotation,daily_recordings\20261210_000358_851180,middle,394,88.3248730964467
+Embedded,Whole-hand rotation,daily_recordings\20261206_160049_487003,hand,335,100.0
+Embedded,Whole-hand rotation,daily_recordings\20261206_224524_291958,hand,215,100.0
+Embedded,Whole-hand rotation,daily_recordings\20261207_140831_277311,hand,231,100.0
+Embedded,Whole-hand rotation,daily_recordings\20261208_022732_244685,hand,555,98.1981981981982
+Embedded,Whole-hand rotation,daily_recordings\20261208_201316_527600,hand,252,100.0
+Embedded,Whole-hand rotation,daily_recordings\20261209_232337_906969,hand,633,99.84202211690362
+Embedded,Whole-hand rotation,daily_recordings\20261210_000358_851180,hand,394,99.74619289340102
+Python,All run samples,coordinate_alignment\20261205T140017_826042Z,thumb,13771,75.41935952363663
+Python,All run samples,gyro_calibration\20261205T135025_145518Z,thumb,1871,82.89684660609299
+Python,All run samples,gyro_calibration\20261205T135154_029853Z,thumb,16630,92.92242934455803
+Python,All run samples,relative_orientation\20261205T140746_961349Z,thumb,20490,96.41776476329918
+Python,All run samples,sensor_fusion\20261205T141514_999147Z,thumb,22162,94.51764281202057
+Python,All run samples,stationary\20261205T130333_908916Z,thumb,11720,97.39761092150171
+Python,All run samples,threshold_validation\20261205T142318_980217Z,thumb,12254,95.59327566508895
+Python,All run samples,coordinate_alignment\20261205T140017_826042Z,index,13771,72.39851862609832
+Python,All run samples,gyro_calibration\20261205T135025_145518Z,index,1871,76.96419027258152
+Python,All run samples,gyro_calibration\20261205T135154_029853Z,index,16630,92.02044497895369
+Python,All run samples,relative_orientation\20261205T140746_961349Z,index,20490,95.61249389946316
+Python,All run samples,sensor_fusion\20261205T141514_999147Z,index,22162,93.94458983846224
+Python,All run samples,stationary\20261205T130333_908916Z,index,11720,97.06484641638225
+Python,All run samples,threshold_validation\20261205T142318_980217Z,index,12254,94.37734617267832
+Python,All run samples,coordinate_alignment\20261205T140017_826042Z,middle,13771,70.27085905163024
+Python,All run samples,gyro_calibration\20261205T135025_145518Z,middle,1871,74.93319080705506
+Python,All run samples,gyro_calibration\20261205T135154_029853Z,middle,16630,90.16235718580879
+Python,All run samples,relative_orientation\20261205T140746_961349Z,middle,20490,91.67886774036114
+Python,All run samples,sensor_fusion\20261205T141514_999147Z,middle,22162,92.1757964082664
+Python,All run samples,stationary\20261205T130333_908916Z,middle,11720,96.9283276450512
+Python,All run samples,threshold_validation\20261205T142318_980217Z,middle,12254,91.08862412273542
+Python,All run samples,coordinate_alignment\20261205T140017_826042Z,hand,13771,81.14879093747732
+Python,All run samples,gyro_calibration\20261205T135025_145518Z,hand,1871,88.98984500267237
+Python,All run samples,gyro_calibration\20261205T135154_029853Z,hand,16630,95.88093806374023
+Python,All run samples,relative_orientation\20261205T140746_961349Z,hand,20490,98.16983894582724
+Python,All run samples,sensor_fusion\20261205T141514_999147Z,hand,22162,96.15558162620702
+Python,All run samples,stationary\20261205T130333_908916Z,hand,11720,98.10580204778157
+Python,All run samples,threshold_validation\20261205T142318_980217Z,hand,12254,97.33964419781296
+Python,Other labelled,coordinate_alignment\20261205T140017_826042Z,thumb,28,100.0
+Python,Other labelled,relative_orientation\20261205T140746_961349Z,thumb,7803,99.62834807125465
+Python,Other labelled,threshold_validation\20261205T142318_980217Z,thumb,4619,99.50205672223424
+Python,Other labelled,coordinate_alignment\20261205T140017_826042Z,index,28,100.0
+Python,Other labelled,relative_orientation\20261205T140746_961349Z,index,7803,99.34640522875817
+Python,Other labelled,threshold_validation\20261205T142318_980217Z,index,4619,99.35050876813163
+Python,Other labelled,coordinate_alignment\20261205T140017_826042Z,middle,28,100.0
+Python,Other labelled,relative_orientation\20261205T140746_961349Z,middle,7803,95.43765218505703
+Python,Other labelled,threshold_validation\20261205T142318_980217Z,middle,4619,98.09482571985278
+Python,Other labelled,coordinate_alignment\20261205T140017_826042Z,hand,28,100.0
+Python,Other labelled,relative_orientation\20261205T140746_961349Z,hand,7803,99.85902857875176
+Python,Other labelled,threshold_validation\20261205T142318_980217Z,hand,4619,99.69690409179476
+Python,Pitch reference,sensor_fusion\20261205T141514_999147Z,thumb,9089,100.0
+Python,Pitch reference,sensor_fusion\20261205T141514_999147Z,index,9089,99.9779953790296
+Python,Pitch reference,sensor_fusion\20261205T141514_999147Z,middle,9089,99.29585212894708
+Python,Pitch reference,sensor_fusion\20261205T141514_999147Z,hand,9089,100.0
+Python,Stationary,gyro_calibration\20261205T135025_145518Z,thumb,2,100.0
+Python,Stationary,gyro_calibration\20261205T135154_029853Z,thumb,7558,99.8015347975655
+Python,Stationary,stationary\20261205T130333_908916Z,thumb,9026,100.0
+Python,Stationary,gyro_calibration\20261205T135025_145518Z,index,2,100.0
+Python,Stationary,gyro_calibration\20261205T135154_029853Z,index,7558,99.77507277057423
+Python,Stationary,stationary\20261205T130333_908916Z,index,9026,100.0
+Python,Stationary,gyro_calibration\20261205T135025_145518Z,middle,2,100.0
+Python,Stationary,gyro_calibration\20261205T135154_029853Z,middle,7558,99.70891770309606
+Python,Stationary,stationary\20261205T130333_908916Z,middle,9026,99.95568358076667
+Python,Stationary,gyro_calibration\20261205T135025_145518Z,hand,2,100.0
+Python,Stationary,gyro_calibration\20261205T135154_029853Z,hand,7558,99.88092087853929
+Python,Stationary,stationary\20261205T130333_908916Z,hand,9026,100.0
+Python,Whole-hand rotation,coordinate_alignment\20261205T140017_826042Z,thumb,5063,51.17519257357298
+Python,Whole-hand rotation,relative_orientation\20261205T140746_961349Z,thumb,2601,98.57747020376777
+Python,Whole-hand rotation,coordinate_alignment\20261205T140017_826042Z,index,5063,47.69899269207979
+Python,Whole-hand rotation,relative_orientation\20261205T140746_961349Z,index,2601,98.2314494425221
+Python,Whole-hand rotation,coordinate_alignment\20261205T140017_826042Z,middle,5063,45.0128382381987
+Python,Whole-hand rotation,relative_orientation\20261205T140746_961349Z,middle,2601,97.00115340253748
+Python,Whole-hand rotation,coordinate_alignment\20261205T140017_826042Z,hand,5063,59.569425241951414
+Python,Whole-hand rotation,relative_orientation\20261205T140746_961349Z,hand,2601,99.15417147251058

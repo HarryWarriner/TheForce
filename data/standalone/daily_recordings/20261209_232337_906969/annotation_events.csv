@@ -1,0 +1,54 @@
+elapsed_s,event,detail
+3.004929899936542,display_thresholds,"open=35, closed=80, activation=20, release=12, max_roll=150, max_pitch=75"
+3.850217300001532,session_ready,
+19.243711599847302,action_countdown,Stationary
+21.361203499836847,action_start,1: Stationary
+31.81653880001977,action_end,1: Stationary (space_pressed)
+33.898090299917385,action_countdown,Open hand
+35.91337209986523,action_start,2: Open hand
+77.01763179991394,action_end,2: Open hand (space_pressed)
+80.66607269993983,action_countdown,Closed neutral
+82.76484559988603,action_start,3: Closed neutral
+96.6635713998694,action_end,3: Closed neutral (space_pressed)
+99.84420369984582,action_countdown,Forward
+101.99705050000921,action_start,4: Forward
+132.21678999997675,action_end,4: Forward (space_pressed)
+135.3342148999218,action_countdown,Backward
+137.48767279996537,action_start,5: Backward
+156.12317769997753,action_end,5: Backward (space_pressed)
+159.16659529996105,action_countdown,Left
+161.272924099816,action_start,6: Left
+175.05468029994518,action_end,6: Left (space_pressed)
+177.3554818998091,action_countdown,Right
+179.50998439989053,action_start,7: Right
+210.82335749990307,action_end,7: Right (space_pressed)
+213.68245389987715,action_countdown,Forward left
+215.8445311000105,action_start,8: Forward left
+250.45103519991972,action_end,8: Forward left (space_pressed)
+256.4730898998678,action_countdown,Forward right
+258.598630100023,action_start,9: Forward right
+290.33858949993737,action_end,9: Forward right (space_pressed)
+293.0955674999859,action_countdown,Backward left
+295.1442676000297,action_start,10: Backward left
+321.61528619984165,action_end,10: Backward left (space_pressed)
+324.2388643999584,action_countdown,Backward right
+326.3937764998991,action_start,11: Backward right
+357.19064159994014,action_end,11: Backward right (space_pressed)
+360.19889779994264,action_countdown,Open hand tilt
+362.2846340998076,action_start,12: Open hand tilt
+387.6857972999569,action_end,12: Open hand tilt (space_pressed)
+391.15569149982184,action_countdown,Wrist rotation
+393.1747760998551,action_start,13: Wrist rotation
+412.0091417999938,action_end,13: Wrist rotation (space_pressed)
+415.9281112998724,action_countdown,Stationary
+418.0864941999316,action_start,14: Stationary
+448.82009059982374,action_end,14: Stationary (space_pressed)
+451.57263979990967,action_countdown,Open hand
+453.62546260003,action_start,15: Open hand
+476.33757099998184,action_end,15: Open hand (space_pressed)
+478.46777160000056,action_countdown,Closed neutral
+480.5008553999942,action_start,16: Closed neutral
+502.4012293999549,action_end,16: Closed neutral (space_pressed)
+504.4544990998693,action_countdown,Partial hand
+506.4789177000057,action_start,17: Partial hand
+542.1237200999167,action_end,17: Partial hand (session_closed)

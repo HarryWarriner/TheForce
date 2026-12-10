@@ -1,0 +1,45 @@
+version,condition,estimator,samples,accepted,rejected,acceptance_pct
+Embedded,All run samples,thumb,111074,100993,10081,90.9240686389254
+Embedded,All run samples,index,111074,97768,13306,88.02059888002593
+Embedded,All run samples,middle,111074,93386,17688,84.07548121072438
+Embedded,All run samples,hand,111074,105254,5820,94.76024992347445
+Embedded,Directional trial,thumb,27125,26888,237,99.126267281106
+Embedded,Directional trial,index,27125,26675,450,98.3410138248848
+Embedded,Directional trial,middle,27125,25581,1544,94.30783410138248
+Embedded,Directional trial,hand,27125,27046,79,99.70875576036866
+Embedded,Dynamic,thumb,3023,2117,906,70.0297717499173
+Embedded,Dynamic,index,3023,1921,1102,63.546146212371816
+Embedded,Dynamic,middle,3023,1688,1335,55.83857095600397
+Embedded,Dynamic,hand,3023,2459,564,81.34303671849156
+Embedded,Other labelled,thumb,15667,13322,2345,85.0322333567371
+Embedded,Other labelled,index,15667,12923,2744,82.48547903236101
+Embedded,Other labelled,middle,15667,12118,3549,77.34729048318121
+Embedded,Other labelled,hand,15667,14107,1560,90.04276504755218
+Embedded,Stationary,thumb,7205,7204,1,99.98612074947953
+Embedded,Stationary,index,7205,7201,4,99.94448299791812
+Embedded,Stationary,middle,7205,7200,5,99.93060374739764
+Embedded,Stationary,hand,7205,7204,1,99.98612074947953
+Embedded,Whole-hand rotation,thumb,2615,2503,112,95.717017208413
+Embedded,Whole-hand rotation,index,2615,2478,137,94.76099426386233
+Embedded,Whole-hand rotation,middle,2615,2385,230,91.20458891013385
+Embedded,Whole-hand rotation,hand,2615,2603,12,99.54110898661568
+Python,All run samples,thumb,98898,91222,7676,92.23846791643916
+Python,All run samples,index,98898,90065,8833,91.06857570426095
+Python,All run samples,middle,98898,87808,11090,88.7864264191389
+Python,All run samples,hand,98898,93636,5262,94.6793666201541
+Python,Other labelled,thumb,12450,12398,52,99.58232931726907
+Python,Other labelled,index,12450,12369,81,99.34939759036145
+Python,Other labelled,middle,12450,12006,444,96.43373493975903
+Python,Other labelled,hand,12450,12425,25,99.79919678714859
+Python,Pitch reference,thumb,9089,9089,0,100.0
+Python,Pitch reference,index,9089,9087,2,99.9779953790296
+Python,Pitch reference,middle,9089,9025,64,99.29585212894708
+Python,Pitch reference,hand,9089,9089,0,100.0
+Python,Stationary,thumb,16586,16571,15,99.90956228144218
+Python,Stationary,index,16586,16569,17,99.8975039189678
+Python,Stationary,middle,16586,16560,26,99.84324128783311
+Python,Stationary,hand,16586,16577,9,99.94573736886531
+Python,Whole-hand rotation,thumb,7664,5155,2509,67.2625260960334
+Python,Whole-hand rotation,index,7664,4970,2694,64.84864300626305
+Python,Whole-hand rotation,middle,7664,4802,2862,62.65657620041754
+Python,Whole-hand rotation,hand,7664,5595,2069,73.0036534446764

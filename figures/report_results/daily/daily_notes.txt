@@ -1,0 +1,11 @@
+Skipped C:\Users\harry\AppData\Local\Temp\tmp4rdvq0xy\python\11_daily_recording\20261206T155511_307854Z: missing labelled telemetry or confirmed
+Skipped C:\Users\harry\AppData\Local\Temp\tmp4rdvq0xy\python\daily_recordings\20261205T165539_975811Z: missing labelled telemetry or confirmed
+Skipped C:\Users\harry\AppData\Local\Temp\tmp4rdvq0xy\python\daily_recordings\20261205T165721_165913Z: missing labelled telemetry or confirmed
+Skipped C:\Users\harry\AppData\Local\Temp\tmp4rdvq0xy\python\daily_recordings\20261205T165812_647426Z: missing labelled telemetry or confirmed
+Skipped C:\Users\harry\AppData\Local\Temp\tmp4rdvq0xy\public\daily_recordings\20261206_155716_523100: missing labelled telemetry or candidate_derived
+Skipped C:\Users\harry\AppData\Local\Temp\tmp4rdvq0xy\public\daily_recordings\20261207_151746_010705: missing labelled telemetry or candidate_derived
+Skipped C:\Users\harry\AppData\Local\Temp\tmp4rdvq0xy\public\daily_recordings\20261207_154454_013574: missing labelled telemetry or candidate_derived
+Skipped C:\Users\harry\AppData\Local\Temp\tmp4rdvq0xy\public\daily_recordings\20261207_212337_184986: missing labelled telemetry or candidate_derived
+Python confirmed states and embedded candidate states are different metrics; never pool them.
+Uses recorded states, not a replay of optimised thresholds. Original threshold validation must remain separate.
+Overlapping labels assigned once. Samples are temporally correlated. Dates from original session folder names.

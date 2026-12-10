@@ -1,0 +1,7 @@
+source,state_type,date,samples,correct,false_closed,nonclosed,agreement_pct,false_closed_pct
+Embedded,candidate_derived,20261206,3419,2766,0,550,80.90084820122843,0.0
+Embedded,candidate_derived,20261207,5244,4705,0,1864,89.72158657513349,0.0
+Embedded,candidate_derived,20261208,12706,12678,0,2636,99.77963167007712,0.0
+Embedded,candidate_derived,20261209,9452,9016,0,3120,95.38721963605586,0.0
+Embedded,candidate_derived,20261210,8670,8670,0,2196,100.0,0.0
+Python,confirmed,20261204,15541,13435,101,6877,86.44874847178431,1.4686636614802966
